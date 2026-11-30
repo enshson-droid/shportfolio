@@ -2664,8 +2664,8 @@ body.pf-description-open .cursor{visibility:hidden!important;}
   
   
   var productRecords = {
-    'enliple-03': {title:'이지다운 PC', htmlUrl:'pages/ezdown-pc.html'},
-    'enliple-02': {title:'이지다운 MO', htmlUrl:'pages/ezdown-mo.html'},
+    'enliple-03': {title:'이지다운 PC', htmlUrl:'pages/ezdown-pc.html?v=57'},
+    'enliple-02': {title:'이지다운 MO', htmlUrl:'pages/ezdown-mo.html?v=57'},
     'nongshim-neoguri-new': {title:'농심 너구리 신규', htmlUrl:'pages/nongshim-neoguri.html'},
     'enliple-01': {title:'싹쓰리', htmlUrl:'pages/ssakssuri.html'},
     'navimro-01': {title:'VOC 분석', htmlUrl:'pages/navimro-voc.html'},
@@ -2750,7 +2750,9 @@ body.pf-description-open .cursor{visibility:hidden!important;}
     try{
       var state=window.history.state;
       state=state && typeof state==='object' ? Object.assign({},state) : {};
-      state.__portfolioDetail=projectId;
+      delete state.__portfolioDetail;
+      window.history.replaceState(state,'');
+      state=Object.assign({},state,{__portfolioDetail:projectId});
       window.history.pushState(state,'');
     }catch(_){}
   }
@@ -2765,8 +2767,8 @@ body.pf-description-open .cursor{visibility:hidden!important;}
   function requestCloseProductDetail(){
     if(!productOpen) return;
     var projectId=productTriggerCard && productTriggerCard.getAttribute('data-project');
-    if(projectId && portfolioDetailInHistory()===projectId) window.history.back();
-    else closeProductDetail(true);
+    clearPortfolioDetailHistory();
+    closeProductDetail(true);
   }
 
   function closeProductDetail(fromHistory){
@@ -2957,6 +2959,11 @@ body.pf-description-open .cursor{visibility:hidden!important;}
 
   productBack.addEventListener('click',requestCloseProductDetail);
   window.addEventListener('popstate', function(event){
+    if(productOpen){
+      closeProductDetail(true);
+      clearPortfolioDetailHistory();
+      return;
+    }
     var state=event.state;
     var projectId=state && typeof state==='object' ? state.__portfolioDetail : null;
     if(!projectId){
@@ -3045,12 +3052,28 @@ body.pf-description-open .cursor{visibility:hidden!important;}
   scroll.scrollTop=0;
   closeButton.focus({preventScroll:true});
  }
- function dismiss(){if(dialog.open)dialog.close();}
+ function restoreDetailInput(){
+  if(!section.classList.contains('is-open')||dialog.open)return;
+  const frame=section.querySelector('iframe.product-html-frame');
+  if(frame){
+   frame.setAttribute('tabindex','0');frame.focus({preventScroll:true});
+   try{frame.contentWindow.focus();}catch(_){}
+  }else{
+   const content=document.getElementById('productScroll');
+   if(content)content.focus({preventScroll:true});
+  }
+ }
+ function dismiss(){
+  if(dialog.open)dialog.close();
+  document.body.classList.remove('pf-description-open');
+  restoreDetailInput();
+ }
  closeButton.addEventListener('click',dismiss);
  trigger.addEventListener('click',()=>show(activeId));
  dialog.addEventListener('close',()=>{
+  if(dialog.open)return;
   document.body.classList.remove('pf-description-open');
-  if(section.classList.contains('is-open')&&header.classList.contains('product-mode'))trigger.focus({preventScroll:true});
+  restoreDetailInput();
  });
  dialog.addEventListener('cancel',event=>{event.preventDefault();dismiss();});
  dialog.addEventListener('click',event=>{
