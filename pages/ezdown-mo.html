@@ -123,7 +123,7 @@ html{color-scheme:dark}
 html[data-theme="dark"] [data-ui-mode="light"],html[data-theme="light"] [data-ui-mode="dark"]{display:none}
 .ui-mode[hidden]{display:none!important}
 .ui-mode img{display:block;width:100%;height:auto}
-.theme-toggle{position:fixed;bottom:84px;right:max(20px,calc((100vw - 1920px)/2 + 28px));z-index:50;display:flex;align-items:center;gap:11px;min-height:46px;padding:11px 15px;color:#f6e8e7;background:#232323e8;border:1px solid #a5a5a54d;border-radius:30px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 8px 28px #00000033;font-size:11px;line-height:1;font-weight:450}
+.theme-toggle{position:fixed;bottom:84px;left:max(20px,calc((100vw - 1920px)/2 + 28px));right:auto;z-index:50;display:flex;align-items:center;gap:11px;min-height:46px;padding:11px 15px;color:#f6e8e7;background:#232323e8;border:1px solid #a5a5a54d;border-radius:30px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 8px 28px #00000033;font-size:11px;line-height:1;font-weight:450}
 .theme-toggle:hover{border-color:#e4b9b3}
 .theme-toggle svg{width:15px;height:15px;stroke:currentColor;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 .theme-toggle .sun-icon{display:none}
@@ -230,7 +230,7 @@ html[data-theme="light"] .theme-toggle .moon-icon{display:none}
 html[data-theme="light"] .theme-toggle .sun-icon{display:block}
 html[data-theme="light"] .theme-track{background:#f1dad7;border-color:#cacaca}
 html[data-theme="light"] .theme-thumb{background:#999999;transform:translateX(0)}
-@media(max-width:650px){.theme-toggle{bottom:78px;right:17px;min-height:44px;padding:10px 13px;gap:9px;font-size:10px}html[data-theme="light"] .halo-0,html[data-theme="light"] .halo-1,html[data-theme="light"] .halo-2,html[data-theme="light"] .halo-3{background:radial-gradient(ellipse at 50% 65%,#e8c2bd88,transparent 50%),radial-gradient(ellipse at 25% 65%,#ebcbc777,transparent 40%)}}
+@media(max-width:650px){.theme-toggle{bottom:78px;left:17px;right:auto;min-height:44px;padding:10px 13px;gap:9px;font-size:10px}html[data-theme="light"] .halo-0,html[data-theme="light"] .halo-1,html[data-theme="light"] .halo-2,html[data-theme="light"] .halo-3{background:radial-gradient(ellipse at 50% 65%,#e8c2bd88,transparent 50%),radial-gradient(ellipse at 25% 65%,#ebcbc777,transparent 40%)}}
 
 /* v07: planning chapters use the established v06 visual language. */
 .plan{--p-fg:#eed3d0;--p-sub:#b2b2b2;--p-muted:#939393;--p-line:#ffffff21;--p-panel:#ffffff06;--p-panel-alt:#ef897b0b;--p-head:#f4e2e0;--p-accent:#ef8a7c;--p-chip:#ee817214}
