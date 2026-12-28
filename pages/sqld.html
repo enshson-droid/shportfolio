@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SQLD 합격노트 · 2027 · v02</title>
+<style>
+:root{--paper:#fffefa;--ink:#26342e;--muted:#718279;--green:#17664d;--red:#c73838;--line:#dce3d8;--side:250px;--shadow:0 12px 35px #283b2d18;font-family:Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif}*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:#e9ebe4;color:var(--ink);overflow:hidden}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit;border:1px solid var(--line);background:white;border-radius:8px;padding:9px 13px}button:hover:not(:disabled){background:#e8f2e7}button:disabled{cursor:default;opacity:.45}button:focus-visible{outline:3px solid #7bb89e;outline-offset:2px}.primary{background:var(--green);color:white;border-color:var(--green);font-weight:700}.primary:hover:not(:disabled){background:#12523e}.shell{max-width:1920px;width:100%;height:100%;margin:auto;display:grid;grid-template-columns:var(--side) minmax(0,1fr);grid-template-rows:66px minmax(0,1fr)}header{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:#fcfdf8;border-bottom:1px solid var(--line);gap:12px}.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;white-space:nowrap}.logo{width:38px;height:38px;background:var(--green);color:white;border-radius:9px;display:grid;place-items:center;font:800 24px Georgia}.brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:1.4px}.top-actions{display:flex;gap:6px}.top-actions button{font-size:13px;white-space:nowrap}.date{font-size:12px;color:var(--muted)}.date b{color:var(--green);font-size:15px}aside{min-height:0;overflow:auto;background:#f7f9f3;border-right:1px solid #d6ddd2;padding:19px 13px;display:flex;flex-direction:column}.side-head{display:flex;justify-content:space-between;margin:0 7px;font-size:14px}.side-head b:last-child{color:var(--green)}.meter{height:7px;margin:10px 7px 5px;background:#e0e5dc;border-radius:9px;overflow:hidden}.meter i{display:block;background:var(--green);height:100%;transition:width .3s}.side-info{margin:0 7px 16px;font-size:11px;color:var(--muted)}.subject{margin:13px 7px 5px;font-size:11px;color:#74877b;font-weight:700}.chapter{font-size:13px;font-weight:800;padding:8px 7px 4px}.chapter em{color:#84958a;font-style:normal;font-size:11px;margin-right:5px}.nav{width:100%;background:none;border:0;text-align:left;display:flex;justify-content:space-between;align-items:center;font-size:12px;padding:9px 9px 9px 28px;color:#627267;gap:5px}.nav.active{background:#deede1;color:#155d43;font-weight:800}.nav b{color:var(--green)}.special{margin-top:12px;padding-top:9px;border-top:1px solid var(--line)}.special .nav{padding-left:9px;font-weight:700}.side-foot{margin-top:auto;padding:18px 7px 0;color:#829188;font-size:10px;line-height:1.65}.side-foot a{color:inherit}main{min-width:0;min-height:0;display:flex;flex-direction:column;position:relative}.tools{flex:0 0 auto;min-height:55px;background:#f1f4ed;border-bottom:1px solid #d9ded4;display:flex;align-items:center;justify-content:space-between;gap:9px;padding:8px 20px}.crumb{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.crumb strong{color:var(--ink)}.annotate{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.annotate button{background:#fff9;font-size:12px;white-space:nowrap;padding:7px 10px;font-weight:700}.swatch{display:inline-block;width:13px;height:13px;background:#ffeb7a;border-radius:3px;vertical-align:middle;margin-right:4px}.swatch.green{background:#afe2a7}.uline{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}.work{flex:1;min-height:0;padding:18px 24px;display:flex;overflow:hidden}.book{width:100%;min-width:0;display:grid;grid-template-columns:1fr 1fr;position:relative;background:var(--paper);box-shadow:var(--shadow);border-radius:7px;border:1px solid #dcded3;overflow:hidden}.book:after{content:"";position:absolute;inset:0 auto 0 50%;width:21px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#394c3312,#fff5,transparent);pointer-events:none}.page{min-width:0;min-height:0;overflow:hidden;display:flex;flex-direction:column;padding:26px clamp(23px,3.1vw,59px) 18px;border-bottom:3px solid #e9eae2}.page.left{border-right:1px solid #e0e3d9}.page.right{background:linear-gradient(90deg,#f7f6ee,var(--paper) 18px)}.page-head{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #e3e8de;padding-bottom:12px;color:#739084;font-size:11px;font-weight:700}.page-head button{border:0;padding:0;background:none;font-size:19px;color:#9aad9f}.page-head button.saved{color:#b77522}.page-body{flex:1;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#d8e3d5 transparent;padding:16px 6px 10px 0}.page-body h1{font-size:clamp(25px,2vw,39px);letter-spacing:-1px;line-height:1.3;margin:5px 0 12px;color:#1f4b39}.page-body h2{font-size:20px;line-height:1.45;letter-spacing:-.5px;margin:18px 0 7px;color:#2a5241}.page-body p,.page-body li{font-size:clamp(14px,1.05vw,18px);line-height:1.7;letter-spacing:-.12px;margin:7px 0}.page-body ul{padding-left:20px;margin:7px 0}.lead{color:#77897e!important;margin:6px 0 17px!important;font-size:14px!important}.important{color:var(--red);font-weight:800}.formula{background:#eff4eb;border:1px solid #e0eadd;color:#265440;font-size:15px;line-height:1.7;font-weight:700;border-radius:7px;padding:13px;margin:12px 0}.tip{border-left:4px solid #d6a34a;background:#fbf4e0;padding:12px 14px;border-radius:0 7px 7px 0;font-size:14px;line-height:1.65;margin:14px 0}.tip b{display:block;color:#96651d;font-size:12px;margin-bottom:4px}pre{background:#253c32;color:#e1f0dc;padding:13px;border-radius:7px;font:14px/1.6 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}code{background:#eff3eb;color:#2a674d;padding:1px 4px;border-radius:3px;font:.95em Consolas,monospace}.page-body table{border-collapse:collapse;width:100%;margin:11px 0;font-size:14px;line-height:1.5}.page-body td,.page-body th{border:1px solid #e0e6dc;padding:8px 9px;text-align:left}.page-body th{background:#edf3e9;color:#365a48}.page-foot{display:flex;justify-content:space-between;border-top:1px solid #e8ede4;color:#8da094;padding-top:11px;font-size:11px}.page-foot b{font-size:13px;color:#6b8578}.bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 24px 13px;height:58px;flex:0 0 auto}.bottom .center{font-size:12px;color:#697d71;display:flex;align-items:center;gap:9px}.bottom input{accent-color:var(--green);width:min(210px,18vw)}.arrow{min-width:110px;font-weight:700}.tag{display:inline-block;padding:6px 9px;background:#e8f0e5;border-radius:5px;color:var(--green);font-size:12px;font-weight:800}.toast{position:absolute;bottom:72px;left:50%;transform:translateX(-50%);z-index:20;background:#243d33;color:white;border-radius:8px;padding:11px 18px;font-size:13px;max-width:90%;text-align:center;box-shadow:var(--shadow)}.hidden{display:none!important}.mark-yellow{background:#fff08a!important}.mark-green{background:#bfe9aa!important}.mark-line{text-decoration:underline;text-decoration-color:#187b54;text-underline-offset:4px;text-decoration-thickness:2px}.qtitle{font-size:21px;font-weight:800;line-height:1.6;white-space:pre-wrap;margin:18px 0}.options{display:grid;gap:9px}.option{display:flex;align-items:flex-start;text-align:left;gap:10px;border:1px solid #dce4d8;background:white;padding:13px 14px;white-space:pre-wrap;line-height:1.65;font-size:15px}.letter{height:25px;flex:0 0 25px;border:1px solid #cbd8ce;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#708278}.option.selected{background:#e8f3e9;border:2px solid var(--green);padding:12px 13px}.option.selected .letter{background:var(--green);color:white;border-color:var(--green)}.option.correct{background:#e3f2df;border-color:#55a172}.option.wrong{background:#fff0ea;border-color:#d47b73;color:#9c3939}.option:disabled{opacity:1}.answer-box{background:#eff6ea;border:1px solid #dbead4;padding:12px;border-radius:8px;font-size:14px;line-height:1.65;margin-top:14px;white-space:pre-wrap}.answer-box.fail{background:#fff2ee;border-color:#f1d8cf}.qmeta{font-size:12px;color:var(--muted);display:flex;align-items:center;justify-content:space-between;gap:7px}.wide{width:100%;background:var(--paper);box-shadow:var(--shadow);border:1px solid var(--line);border-radius:9px;padding:clamp(22px,4vw,64px);overflow:auto}.wide h1{font-size:34px;margin:0 0 8px;color:#1f4939;letter-spacing:-1px}.wide h2{font-size:22px;margin:25px 0 12px}.wide p{color:#687b6e;line-height:1.7}.dashboard-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:24px 0}.metric{border:1px solid var(--line);background:#f7f9f5;border-radius:10px;padding:19px}.metric label{font-weight:700;font-size:13px;color:#6a8171}.metric strong{display:block;font-size:36px;color:var(--green);margin:8px 0}.metric small{color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.exam-wrap{display:grid;width:100%;grid-template-columns:minmax(0,1fr) 285px;gap:13px;min-height:0}.exam-main,.exam-side{background:var(--paper);box-shadow:var(--shadow);border:1px solid var(--line);border-radius:9px;padding:24px;overflow:auto;min-width:0}.exam-main .options{max-width:900px}.timer{font-size:38px;font-weight:800;color:var(--green);font-variant-numeric:tabular-nums;margin:7px 0 12px}.timer.urgent{color:var(--red)}.qgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}.qgrid button{padding:9px 0;font-size:12px;position:relative}.qgrid button.answered{background:#e1efe1;border-color:#bbd6bf;color:#236745}.qgrid button.current{outline:2px solid var(--green);outline-offset:1px}.qgrid button.flagged:after{content:"";position:absolute;right:3px;top:3px;width:7px;height:7px;background:#e0a943;border-radius:50%}.qgrid button.incorrect{background:#ffe6df;color:#a32d35}.qgrid button.right-answer{background:#dbeedb;color:#216841}.legend{font-size:11px;color:#72867a;line-height:1.6}.row{border:1px solid var(--line);background:white;border-radius:8px;padding:13px 15px;margin:8px 0;display:flex;align-items:center;justify-content:space-between;gap:12px}.row b{font-size:14px;line-height:1.55;white-space:pre-wrap}.row small{display:block;margin-top:5px;color:#768b7d;font-size:12px}.row button{flex-shrink:0;font-size:12px}.exam-start{max-width:940px;margin:auto}.overlay{position:fixed;inset:0;background:#163b2c66;display:grid;place-items:center;z-index:50;padding:20px}.dialog{background:white;border-radius:13px;width:min(530px,100%);padding:23px;box-shadow:var(--shadow)}.dialog h2{margin:0 0 12px}.dialog textarea{width:100%;min-height:190px;border:1px solid var(--line);border-radius:8px;padding:12px;line-height:1.7;resize:vertical}.dialog .actions{justify-content:flex-end}.collapsed{--side:0px}.collapsed aside{display:none}.flip{animation:flip .24s ease-out}@keyframes flip{from{opacity:.35;transform:translateX(8px) scale(.995)}to{opacity:1;transform:none}}.empty{padding:35px;text-align:center;color:#77867d}
+@media(max-width:1150px){:root{--side:205px}.date{display:none}.page{padding:20px 22px 15px}.work{padding:11px}.tools{padding:8px 12px}.annotate button{padding:6px}.exam-wrap{grid-template-columns:minmax(0,1fr) 225px}.wide{padding:24px}.bottom{padding:0 12px 10px}.arrow{min-width:85px}}
+@media(max-width:760px){.shell{display:flex;flex-direction:column;height:100dvh}header{height:58px;flex-shrink:0;padding:0 10px}.brand{font-size:16px}.logo{width:31px;height:31px}.top-actions button{font-size:11px;padding:6px}.desktop{display:none}aside{position:fixed;z-index:40;top:58px;bottom:0;width:245px;box-shadow:var(--shadow)}.shell:not(.mobile-menu) aside{display:none}main{flex:1}.tools{flex-wrap:wrap}.book{display:block;overflow:auto}.book:after{display:none}.page{min-height:55vh;overflow:visible;padding:19px}.page-body{overflow:visible}.page.right{border-top:1px solid var(--line)}.page-body h1{font-size:29px}.bottom input{display:none}.arrow{min-width:0}.work{padding:8px}.dashboard-grid{grid-template-columns:1fr}.exam-wrap{display:flex;flex-direction:column;overflow:auto}.exam-main,.exam-side{overflow:visible}.exam-side .qgrid{grid-template-columns:repeat(10,1fr)}.wide h1{font-size:27px}.page-body p,.page-body li{font-size:15px}}
+</style>
+<style id="v2-study-enhancements">
+/* Chapter groups: more breathing space without wasting the book area. */
+:root{--side:290px}
+aside{padding:24px 18px 20px;scrollbar-width:thin;scrollbar-color:#c8d6cc transparent}
+.side-head{margin:0 9px;align-items:center}
+.meter{margin:13px 9px 7px}
+.side-info{margin:0 9px 24px;line-height:1.6}
+.subject{margin:18px 2px 11px;padding:11px 10px;background:#e7eee5;border-radius:7px;color:#526d5d;font-size:11px;line-height:1.5;letter-spacing:.05px}
+.chapter-group{border:1px solid #e2e7de;border-radius:10px;background:#fcfdf9;padding:9px 7px 8px;margin:0 1px 13px}
+.chapter{font-size:13px;line-height:1.55;padding:7px 9px 9px;display:flex;align-items:baseline;gap:7px}
+.chapter em{font-size:10px;white-space:nowrap;letter-spacing:.25px;margin:0}
+.chapter-group .nav{min-height:36px;padding:10px 10px 10px 21px;border-radius:6px;font-size:12px;line-height:1.4;gap:6px}
+.chapter-group .nav+.nav{margin-top:4px}
+.chapter-group .nav b{font-size:11px;white-space:nowrap}
+.special{margin:13px 0 0;padding:12px 1px 0;border-top:1px solid #d9e3d6}
+.special .nav{padding:13px 9px;margin:3px 0;min-height:41px;font-size:13px}
+.side-foot{padding:22px 8px 4px}
+.top-actions .bookmark-shortcut{background:#fffaf0;border-color:#e9ddba;display:flex;align-items:center;gap:6px;font-weight:700;color:#6d5428;white-space:nowrap}
+.bookmark-shortcut .bookmark-icon{font-size:16px;color:#b98224;line-height:1}
+.bookmark-shortcut .bookmark-count{min-width:21px;min-height:21px;padding:2px 5px;font-size:11px;display:grid;place-items:center;background:#f2e8cf;border-radius:10px;color:#8c641f}
+.page-head button.saved{color:#b77522}
+/* Color visibility is separate from annotation creation. */
+.marker-visibility{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.marker-visibility .visibility-toggle{display:inline-flex;align-items:center;gap:5px;font-size:12px;border-color:#dce4d8;background:#fff;padding:7px 9px;font-weight:700}
+.visibility-toggle .toggle-state{font-size:10px;font-weight:800;color:#26744e;background:#e5f1e7;border-radius:4px;padding:3px 5px;min-width:25px}
+.visibility-toggle.off{background:#eef0ec;color:#8a928b;border-color:#d9ded6}
+.visibility-toggle.off .toggle-state{background:#dfe3dd;color:#737d75}
+.visibility-toggle.off .swatch{opacity:.45}
+.swatch.red{background:#ffb5b8}.swatch.yellow{background:#fff08a}.swatch.sky{background:#b9e4ff}
+.mark-red{background:#ffb5b8!important}.mark-yellow{background:#fff08a!important}.mark-sky,.mark-green{background:#b9e4ff!important}
+.shell.hide-red .mark-red,.shell.hide-yellow .mark-yellow,.shell.hide-sky .mark-sky,.shell.hide-sky .mark-green{background:transparent!important}
+.annotation-palette{position:fixed;z-index:100;display:flex;align-items:center;gap:4px;padding:7px;background:#fff;border:1px solid #d7dfd5;border-radius:12px;box-shadow:0 8px 28px #20362e35;white-space:nowrap;user-select:none;max-width:calc(100vw - 16px)}
+.annotation-palette button{display:flex;align-items:center;gap:5px;min-height:32px;padding:7px 10px;border:0;background:#fff;border-radius:7px;font-size:13px;font-weight:700;white-space:nowrap}
+.annotation-palette button:hover{background:#f1f4ef}
+.annotation-palette .divider{height:23px;width:1px;background:#e0e6dc;margin:0 1px}
+.annotation-palette .palette-swatch{display:inline-block;width:15px;height:15px;border-radius:4px;box-shadow:inset 0 0 0 1px #0001}
+.annotation-palette .palette-swatch.red{background:#ffb5b8}.annotation-palette .palette-swatch.yellow{background:#fff08a}.annotation-palette .palette-swatch.sky{background:#b9e4ff}
+.annotation-palette .erase-btn{color:#778279;font-weight:500}
+.annotation-hint{color:#76867a;font-size:11px;line-height:1.4;white-space:nowrap}
+.date.exam-date{display:flex;gap:7px;align-items:center;border:0;background:transparent;font-size:12px;line-height:1.5;white-space:nowrap;color:#647969;padding:6px 8px}
+.date.exam-date:hover{background:#eff4ed}
+.date.exam-date .date-detail{font-size:11px;color:#75887b}
+.lab-wide{padding:clamp(18px,2.15vw,36px)}
+.lab-wide h1{font-size:27px;line-height:1.4;margin:5px 0 7px}
+.lab-wide h2{font-size:18px;margin:18px 0 9px}
+.lab-progress{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:14px 0 19px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+.lab-progress button{height:33px;min-width:35px;padding:6px 8px;font-size:12px;font-weight:700}
+.lab-progress button.passed{background:#e0f0de;border-color:#b7d8bd;color:#246a44}
+.lab-progress button.current{outline:2px solid #22654f;outline-offset:1px}
+.lab-progress span{font-size:12px;color:#688475;margin-left:5px}
+.lab-grid{display:grid;grid-template-columns:minmax(250px,.83fr) minmax(380px,1.17fr);gap:19px;align-items:start}
+.lab-card{border:1px solid #dce5d9;border-radius:11px;background:#fcfdf9;padding:19px;min-width:0}
+.lab-card h2:first-child{margin-top:0}
+.lab-task{line-height:1.8;font-size:16px;font-weight:700;background:#edf3ea;border:1px solid #dce7d8;padding:13px 15px;border-radius:8px;color:#294f3e}
+.lab-table-wrap{width:100%;overflow:auto;margin:9px 0 15px}
+.lab-table{border-collapse:collapse;width:100%;font-size:12px;color:#35483b;line-height:1.45;white-space:nowrap}
+.lab-table th,.lab-table td{border:1px solid #dce6d9;padding:7px 9px;text-align:left}
+.lab-table th{background:#e8f0e5;font-weight:800;font-family:Consolas,monospace}
+.lab-table td.null{font-style:italic;color:#a19b84}
+.lab-editor{display:block;width:100%;min-height:175px;resize:vertical;outline:0;border:1px solid #374c40;border-radius:8px;background:#23382f;color:#e6f3e2;padding:16px;font:15px/1.7 Consolas,"Cascadia Code",monospace;tab-size:2;white-space:pre}
+.lab-editor:focus{border-color:#76c298;box-shadow:0 0 0 3px #9ed5b24d}
+.lab-editor::placeholder{color:#9daf9f}
+.lab-result{border-radius:9px;border:1px solid #e0e6dc;background:white;padding:13px;margin-top:12px;min-height:80px}
+.lab-status{font-size:14px;font-weight:800;padding:10px;border-radius:6px;margin-bottom:9px;background:#f1f4ee;color:#6b7e70}
+.lab-status.pass{background:#e4f2df;color:#237344}.lab-status.fail{background:#ffebe8;color:#ad413a}
+.lab-card details{border:1px solid #e0e7dc;border-radius:8px;margin:9px 0;background:#fff}
+.lab-card details summary{cursor:pointer;font-size:13px;font-weight:700;padding:11px 13px;color:#315b47}
+.lab-card details>div{padding:0 13px 12px;font-size:13px;line-height:1.7}
+.lab-card details pre{font-size:13px;margin:7px 0;overflow:auto}
+.schedule-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:25px 0}
+.schedule-card{border:1px solid #dce4d8;border-radius:12px;background:#f9fbf6;padding:21px;min-width:0}
+.schedule-card.chosen{border:2px solid #337456;background:#f0f7ee;padding:20px}
+.schedule-card h2{margin:0 0 10px;color:#244b36}
+.schedule-card .exam-day{font-size:29px;font-weight:800;color:#17664d;letter-spacing:-.6px;margin:7px 0 15px}
+.schedule-card dl{display:grid;grid-template-columns:95px 1fr;gap:8px;margin:10px 0 19px;font-size:14px;line-height:1.55}
+.schedule-card dt{color:#718679}.schedule-card dd{margin:0;font-weight:700}
+.schedule-card .tag{float:right;font-size:11px}
+@media(max-width:1250px){.date.exam-date .date-detail{display:none}}
+@media(max-width:1000px){.lab-grid{grid-template-columns:1fr}.schedule-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.date.exam-date{display:none}}
+@media(max-width:1150px){:root{--side:244px}aside{padding:20px 12px 16px}.chapter-group{padding:7px 5px}.chapter-group .nav{padding-left:15px}.annotation-hint{display:none}.marker-visibility .visibility-toggle{padding:6px 7px}.top-actions .bookmark-shortcut{padding:7px 10px}}
+@media(max-width:760px){aside{width:265px}.subject{margin-top:13px}.tools .annotate{gap:3px}.marker-visibility{gap:3px}.marker-visibility .visibility-toggle{padding:6px;font-size:11px}.annotation-palette{gap:2px;padding:5px}.annotation-palette button{padding:6px 7px;font-size:12px}.top-actions .bookmark-shortcut{padding:6px}.top-actions .bookmark-shortcut .bookmark-count{min-width:16px;min-height:16px;font-size:10px;padding:1px 3px}.top-actions .bookmark-shortcut .bookmark-icon{font-size:13px}.top-actions .bookmark-shortcut{gap:3px}.brand small{letter-spacing:.8px}.top-actions{gap:3px}}
+</style><style id="study-v02">
+@font-face{font-family:Study;src:url(../assets/sqld-v02/9599f12fd42fc0bce1cd.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--side:clamp(275px,16.6vw,316px);--green:#6454d9;--purple:#6454d9;--night:#24263b;--ink:#26283b;--muted:#787e94;--line:#e6e7f0;--paper:#fff;--shadow:0 6px 18px #24204708,0 1px 4px #24204705;font-family:Study,Pretendard,sans-serif;font-synthesis:none;--dim:#646982;--tint:#f0eeff;--soft:#f5f6fc;--wash:#f9f9fe;--gap:clamp(24px,2.15vw,42px)}
+body{background:#f2f3fa;letter-spacing:-.025em;word-break:keep-all}
+button,select,textarea{font-family:inherit;letter-spacing:inherit}button{font-size:14px;font-weight:550;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:background .16s,color .16s,box-shadow .16s;border-radius:10px;padding:10px 15px}button:hover:not(:disabled),.annotate button:hover:not(:disabled),.annotation-palette button:hover{background:var(--tint);color:var(--purple)}button.primary{box-shadow:0 3px 7px #4a3ac41a}button.primary:hover:not(:disabled){background:#5141c5;color:white}button:focus-visible{outline-color:#9c94ed}.ico{vertical-align:middle;flex:none}
+.shell{grid-template-rows:76px minmax(0,1fr);background:var(--soft)}
+header{padding:0 var(--gap) 0 0;gap:0;justify-content:initial;background:#fff;z-index:4}
+.brand{width:var(--side);padding:0 21px 0 28px;gap:10px;letter-spacing:-.65px;color:#20213b;font-size:20px;font-weight:760}
+.wordmark{font-size:21px;font-weight:820;letter-spacing:-.9px}.wordmark em{font-size:19px;font-style:normal;font-weight:710;letter-spacing:-.9px}
+.logo{width:36px;height:36px;border-radius:11px;background:linear-gradient(145deg,#9581ff,#5348d6);box-shadow:0 3px 6px #7162d51f;color:white;display:grid;place-items:center}
+.brand button,.iconButton{background:transparent;border:0;padding:7px;color:#6e748e;margin-left:auto}
+.brand button{margin-right:-6px}
+#mainTabs{display:flex;height:100%;margin-left:var(--gap);gap:clamp(20px,2.4vw,49px)}
+#mainTabs button{height:100%;padding:0 1px;position:relative;background:transparent;border:none;color:#777c92;border-radius:0;font-size:15.5px;font-weight:590;white-space:nowrap}
+#mainTabs button.here,#mainTabs button:hover{color:var(--purple);font-weight:720}
+#mainTabs .here:after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:var(--purple);border-radius:3px}
+.top-actions{margin-left:auto;gap:8px;align-items:center}
+.top-actions button,.top-actions button.bookmark-shortcut{font-size:14px;padding:9px 11px;gap:7px;background:transparent;border:none;color:#4c506a;font-weight:570}
+.top-actions button.bookmark-shortcut .bookmark-count{background:var(--tint);font-size:11px;color:var(--purple);font-weight:750}
+.top-actions .iconButton{border-left:1px solid var(--line);border-radius:0;padding:3px 0 3px 20px;margin-left:5px}
+.top-actions .iconButton:hover{background:none}
+aside{background:white;padding:23px 20px 20px;scrollbar-gutter:stable;border-color:var(--line);display:block;scrollbar-color:#d9dbe8 transparent}
+.goal{width:100%;background:linear-gradient(113deg,#f0eefe,#e5e4ff);border:none;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:0;align-items:flex-start;padding:19px 20px;border-radius:15px;text-align:left;isolation:isolate}
+.goal:hover:not(:disabled){background:#e8e5ff;box-shadow:inset 0 0 0 1px #ccc4ff}
+.goal-head{display:flex;align-items:center;gap:3px;font-weight:650;font-size:13px;line-height:20px;color:#393662;z-index:1}
+.goal strong{font-size:32px;color:#5747d2;letter-spacing:-1.15px;line-height:1.15;margin:6px 0;font-weight:780;font-variant-numeric:tabular-nums}
+.goal small{color:#69678d;font-size:12px;font-weight:510;letter-spacing:.1px}
+.art{position:absolute;right:4%;top:50%;width:102px;height:106px;transform:translateY(-50%);pointer-events:none;z-index:-1}
+.volume{position:absolute;width:70px;height:37px;left:18px;transform:rotate(-12deg) skewY(-2deg);border-radius:5px;border:3px solid var(--spine);background:var(--spine);box-shadow:0 6px 5px #49408924}
+.volume:before{content:"";position:absolute;left:1px;right:-1px;height:12px;bottom:0;background:repeating-linear-gradient(0deg,#fff 0 2px,#e5e3fa 2px 3px);border-radius:5px 1px 1px 5px;box-shadow:inset 4px 0 4px #50459c33;transform:skewX(-5deg)}
+.volume:after{content:"";position:absolute;top:-2px;left:0;height:23px;width:100%;transform-origin:bottom left;transform:skewX(32deg);border-radius:5px 3px 3px 2px;background:linear-gradient(130deg,var(--cover),var(--tone));box-shadow:inset 0 1px 2px #fff6}
+.bottom-book{top:57px;--spine:#7662e0;--cover:#9b90ff;--tone:#7160d7}
+.mid-book{top:39px;left:12px;--spine:#f8ad4e;--cover:#ffda83;--tone:#ffbc5d;transform:rotate(4deg) skewY(-2deg)}
+.top-book{top:19px;left:17px;--spine:#5746c5;--cover:#a89afa;--tone:#6e5de6}
+.pencil{position:absolute;top:28px;right:13px;width:11px;height:59px;transform:rotate(30deg);border-radius:3px;background:linear-gradient(90deg,#eca247,#ffe27d 44%,#ffb238 75%);box-shadow:2px 3px 3px #251c762f;border-top:7px solid #f48191}
+.pencil:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:#f2f1fd}.pencil:after{content:"";position:absolute;bottom:-13px;left:0;width:11px;height:14px;background:linear-gradient(#ffe3ba 65%,#57517e 65%);clip-path:polygon(0 0,100% 0,50% 100%)}
+.spark,.spark:before,.spark:after{display:block;background:#a092ef;clip-path:polygon(50% 0,62% 36%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 36%);position:absolute;width:17px;height:17px;top:7px;left:-2px}
+.progressBlock{display:block;text-align:left;width:100%;border:none;padding:18px 7px 19px;background:transparent;border-bottom:1px solid var(--line);border-radius:0;margin-bottom:4px}
+.progressBlock>span:first-child{display:flex;justify-content:space-between;font-size:13px;font-weight:620;color:#555873}.progressBlock b{color:var(--purple);font-size:14px;font-weight:720}.meter{background:#ececf6}.progressBlock .meter{display:block;margin:10px 0 0;height:5px}.meter i{border-radius:10px;background:linear-gradient(90deg,#6855dc,#9785fc);min-width:3px}
+.subject{background:transparent;color:#858aa1;display:flex;align-items:center;font-size:12px;font-weight:620;margin:24px 7px 9px;padding:0;gap:7px;line-height:19px;letter-spacing:-.1px}
+.subject span{color:#7f72d5;font-weight:700;font-size:11px;white-space:nowrap}.unit{padding:0;margin:0 0 5px}
+.unitTitle{padding:13px 7px;display:flex;justify-content:flex-start;width:100%;text-align:left;gap:10px;font-size:14.5px;line-height:1.4;background:transparent;border:0;font-weight:615;letter-spacing:-.4px}
+.unitTitle span{color:#989bb0;font-weight:650;font-size:13px;letter-spacing:0}
+.unitTitle svg{margin-left:auto;color:#9096ad;transition:transform .2s}.unitTitle[aria-expanded=true] svg{transform:rotate(180deg)}.selected-unit .unitTitle span,.selected-unit .unitTitle{color:#5344c9;font-weight:720}
+.subnav{margin:0 0 7px 14px;padding:0 0 0 12px;border-left:1px solid #e2e2ef}
+.nav,.special .nav{display:flex;justify-content:flex-start;gap:10px;align-items:center;padding:12px 9px;font-weight:550;font-size:14px;color:#545a74;border-radius:9px;margin:1px 0;min-height:0}
+.nav svg{color:#878ca3}.nav small{margin-left:auto;font-weight:490;font-size:12px;color:#8b90a8;letter-spacing:.05px}
+.nav.active{background:var(--tint);color:#5b49cf;font-weight:660}.nav.active small,.nav.active svg{color:#6756db}
+.subnav .nav{font-size:13.5px;padding:11px 12px}.special{border-color:var(--line);margin-top:17px;padding-top:12px}.side-foot{color:#888da2;padding:28px 9px 8px;line-height:1.7;font-size:11px}
+main{background:linear-gradient(139deg,#f6f6fc,#eeeff8)}
+.tools{min-height:74px;padding:14px var(--gap);background:none;border:0}
+.crumb,.annotate{display:flex;align-items:center;gap:10px}.crumb{font-size:14px;font-weight:530;color:#81869e}.crumb svg{color:#a1a6ba}.crumb strong{font-size:16px;font-weight:670;color:#343650}.annotate{gap:12px}
+.markerLabel{color:#71768f;display:flex;align-items:center;gap:6px;font-size:13px;font-weight:550}
+.annotate button,.annotate button.memoButton{background:#ffffffd9;font-size:13px;border-color:#e0e1ef;padding:9px 13px;color:#555970;font-weight:580}
+.marker-visibility{gap:6px;flex-wrap:nowrap}
+.marker-visibility button.visibility-toggle{display:flex;gap:6px;align-items:center;padding:7px 9px;border-radius:9px;font-weight:520;color:#5d627d;font-size:12px;line-height:1.4}
+.swatch{margin:0;width:11px;height:11px;border-radius:50%}.swatch.red{background:#ff868e}.swatch.yellow{background:#fcce45}.swatch.sky{background:#66bcff}
+.visibility-toggle .toggle-state{font-size:0;display:block;min-width:23px;width:23px;height:14px;position:relative;border-radius:12px;background:#7462dc;transition:background .2s;padding:0}
+.toggle-state:before{content:"";position:absolute;width:10px;height:10px;right:2px;top:2px;background:white;border-radius:50%;box-shadow:0 1px 3px #20203b27;transition:transform .2s}
+.off .toggle-state:before{transform:translateX(-9px)}.visibility-toggle.off .toggle-state{background:#c9cbd9}
+.marker-visibility .visibility-toggle.off{background:#f8f9fc;border-color:var(--line);color:#8489a4}
+.annotation-palette{border-color:var(--line);box-shadow:0 8px 28px #24224622}
+.annotation-palette .divider{background:var(--line)}.annotation-palette .erase-btn{color:#62677e}.annotation-palette .palette-swatch{border-radius:50%}
+.work{padding:0 var(--gap) 7px;overflow:visible;isolation:isolate}
+.book{overflow:visible;gap:7px;border:none;background:transparent;box-shadow:none;border-radius:14px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.book:after{display:none}
+.page,.page.left,.page.right{background:#fff;border:1px solid #e3e3ee;border-radius:14px;box-shadow:0 3px 0 -1px white,0 4px 0 -1px #d9dae8,0 7px 0 -2px #fdfdff,0 8px 0 -2px #dcdeeb,0 14px 28px -10px #3433661a;min-height:0;padding:clamp(22px,3.3vh,38px) clamp(30px,2.65vw,55px) 21px}
+.page.left{padding-right:clamp(33px,2.95vw,60px);border-radius:14px 8px 8px 14px}.page.right{padding-left:clamp(33px,2.95vw,60px);border-radius:8px 14px 14px 8px}
+.binding{position:absolute;inset:5.7% auto 5.7% 50%;transform:translateX(-50%);display:flex;flex-direction:column;justify-content:space-between;pointer-events:none;z-index:2}
+.binding i{width:32px;height:7px;display:block;position:relative;border-radius:6px;background:linear-gradient(#b0afc3 0%,#ececf4 28%,#d3d3e1 50%,#9d9eb7 85%,#c9c9db);box-shadow:0 2px 3px #3533553d,inset 0 0 0 1px #76769822}
+.binding i:before,.binding i:after{content:"";position:absolute;top:-2px;width:11px;height:11px;border-radius:50%;background:#8c8ca7;box-shadow:inset 0 2px 4px #53557488,0 1px 0 #fff;z-index:-1}
+.binding i:before{left:-2px}.binding i:after{right:-2px}
+.page-head{padding:0 0 5px;border:none;color:#6855dc;font-size:13px;font-weight:710;letter-spacing:.2px;min-height:28px}
+.page-head>span{display:flex;align-items:center;gap:8px}.page-head>span:before{content:"";display:block;width:16px;height:2px;background:#7765ee;border-radius:5px}
+.page-head .ribbon{color:#b2b6c9;padding:4px;margin:-4px;align-self:flex-start;border-radius:6px}.page-head button.saved{color:var(--purple)}.ribbon.saved .ico{fill:var(--purple)}.ribbon:hover{color:var(--purple);background:var(--tint)}
+.page-body{padding:4px 5px 14px 0;margin-right:-5px;scrollbar-color:#d8d9ec transparent;scrollbar-width:thin;word-break:keep-all;overflow-wrap:anywhere;color:#45495f}
+.page-body>.tag:first-child{display:none}.page-body h1{font-size:clamp(26px,1.8vw,36px);letter-spacing:-1.15px;line-height:1.3;font-weight:755;color:#202237;margin:3px 0 7px}
+.page-body h2{font-size:clamp(18px,1.13vw,22px);font-weight:710;letter-spacing:-.55px;line-height:1.4;margin:clamp(18px,2.75vh,32px) 0 9px;color:#27293d}
+.page-body h2 .section-num{color:var(--purple);font-weight:730;margin-right:7px;font-size:.93em;letter-spacing:0}
+.page-body p,.page-body li{font-size:clamp(15px,.936vw,18px);line-height:1.73;letter-spacing:-.28px;font-weight:430;margin:6px 0;color:#44485e}
+.page-body p.lead{font-size:clamp(14px,.88vw,16px)!important;color:#7b8097!important;line-height:1.6;margin:0 0 14px!important}
+.page-body b{font-weight:690}.page-body .important,.important{color:#df4554;font-weight:680}
+.page-body ul{padding-left:19px}.page-body li::marker{color:#8975ea;font-size:.86em}
+.page-body table,.lab-table{border:0;border-spacing:0;border-collapse:separate;border-radius:11px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--line);font-size:clamp(14px,.84vw,16px);line-height:1.45;margin:15px 0 16px}
+.page-body :is(th,td),.lab-table :is(th,td){border:0;padding:clamp(8px,1.04vh,12px) 16px}
+.page-body tr+tr td,.lab-table tbody tr+tr td{border-top:1px solid #ecedf5}
+.page-body td:first-child{font-weight:605;color:#383c56}
+.page-body th,.lab-table th{background:#f0effc;color:#514e84;font-weight:665}
+.page-body th:first-child{width:32%}.page-body th:not(:last-child),.page-body td:not(:last-child){border-right:1px solid #e8e8f3}
+.page-body table:has(th:nth-child(3)) th:first-child{width:auto}
+.page-body .formula{color:#574ac3;background:#f5f4ff;border:0;font-size:clamp(14px,.9vw,17px);line-height:1.65;border-radius:10px;margin:16px 0;padding:15px 18px;font-weight:640}
+.page-body .formula.important{color:#dd4256}
+.page-body .tip{position:relative;border:0;background:#fff8e7;border-radius:11px;color:#635340;font-size:clamp(14px,.84vw,16px);line-height:1.65;margin:20px 0 0;padding:16px 19px 17px 48px;letter-spacing:-.18px}
+.page-body .tip:before{content:"";width:22px;height:22px;position:absolute;left:17px;top:16px;background:var(--lamp) no-repeat center/contain}
+.page-body .tip b:first-child{color:#946112;font-size:14px;line-height:1.5;margin-bottom:4px;font-weight:730}
+.page-body .tip .important{color:#d63f54}
+.page-foot{border-top:1px solid #edecf4;font-size:11.5px;letter-spacing:.25px;line-height:1.4;color:#9296aa;padding:13px 0 0;align-items:center}
+.page-foot b{font-size:13px;color:#767b95;letter-spacing:.5px;font-weight:630}.right .page-foot{flex-direction:row-reverse}
+.bottom{height:80px;flex-shrink:0;padding:0 var(--gap);display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.bottom>button:first-child{justify-self:start}.bottom>button:last-child{justify-self:end}.bottom .center{font-size:14px;letter-spacing:0;gap:14px;color:#858aa2;font-variant-numeric:tabular-nums}.center b{color:var(--purple);font-weight:670}
+.bottom .arrow{font-size:14px;font-weight:630;min-width:108px;padding:12px 17px;box-shadow:0 2px 4px #32366706;border-color:#dedfeb}
+.bottom .arrow.primary{border-color:var(--purple);box-shadow:0 4px 12px #6954dc25}.bottom button:disabled{opacity:.68}
+.bottom input[type=range]{appearance:none;height:5px;border-radius:6px;background:linear-gradient(to right,#7666df var(--percent),#dcddeb var(--percent));cursor:pointer;width:clamp(160px,22vw,375px)}
+.bottom input::-webkit-slider-thumb{appearance:none;width:15px;height:15px;background:var(--purple);border-radius:50%;border:2px solid white;box-shadow:0 1px 5px #2a235b3a}
+
+.wide,.exam-main,.exam-side{border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:white;scrollbar-color:#d6d7ea transparent;scrollbar-width:thin}
+.wide{padding:clamp(24px,2.6vw,56px)}.wide h1,.schedule-card h2,.wide h2,.lab-card h2{color:var(--night);font-weight:730}.wide h1{letter-spacing:-1.1px}.wide p,.legend,.qmeta,.metric label,.schedule-card dt,.row small,.empty{color:var(--dim)}.wide p{font-size:15px}
+.wide .legend,.legend{font-size:12.5px;line-height:1.65}
+.tag,.exam-main .tag,.qmeta .tag{color:#624dca;background:#f0eeff;border-radius:7px;padding:7px 11px;font-size:13px;font-weight:645}.qtitle{font-size:clamp(19px,1.25vw,23px);letter-spacing:-.4px;font-weight:685;line-height:1.55;margin:21px 0 25px;color:var(--night)}
+.page-body .options,.options{gap:12px}.options button.option{justify-content:flex-start;align-items:center;border-color:#e3e4ee;border-radius:12px;padding:16px;font-size:16px;font-weight:490;color:#43465e;line-height:1.55;gap:13px}
+.letter{font-size:13px;font-weight:620;color:#737992;border:0;background:#f3f4fa;flex-basis:29px;height:29px}
+.options .option.selected{border:1px solid #8472ef;background:#f4f2ff;color:#503ec2;box-shadow:inset 0 0 0 .5px #8472ef}.options .option.correct{background:#eaf9f3;color:#227557;border-color:#8fceb7}.options .option.correct .letter{background:#289775;color:white}.options .option.wrong{background:#fff2f3;color:#c54455;border-color:#efa4ae}.options .option.wrong .letter{background:#dd5063;color:white}
+.answer-box{background:#edfaf6;color:#2b6552;padding:17px;border:none;line-height:1.75;border-radius:12px}.answer-box.fail{background:#fff1ef;color:#994553}
+.metric,.lab-card,.schedule-card{border-color:var(--line);border-radius:14px;background:#fafaff}.metric{padding:23px}.metric strong{letter-spacing:-.8px;font-size:clamp(25px,2.1vw,36px);font-weight:735}
+.row{padding:17px 18px;gap:12px;border-radius:12px}.row b{font-size:15px;font-weight:610}.row small{font-size:13px}.row button{font-size:13px;color:var(--purple)}
+.lab-grid{gap:22px}.lab-card{padding:22px;background:#fff}.lab-wide{padding:26px 30px}.lab-task,.schedule-card.chosen{background:#f4f2ff;color:#494572;border-color:#e8e4ff}
+.lab-task{font-weight:585;line-height:1.65;padding:16px}
+.lab-editor,pre{background:#262940;color:#ecebff;border:none;font:15px/1.65 Consolas,monospace;border-radius:11px}.lab-editor{min-height:215px}.lab-editor:focus{box-shadow:0 0 0 3px #a79eef77}.lab-editor::placeholder{color:#adb0c9}
+.lab-result,.lab-card details{border-color:var(--line);border-radius:10px}.lab-card details summary{font-size:14px;color:#514888;font-weight:600;padding:14px 16px}
+.lab-status:not(.pass,.fail){background:#f5f5fc;color:var(--dim);font-weight:530}.lab-table{margin:0;font-size:13px}.lab-table :is(th,td){padding:8px 11px}.lab-progress button.current{outline-color:var(--purple)}.lab-progress span{color:var(--dim)}
+.qgrid button{padding:10px 0;display:block}.qgrid button.answered{background:var(--tint);border-color:#e2def9;color:var(--purple)}.exam-side .timer{font-size:40px}.exam-main,.exam-side{padding:28px}.exam-main .page-body{padding-top:0}.exam-wrap{grid-template-columns:minmax(0,1fr) 310px;gap:20px}
+.schedule-card.chosen{border-color:#9588eb}.schedule-card .exam-day{color:var(--purple)}.schedule-card dd{color:var(--night)}
+.toast{background:#242438;border-radius:11px;padding:14px 20px;bottom:84px}.overlay{z-index:110;background:#1f1d4055;backdrop-filter:blur(4px)}.dialog{border-radius:19px;padding:30px}.dialog textarea{background:#f9f9ff;border-color:#e6e6f3;outline-color:#8b80ec}.dialog h2{font-size:20px}.dialog .actions{margin-bottom:0}.actions a{color:#6655d3}
+@media(min-width:761px) and (max-width:1220px){
+ :root{--side:245px;--gap:19px}.brand{padding:0 14px 0 18px}.brand .wordmark{font-size:19px}.brand .wordmark em{font-size:17px}aside{padding:17px 12px}.goal{padding:15px}.art{transform:translateY(-50%) scale(.83);right:0}.top-actions .statusShortcut{display:none}.page.left,.page.right{padding:20px 26px 16px}.page.left{padding-right:29px}.page.right{padding-left:29px}.page-body h1{font-size:24px}.page-body :is(p,li){font-size:14px}.page-body :is(th,td){padding:8px 10px;font-size:13.5px}.page-body h2{font-size:17px}.markerLabel{font-size:0;gap:0}.exam-wrap{grid-template-columns:minmax(0,1fr) 252px}.exam-side{padding:18px}.binding i{width:26px}.unitTitle{font-size:13.5px}.subnav .nav{padding:10px 7px}
+}
+@media(max-height:900px) and (min-width:761px){
+ .shell{grid-template-rows:62px minmax(0,1fr)}.tools{min-height:59px;padding-block:10px}.bottom{height:63px}.bottom button.arrow{padding-block:10px}
+ .page.left,.page.right{padding-top:17px;padding-bottom:14px}.page-head{min-height:21px;padding-bottom:3px}.page-body h1{font-size:clamp(23px,1.85vw,30px);margin:0 0 4px}.page-body p.lead{font-size:14px!important;margin:0 0 11px!important}.page-body h2{margin:16px 0 6px;font-size:17.5px}.page-body p,.page-body li{font-size:14.5px;line-height:1.58;margin:4px 0}.page-body table{margin:10px 0;font-size:13.5px}.page-body table :is(td,th){padding:7px 12px}.page-body .formula{margin:11px 0;padding:10px 13px;font-size:14px}.page-body .tip{margin-top:12px;padding:11px 14px 11px 40px;font-size:13.5px;line-height:1.55}.page-body .tip:before{top:11px;left:13px;width:19px;height:19px}.page-body .tip b:first-child{margin-bottom:2px;font-size:13px}.page-foot{padding-top:8px}.binding i:nth-child(3n){display:none}.page-body{padding-bottom:8px}
+}
+@media(max-width:1030px){#mainTabs{gap:17px;margin-left:15px}#mainTabs button{font-size:14px}.top-actions .statusShortcut{display:none}.tools .crumb{min-width:0;flex-shrink:1}.crumb strong{overflow:hidden;text-overflow:ellipsis}.annotate{flex-shrink:0;gap:6px}.lab-grid{grid-template-columns:1fr}}
+@media(min-width:761px) and (max-width:940px){:root{--side:225px;--gap:14px}.top-actions .iconButton{display:none}#mainTabs button{font-size:13px}.art{right:-9px}.markerLabel{display:none}.marker-visibility button.visibility-toggle{font-size:0;gap:3px}.crumb>span:first-child,.crumb>.ico{display:none}.unitTitle{font-size:13px;gap:6px}.subnav{margin-left:6px;padding-left:6px}.page.left,.page.right{padding-inline:21px}.binding i{width:21px}.brand{padding-left:12px}.wordmark{white-space:nowrap}}
+@media(max-width:760px){
+ :root{--gap:13px}.shell{display:flex}.shell:has(aside:not(.hidden)).mobile-menu aside{display:block}header{height:60px;padding:0 12px;justify-content:space-between}.brand{padding:0;gap:7px;width:auto}.brand button{order:-1;margin:0;padding:4px}.logo{width:30px;height:30px;border-radius:9px}.wordmark,.wordmark em{font-size:17px}.desktop,#mainTabs,.top-actions button.desktop{display:none}.top-actions .bookmark-shortcut{font-size:13px;padding:7px 4px}aside{top:60px;padding:14px;width:min(296px,88vw);border-right:1px solid var(--line);box-shadow:7px 10px 30px #1d20351f}
+ .mobile-menu main:after{content:"";position:absolute;inset:0;background:#23244138;z-index:23}.tools{min-height:50px;gap:7px;padding:10px var(--gap);flex-wrap:wrap}.crumb{font-size:12px;gap:4px}.crumb strong{font-size:14px}.annotate{gap:5px;flex:1 1 auto;justify-content:flex-end;flex-wrap:wrap}.markerLabel{display:none}.marker-visibility{gap:4px}.marker-visibility button.visibility-toggle{padding:6px 8px;font-size:0;gap:5px}.annotate button.memoButton{font-size:12px;padding:6px 8px}
+ .work{overflow:hidden;padding-bottom:5px}.book{overflow:auto;border-radius:12px;display:block}.page.left,.page.right{border-radius:11px;border:1px solid var(--line);padding:20px 21px 14px;min-height:auto;overflow:visible;box-shadow:none;margin-bottom:9px}.binding{display:none}.page-body{overflow:visible;padding-right:0;margin:0}.page-body h1{font-size:25px}.page-body :is(p,li){font-size:15px}.page-body :is(th,td){padding:8px;font-size:13px}.page-body .tip{padding-left:40px}.page-body .tip:before{left:11px}
+ .bottom{height:57px}.bottom .arrow{min-width:0;padding:9px 10px;font-size:13px;gap:3px}.bottom .center{gap:6px;font-size:12px}.bottom .center b:after{content:" /";color:#9799a9}.bottom button{padding:8px;font-size:12px}.bottom input[type=range]{display:none}
+ .lab-grid{grid-template-columns:1fr}.lab-wide,.wide,.exam-main,.exam-side{padding:18px}.lab-card{padding:12px}.exam-wrap{display:flex;flex-direction:column;overflow:auto}.exam-main,.exam-side{flex-shrink:0}.lab-table :is(th,td){padding:6px 7px;font-size:12px}.dashboard-grid{gap:10px}.metric{padding:14px}.metric strong{font-size:24px}.options button.option{font-size:14px;padding:12px}.annotation-palette{flex-wrap:wrap}.annotation-palette button{padding:5px 7px;gap:3px;font-size:12px}.annotation-palette .palette-swatch{width:13px;height:13px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+#sidebar .subject:has(>span){margin:24px 5px 10px;gap:9px;font-size:15px;font-weight:740;color:#292a43;letter-spacing:-.4px;line-height:1.45}
+#sidebar .subject>span{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;padding:5px 9px;border-radius:7px;background:#5948c9;color:white;font-size:13px;font-weight:730;letter-spacing:-.18px;line-height:18px}
+#sidebar .subject:not(:has(>span)){font-size:14px;color:#4d5070;font-weight:700}
+@media(min-width:761px){.shell.collapsed main{grid-column:2;grid-row:2}.shell.collapsed .brand{width:246px}.shell.collapsed #sidebar{display:none}}
+@media(min-width:761px) and (max-width:1220px){#sidebar .subject:has(>span){font-size:14px;gap:7px;margin-inline:2px}#sidebar .subject>span{padding:4px 7px;font-size:12.5px}}
+@media(min-width:761px) and (max-width:940px){#sidebar .subject:has(>span){font-size:13.5px;gap:6px}#sidebar .subject>span{padding:4px 6px}}
+.annotate button.primary{background:var(--purple);border-color:var(--purple);color:white}
+.annotate button.primary:hover:not(:disabled){background:#5141c5;color:white}
+.page:has(.qtitle) .page-head{display:none}
+.page .qtitle{min-height:3.1em}
+.page-body,.wide,aside{scrollbar-width:thin}
+.page-body::-webkit-scrollbar,aside::-webkit-scrollbar,.wide::-webkit-scrollbar{width:5px;height:5px}
+.page-body::-webkit-scrollbar-thumb,aside::-webkit-scrollbar-thumb,.wide::-webkit-scrollbar-thumb{background:#d5d5e6;border-radius:8px}
+@media(min-width:761px) and (max-width:1650px){.art{right:0;transform:translateY(-50%) scale(.79)}.goal{padding-left:16px}}
+@media(min-width:761px) and (max-width:1230px){.art{right:-9px;transform:translateY(-50%) scale(.67)}.goal strong{font-size:28px}.goal{padding-left:13px}}
+@media(min-width:761px) and (max-width:940px){.art{right:-16px;transform:translateY(-50%) scale(.55)}.goal-head{font-size:12px}}
+@media(min-width:761px) and (min-height:901px){
+ .page.left,.page.right{padding-top:clamp(21px,2.8vh,32px)}
+ .page-body h2{margin-top:clamp(17px,2.1vh,27px)}
+ .page-body :is(th,td){padding-block:clamp(7px,.82vh,10px)}
+ .page-body .tip{padding-block:13px;margin-top:15px}
+ .page-body .tip:before{top:13px}
+ .page-body li{margin:4px 0}
+ .page-body table{margin-block:13px}
+ .page-body .formula{padding-block:13px;margin-block:14px}
+}
+@media(min-width:761px) and (max-height:965px) and (min-height:901px){
+ .shell{grid-template-rows:67px minmax(0,1fr)}.tools{min-height:62px;padding-block:10px}.bottom{height:68px}
+ .page-body p,.page-body li{font-size:16px;line-height:1.61}.page-body table{font-size:14.5px}.page-body h1{font-size:30px}.page-body h2{font-size:19px}.page-body .tip{font-size:14px}
+}
+@media(min-width:761px) and (max-height:809px){
+ .page.left,.page.right{padding-top:15px;padding-bottom:11px}.page-body p,.page-body li{line-height:1.5}.page-body table :is(td,th){padding-block:5px}.page-body h2{margin-top:12px}.page-body .tip{padding-block:10px}.page-body .formula{padding-block:9px}.page-body p.lead{margin-bottom:8px!important}.page-body ul{margin:5px 0}.page-body .tip:before{top:10px}
+}
+@media(max-width:760px){.top-actions button.statusShortcut{display:none}.shell.mobile-menu aside{z-index:45}.marker-visibility button.visibility-toggle{font-size:0;min-height:30px}.bottom .center{white-space:normal}.nav{width:100%}}
+
+:root{--lamp:url("../assets/sqld-v02/d994fdc964531014b1c5.svg")}
+</style></head><body>
+<div class="shell" id="shell"><header><div class="brand"><div class="logo"><svg class="ico" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></svg></div><span class="wordmark">SQLD <em>합격노트</em></span><button onclick="toggleSide()" title="목차 접기 또는 펼치기" aria-label="목차 접기 또는 펼치기"><svg class="ico" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1M9 4v16"/></svg></button></div><nav id="mainTabs" aria-label="학습 메뉴"></nav><div class="top-actions"><button class="statusShortcut desktop" onclick="goSpecial('home')"><svg class="ico" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19v-6m8 6V5m8 14V9"/></svg>학습 현황</button><button class="bookmark-shortcut" onclick="goSpecial('saved')"><svg class="ico" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z"/></svg>책갈피 <span class="bookmark-count" id="bookmarkCount">0</span></button><button class="iconButton desktop" title="전체 화면" aria-label="전체 화면" onclick="fullscreen()"><svg class="ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9V4h5M15.5 4h5v5M3.5 15v5h5m7 0h5v-5"/></svg></button></div></header><aside id="sidebar"></aside><main><div class="tools" id="tools"></div><div class="work" id="work"></div><div class="bottom" id="bottom"></div><div class="toast hidden" id="toast" role="status"></div></main></div>
+<div id="annotationPalette" class="annotation-palette hidden" role="toolbar" aria-label="선택한 텍스트에 표시" onmousedown="event.preventDefault()">
+ <button onclick="annotate('mark-red')" title="빨간 형광펜"><i class="palette-swatch red"></i>빨강</button>
+ <button onclick="annotate('mark-yellow')" title="노란 형광펜"><i class="palette-swatch yellow"></i>노랑</button>
+ <button onclick="annotate('mark-sky')" title="하늘색 형광펜"><i class="palette-swatch sky"></i>하늘</button>
+ <span class="divider"></span><button onclick="annotate('mark-line')" title="밑줄 표시"><span class="uline">밑줄</span></button>
+ <button class="erase-btn" onclick="eraseMarks()" title="선택 범위의 표시 지우기">지우기</button>
+</div>
+<div class="overlay hidden" id="overlay"><div class="dialog" role="dialog" aria-modal="true"><h2>학습 메모</h2><textarea id="memo" placeholder="기억하고 싶은 내용을 적어보세요."></textarea><div class="actions"><button onclick="closeNote()">닫기</button><button class="primary" onclick="saveNote()">저장</button></div></div></div>
+<script>
+const T=(title,lead,body)=>({title,lead,body});
+const chapters=[];
+// CHAPTER 1 — 데이터 모델링의 이해
+chapters.push({title:"데이터 모델링의 이해",subject:1,pages:[
+T("데이터 모델의 이해","서비스 기획자가 보는 데이터베이스 설계도.",`<h2><span class="section-num">01</span> 데이터 모델링이란?</h2><p>현실의 업무에서 필요한 정보를 뽑아 <b class="important">구조, 관계, 규칙</b>을 표현하는 과정이다.</p><table><tr><th>특징</th><th>의미</th></tr><tr><td>추상화</td><td>필요한 핵심을 뽑음</td></tr><tr><td>단순화</td><td>이해하기 쉬운 표현 사용</td></tr><tr><td>명확화</td><td>모호하지 않게 표현</td></tr></table><h2><span class="section-num">02</span> 모델링의 단계</h2><p><b>개념적 모델</b>은 업무 중심의 큰 그림, <b>논리적 모델</b>은 엔터티·속성·키·관계 및 정규화, <b>물리적 모델</b>은 실제 DBMS 구현과 자료형·인덱스 등을 정의한다.</p><div class="formula">개념적 → 논리적 → 물리적</div><div class="tip"><b>핵심 암기</b>모델링의 관점은 데이터(무엇), 프로세스(어떻게), 데이터와 프로세스의 상관관계다.</div>`),
+T("엔터티와 속성","회원, 상품, 주문을 데이터로 표현하기.",`<h2><span class="section-num">01</span> 엔터티(Entity)</h2><p>업무에서 관리할 <b class="important">대상의 집합</b>이다. 업무에 필요하고 식별 가능하며 속성과 인스턴스를 갖는다. 일반적으로 다른 엔터티와 관계를 갖는다.</p><table><tr><th>발생 시점 분류</th><th>예시</th></tr><tr><td>기본(키)</td><td>회원, 상품</td></tr><tr><td>중심</td><td>주문</td></tr><tr><td>행위</td><td>주문상세, 배송이력</td></tr></table><h2><span class="section-num">02</span> 속성(Attribute)</h2><p>업무에서 관리하는 의미 있는 특성의 최소 단위. 이름, 가입일 등.</p><ul><li>기본속성: 업무에서 직접 얻음</li><li>설계속성: 설계 과정에서 추가한 코드 등</li><li>파생속성: 다른 데이터로 계산한 값(주문 합계)</li></ul><div class="tip"><b>혼동 주의</b>엔터티는 대상 집합, 인스턴스는 개별 대상, 속성은 대상의 특성. 도메인은 속성이 가질 수 있는 값의 범위다.</div>`),
+T("관계와 카디널리티","회원과 주문 사이의 연관성을 읽는 방법.",`<h2><span class="section-num">01</span> 관계(Relationship)</h2><p>엔터티 사이의 의미 있는 연관. 관계명, 관계차수(1:1, 1:N, N:M), 선택성(필수/선택)을 확인한다.</p><div class="formula">회원 1 ──&lt; N 주문<br>회원 한 명은 주문 0건 이상, 주문 한 건은 회원 한 명</div><h2><span class="section-num">02</span> 다대다 관계</h2><p>주문과 상품은 서로 여러 개 연결될 수 있다. 주문상세라는 교차 엔터티를 두어 1:N 관계 두 개로 풀 수 있다.</p><div class="formula">주문 1 ──&lt; 주문상세 &gt;── 1 상품</div><p>존재 관계는 구조적 연관, 행위 관계는 업무 행위로 형성된 연관이다.</p><div class="tip"><b>시험 포인트</b><span class="important">카디널리티</span>는 최대 관계 수, 선택성은 최소 참여 여부와 관련된다.</div>`),
+T("식별자와 키","인스턴스 한 건을 정확히 구별하는 방법.",`<h2><span class="section-num">01</span> 주식별자 특성</h2><p class="important">유일성 · 최소성 · 불변성 · 존재성</p><table><tr><th>키</th><th>의미</th></tr><tr><td>후보키</td><td>유일성·최소성 만족</td></tr><tr><td>기본키(PK)</td><td>후보키 중 대표키, NULL 불가</td></tr><tr><td>대체키</td><td>선택되지 않은 후보키</td></tr><tr><td>외래키(FK)</td><td>다른 또는 같은 테이블의 참조키</td></tr><tr><td>슈퍼키</td><td>유일성 만족, 최소성 불필요</td></tr></table><h2><span class="section-num">02</span> 식별 / 비식별 관계</h2><p>부모 식별자가 자식의 PK 구성에 참여하면 식별 관계, 일반 속성(FK)으로만 참조하면 비식별 관계.</p><div class="tip"><b>주의</b>외래키는 중복 가능하며 NOT NULL 제약이 없다면 NULL도 가능. PK는 중복과 NULL 모두 불가.</div>`)
+]});
+// CHAPTER 2 — 데이터 모델과 SQL
+chapters.push({title:"데이터 모델과 SQL",subject:1,pages:[
+T("정규화 ①","중복과 이상현상을 줄이는 데이터 설계.",`<h2><span class="section-num">01</span> 이상현상</h2><ul><li>삽입 이상: 불필요한 정보까지 입력해야 함</li><li>갱신 이상: 일부 중복 데이터만 수정되어 불일치</li><li>삭제 이상: 필요한 정보가 함께 삭제됨</li></ul><h2><span class="section-num">02</span> 함수 종속</h2><p>X가 정해지면 Y가 하나로 정해지는 관계 X → Y. 예: 회원번호 → 회원명.</p><h2><span class="section-num">03</span> 제1정규형(1NF)</h2><p>각 속성은 원자값을 갖는다. 여러 전화번호를 한 칸에 넣지 않는다.</p><h2><span class="section-num">04</span> 제2정규형(2NF)</h2><p>1NF를 만족하며 비주요 속성이 후보키 일부에만 종속되는 <span class="important">부분 함수 종속</span>을 제거한다.</p><div class="tip"><b>예시</b>(주문번호, 상품번호)가 복합키일 때 상품명이 상품번호에만 종속되면 상품 테이블로 분리.</div>`),
+T("정규화 ②","종속 관계를 분리해 데이터 일관성을 유지한다.",`<h2><span class="section-num">01</span> 제3정규형(3NF)</h2><p>2NF를 만족하며 비주요 속성의 이행적 종속을 제거한다. 사원번호 → 부서번호 → 부서명이면 부서명을 부서 테이블로 분리.</p><h2><span class="section-num">02</span> BCNF</h2><p>모든 비자명 함수 종속 X → Y에서 X가 슈퍼키여야 한다.</p><div class="formula">1NF 원자값 → 2NF 부분 종속 제거 → 3NF 이행 종속 제거 → BCNF 결정자는 슈퍼키</div><h2><span class="section-num">03</span> 성능과 정규화</h2><p>정규화는 무결성 유지에 유리하지만 조회 시 조인이 늘어날 수 있다. 정규화나 반정규화가 무조건 성능을 높이지는 않는다.</p><div class="tip"><b>서비스 예시</b>과거 주문에 구매 당시 상품명이 보여야 한다면 스냅샷 보관이 업무 요구사항일 수 있다. 무조건 중복 제거가 정답은 아니다.</div>`),
+T("관계, 조인, 트랜잭션","데이터가 실제 업무 흐름을 나타내는 원리.",`<h2><span class="section-num">01</span> 관계와 조인</h2><p>회원과 주문을 회원번호로 연결한다. 1:N 조인 결과는 N측의 행 수로 늘어날 수 있다.</p><table><tr><th>MEMBER</th><th>ORDERS</th></tr><tr><td>1 김회원</td><td>100 / 회원 1</td></tr><tr><td>2 이회원</td><td>101 / 회원 1</td></tr></table><p>INNER JOIN은 회원 1의 두 주문을 반환. LEFT JOIN은 주문이 없는 회원 2도 NULL을 포함해 반환한다.</p><h2><span class="section-num">02</span> 트랜잭션 표현</h2><p>주문 생성 및 결제 상태 반영처럼 여러 변경이 업무상 하나의 단위로 성공 또는 실패하게 설계한다.</p><div class="tip"><b>핵심</b>ERD 관계가 실제 데이터 개수와 업무 규칙을 표현하는지 이해한다.</div>`),
+T("NULL과 식별자 설계","값이 없다는 것과 0은 전혀 다르다.",`<h2><span class="section-num">01</span> NULL</h2><p>미확정 또는 알 수 없는 값. <b class="important">NULL은 0이나 공백과 다르다.</b> IS NULL / IS NOT NULL로 검사한다.</p><table><tr><th>연산</th><th>결과</th></tr><tr><td>NULL + 10</td><td>NULL</td></tr><tr><td>NULL = NULL</td><td>UNKNOWN</td></tr><tr><td>NULL IS NULL</td><td>TRUE</td></tr><tr><td>COUNT(열)</td><td>NULL 제외 개수</td></tr></table><h2><span class="section-num">02</span> 본질 / 인조 식별자</h2><p>본질식별자는 업무에서 자연스럽게 만들어지는 키, 인조식별자는 일련번호처럼 인위적으로 부여하는 키. 인조키를 사용해도 업무상 유일성은 UNIQUE 등으로 보장할 수 있다.</p><div class="tip"><b>DBMS별 차이</b>Oracle은 빈 문자열을 NULL로 취급한다. 다른 DBMS는 다를 수 있다.</div>`)
+]});
+// CHAPTER 3 — SQL 기본
+chapters.push({title:"SQL 기본",subject:2,pages:[
+T("SELECT의 기본 구조","테이블에서 필요한 데이터를 꺼내기.",`<h2><span class="section-num">01</span> 관계형 데이터베이스</h2><p>데이터를 테이블 형태로 표현한다. 행(row)은 레코드, 열(column)은 속성이다.</p><pre>SELECT member_id, name
+FROM member
+WHERE status = 'ACTIVE'
+ORDER BY member_id;</pre><p>SELECT는 출력할 열, FROM은 데이터 원천, WHERE는 행 필터, ORDER BY는 출력 순서.</p><h2><span class="section-num">02</span> 논리적 처리 순서</h2><div class="formula important">FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY</div><p>물리적 실행계획과 다를 수 있다. SELECT 별칭은 일반적으로 WHERE에서 사용 불가, ORDER BY에서는 사용 가능.</p><div class="tip"><b>핵심</b>DISTINCT는 SELECT의 열 조합 기준 중복 행을 제거한다.</div>`),
+T("문자·숫자·날짜 함수","SQL 함수로 값을 원하는 형태로 변환.",`<table><tr><th>함수</th><th>결과</th></tr><tr><td>UPPER('sql')</td><td>SQL</td></tr><tr><td>TRIM(' A ')</td><td>A</td></tr><tr><td>SUBSTR('ABCDE',2,3)</td><td>BCD (Oracle)</td></tr><tr><td>LENGTH('SQL')</td><td>3</td></tr><tr><td>ROUND(12.56,1)</td><td>12.6</td></tr><tr><td>TRUNC(12.56,1)</td><td>12.5</td></tr><tr><td>CEIL(-1.2) / FLOOR(-1.2)</td><td>-1 / -2</td></tr><tr><td>MOD(10,3)</td><td>1</td></tr></table><h2>날짜와 변환(Oracle)</h2><pre>SELECT TO_CHAR(SYSDATE,'YYYY-MM-DD')
+FROM dual;</pre><p>TO_DATE는 문자열을 날짜로, TO_NUMBER는 숫자로 변환한다. Oracle의 날짜 값에 숫자를 더하면 일 단위가 적용된다. 다른 DBMS는 문법이 다르다.</p><div class="tip"><b>주의</b>SUBSTR 시작 위치와 길이, 음수 FLOOR/CEIL, 반올림과 절사 차이.</div>`),
+T("WHERE와 연산자","조건식과 NULL의 3값 논리.",`<table><tr><th>조건</th><th>동작</th></tr><tr><td>BETWEEN 10 AND 20</td><td>경계값 10, 20 포함</td></tr><tr><td>IN(1,3)</td><td>1 또는 3</td></tr><tr><td>LIKE 'A%'</td><td>A로 시작, 0자 이상</td></tr><tr><td>LIKE 'A_'</td><td>A 다음 정확히 한 문자</td></tr><tr><td>IS NULL</td><td>값 없음</td></tr></table><p>일반적으로 NOT → AND → OR 순서로 평가. 괄호로 명시하면 안전하다.</p><h2>UNKNOWN</h2><p>WHERE는 TRUE인 행만 통과시킨다. FALSE와 UNKNOWN은 제외된다. <b class="important">NOT IN 목록에 NULL이 있으면 의도와 다른 결과</b>가 생길 수 있다.</p><pre>WHERE amount &gt;= 10000
+  AND status IN ('PAID','DONE')</pre><div class="tip"><b>주의</b>amount &lt;&gt; 100은 amount가 NULL인 행을 포함하지 않는다.</div>`),
+T("NULL 함수와 CASE","조건별 값 분류와 결측 처리.",`<table><tr><th>구문</th><th>결과</th></tr><tr><td>COALESCE(NULL,3,4)</td><td>3, 첫 non-NULL</td></tr><tr><td>NVL(NULL,0)</td><td>0 (Oracle)</td></tr><tr><td>NULLIF(5,5)</td><td>NULL</td></tr><tr><td>NULLIF(5,3)</td><td>5</td></tr></table><pre>SELECT order_id,
+ CASE WHEN amount &gt;=50000 THEN 'VIP'
+      WHEN amount &gt;=10000 THEN '일반'
+      ELSE '소액' END AS grade
+FROM orders;</pre><p>CASE는 위에서부터 처음 참인 조건의 결과를 반환. ELSE 생략 후 모든 조건이 참이 아니면 NULL.</p><div class="tip"><b>그릇된 비교</b>CASE WHEN col = NULL THEN ... 대신 CASE WHEN col IS NULL THEN ...</div>`),
+T("GROUP BY와 HAVING","서비스 지표를 집계해 보기.",`<table><tr><th>함수</th><th>특징</th></tr><tr><td>COUNT(*)</td><td>모든 행 개수</td></tr><tr><td>COUNT(열)</td><td>NULL 제외 값 개수</td></tr><tr><td>COUNT(DISTINCT 열)</td><td>NULL 제외 고유값 개수</td></tr><tr><td>SUM, AVG, MIN, MAX</td><td>NULL 제외 계산</td></tr></table><pre>SELECT member_id, SUM(amount) AS total
+FROM orders
+WHERE status='PAID'
+GROUP BY member_id
+HAVING SUM(amount) &gt;= 10000;</pre><p><b class="important">WHERE는 집계 전 행, HAVING은 집계 후 그룹을 필터링.</b> 일반적으로 SELECT의 비집계 열은 GROUP BY에 포함되어야 한다.</p><div class="tip"><b>빈 입력 집계</b>GROUP BY 없는 집계에서 입력 행이 없으면 COUNT는 0, SUM/AVG/MIN/MAX는 NULL.</div>`),
+T("ORDER BY","출력 순서를 정확히 읽어야 한다.",`<pre>SELECT order_id, amount
+FROM orders
+ORDER BY amount DESC, order_id ASC;</pre><p>amount 내림차순, 같은 금액은 주문번호 오름차순. ASC는 기본값. ORDER BY 없이는 출력 순서를 보장할 수 없다.</p><h2>NULL 정렬</h2><p>Oracle 기본값은 ASC에서 NULLS LAST, DESC에서 NULLS FIRST. SQL Server는 NULL을 낮은 값처럼 정렬한다.</p><h2>별칭과 표현식</h2><pre>SELECT amount * 1.1 AS price
+FROM orders
+ORDER BY price DESC;</pre><p>ORDER BY는 SELECT 별칭, 열 위치 번호(ORDER BY 2), 표현식을 사용할 수 있다. DISTINCT/집합 연산 등의 제약에 주의한다.</p><div class="tip"><b>핵심</b>DESC는 모든 열이 아닌 바로 앞 정렬 기준에 적용된다.</div>`),
+T("JOIN 결과의 행 수","두 테이블 연결 시 결과를 예측하기.",`<table><tr><th>MEMBER</th><th>ORDERS</th></tr><tr><td>1 민지</td><td>10 / 1</td></tr><tr><td>2 서현</td><td>11 / 1</td></tr><tr><td>3 지수</td><td>12 / 3</td></tr></table><pre>SELECT m.name, o.order_id
+FROM member m
+INNER JOIN orders o ON m.id=o.member_id;</pre><p>INNER JOIN은 3행. 회원 2 제외. LEFT JOIN은 주문 없는 회원 2도 NULL을 포함하여 4행.</p><ul><li>등가 조인: = 조건</li><li>비등가 조인: 범위 또는 부등호</li><li>CROSS JOIN: 모든 조합(3×3=9행)</li><li>SELF JOIN: 같은 테이블 연결</li></ul><div class="tip"><b>주의</b>NULL = NULL은 TRUE가 아니므로 일반 등가조인에서 매칭되지 않는다.</div>`),
+T("표준 조인과 OUTER JOIN","ON과 WHERE의 결정적인 차이.",`<table><tr><th>JOIN</th><th>설명</th></tr><tr><td>INNER</td><td>양쪽 매칭 행</td></tr><tr><td>LEFT OUTER</td><td>왼쪽 모든 행</td></tr><tr><td>RIGHT OUTER</td><td>오른쪽 모든 행</td></tr><tr><td>FULL OUTER</td><td>양쪽 미매칭 행도 포함</td></tr><tr><td>NATURAL</td><td>공통 이름 열을 자동 조인</td></tr><tr><td>USING(id)</td><td>공통 지정 열로 조인</td></tr></table><pre>SELECT m.id, o.id
+FROM member m LEFT JOIN orders o
+ ON m.id=o.member_id AND o.status='PAID';</pre><p>ON에 PAID 조건을 두면 결제 주문 없는 회원도 보존. WHERE o.status='PAID'로 옮기면 NULL 확장 행이 제외될 수 있다.</p><div class="tip"><b>실무</b>가입자는 전체 표시하되 구매 정보만 붙이는 퍼널 분석에는 LEFT JOIN이 유용하다.</div>`)
+]});
+// CHAPTER 4 — SQL 활용
+chapters.push({title:"SQL 활용",subject:2,pages:[
+T("서브쿼리","쿼리 안에 쿼리를 넣어 복합 조건 표현.",`<ul><li>SELECT: 스칼라 서브쿼리(단일 값)</li><li>FROM: 인라인 뷰</li><li>WHERE/HAVING: 조건 비교 서브쿼리</li></ul><pre>SELECT id, amount FROM orders
+WHERE amount &gt; (SELECT AVG(amount) FROM orders);</pre><p>단일 행 서브쿼리는 =, &gt;, &lt; 등과 사용. 여러 행이면 IN, ANY, ALL, EXISTS 고려. 스칼라 서브쿼리는 0행이면 NULL, 2행 이상이면 오류.</p><h2>연관 서브쿼리</h2><pre>SELECT m.id FROM member m
+WHERE EXISTS (
+ SELECT 1 FROM orders o WHERE o.member_id=m.id
+);</pre><p>외부 쿼리 열을 참조하는 서브쿼리. EXISTS는 조건을 만족하는 행의 존재 여부만 판단한다.</p><div class="tip"><b>암기</b>&gt; ANY는 하나라도 초과, &gt; ALL은 모든 값을 초과(NULL에 따른 UNKNOWN 유의).</div>`),
+T("집합 연산자","SELECT 결과를 합치거나 비교.",`<table><tr><th>연산자</th><th>동작</th></tr><tr><td>UNION</td><td>합집합, 중복 제거</td></tr><tr><td>UNION ALL</td><td>합친 결과, 중복 유지</td></tr><tr><td>INTERSECT</td><td>교집합</td></tr><tr><td>MINUS / EXCEPT</td><td>왼쪽에서 오른쪽 제거</td></tr></table><p>각 SELECT는 <b class="important">열 개수가 동일하고 대응 자료형이 호환</b>되어야 한다. 일반적으로 정렬은 마지막 결과 전체에 적용.</p><pre>SELECT member_id FROM orders_2026
+UNION
+SELECT member_id FROM orders_2027;</pre><div class="formula">A={1,2}, B={2,3}<br>UNION: 1,2,3 / UNION ALL: 1,2,2,3<br>INTERSECT: 2 / A MINUS B: 1</div><div class="tip"><b>문법 차이</b>MINUS는 Oracle, EXCEPT는 SQL Server 등에서 사용하는 차집합 구문.</div>`),
+T("그룹 함수","소계 및 총계와 교차 집계.",`<table><tr><th>구문</th><th>그룹 조합</th></tr><tr><td>ROLLUP(a,b)</td><td>(a,b), (a), ()</td></tr><tr><td>CUBE(a,b)</td><td>(a,b), (a), (b), ()</td></tr><tr><td>GROUPING SETS((a),(b))</td><td>(a), (b)</td></tr></table><pre>SELECT region, category, SUM(amount)
+FROM sales
+GROUP BY ROLLUP(region,category);</pre><p>ROLLUP은 계층 소계와 총계, CUBE는 모든 조합, GROUPING SETS는 선택한 조합.</p><h2>GROUPING</h2><p>GROUPING(region)은 집계 때문에 열 값이 NULL로 대체된 행이면 1, 실제 그룹 열이면 0. 원래 NULL과 집계용 NULL을 구분한다.</p><div class="tip"><b>핵심</b>CUBE의 그룹핑 조합은 열 n개 기준 2ⁿ개. 실제 결과의 행 수는 그룹 수에 따라 다르다.</div>`),
+T("윈도우 함수 ① 순위","행을 줄이지 않고 순위 계산.",`<pre>SELECT name, score,
+ RANK() OVER(ORDER BY score DESC) AS rk
+FROM result;</pre><table><tr><th>점수</th><th>ROW_NUMBER</th><th>RANK</th><th>DENSE_RANK</th></tr><tr><td>90</td><td>1</td><td>1</td><td>1</td></tr><tr><td>90</td><td>2</td><td>1</td><td>1</td></tr><tr><td>80</td><td>3</td><td>3</td><td>2</td></tr></table><p class="important">ROW_NUMBER는 고유 순번, RANK는 동점 뒤 순위 건너뜀, DENSE_RANK는 연속 순위.</p><h2>PARTITION BY</h2><p>부서별 순위: OVER(PARTITION BY dept ORDER BY score DESC). 각 부서에서 순위가 다시 시작한다. 동점 시 ROW_NUMBER는 추가 정렬 기준 없이는 순서를 보장하지 않는다.</p><div class="tip"><b>주의</b>OVER 내부 ORDER BY는 계산 기준. 최종 출력 정렬은 바깥 ORDER BY로 보장한다.</div>`),
+T("윈도우 함수 ② 집계와 프레임","누적 합계, 전후 행과 비율.",`<pre>SUM(amount) OVER (
+ PARTITION BY member_id ORDER BY order_date,id
+ ROWS BETWEEN UNBOUNDED PRECEDING
+          AND CURRENT ROW
+)</pre><p>ROWS는 물리적 행 범위, RANGE는 정렬값의 논리적 범위(동일 정렬값 행이 함께 포함될 수 있음).</p><table><tr><th>함수</th><th>역할</th></tr><tr><td>LAG / LEAD</td><td>이전/이후 행 값</td></tr><tr><td>FIRST_VALUE / LAST_VALUE</td><td>프레임 첫/마지막 값</td></tr><tr><td>NTILE(n)</td><td>행을 n개 그룹으로 균등에 가깝게 분배</td></tr><tr><td>RATIO_TO_REPORT</td><td>합계 대비 비율(Oracle)</td></tr><tr><td>CUME_DIST</td><td>현재 행까지 누적 분포</td></tr><tr><td>PERCENT_RANK</td><td>(RANK-1)/(행수-1), 단일 행 0</td></tr></table><div class="tip"><b>주의</b>LAST_VALUE는 전체 파티션 끝이 아니라 현재 프레임의 끝을 반환한다.</div>`),
+T("Top N과 셀프 조인","상위 N건 또는 같은 테이블 연결.",`<h2><span class="section-num">01</span> Oracle 상위 3건</h2><pre>SELECT * FROM (
+ SELECT * FROM sales ORDER BY amount DESC
+) WHERE ROWNUM &lt;= 3;</pre><p>같은 쿼리 블록에서 ROWNUM을 제한 후 정렬하면 전체 상위값이 아닐 수 있다. Oracle FETCH FIRST, SQL Server TOP 문법도 알아둔다.</p><pre>SELECT * FROM (
+ SELECT s.*, ROW_NUMBER() OVER(
+  ORDER BY amount DESC,id) AS rn
+ FROM sales s
+) x WHERE rn &lt;=3;</pre><h2><span class="section-num">02</span> SELF JOIN</h2><pre>SELECT e.name,m.name AS manager
+FROM employee e LEFT JOIN employee m
+ ON e.manager_id=m.id;</pre><p>동일 직원 테이블을 서로 다른 별칭으로 사용해 직원과 상사를 함께 조회.</p>`),
+T("계층형 질의","조직도나 카테고리 트리의 관계.",`<pre>SELECT LEVEL,id,parent_id,name
+FROM category
+START WITH parent_id IS NULL
+CONNECT BY PRIOR id=parent_id
+ORDER SIBLINGS BY name;</pre><p>Oracle START WITH는 시작 행, CONNECT BY는 연결 조건. PRIOR 표현은 이전 계층의 값. LEVEL은 루트 1에서 증가.</p><table><tr><th>함수/열</th><th>뜻</th></tr><tr><td>CONNECT_BY_ROOT</td><td>루트 값</td></tr><tr><td>CONNECT_BY_ISLEAF</td><td>말단이면 1</td></tr><tr><td>SYS_CONNECT_BY_PATH</td><td>루트부터 현재까지 경로</td></tr><tr><td>ORDER SIBLINGS BY</td><td>형제 노드 정렬</td></tr></table><div class="tip"><b>방향</b>PRIOR id=parent_id는 일반적인 부모→자식. PRIOR parent_id=id는 반대 방향에 활용.</div>`),
+T("PIVOT과 정규표현식","행·열 변환과 문자열 패턴.",`<h2><span class="section-num">01</span> PIVOT / UNPIVOT</h2><p>PIVOT은 행을 열로 바꾸며 집계한다. UNPIVOT은 여러 열을 행으로 펼친다.</p><pre>SELECT * FROM (
+ SELECT region,month_no,amount FROM sales
+)
+PIVOT(SUM(amount) FOR month_no IN
+ (1 AS jan,2 AS feb)); -- Oracle</pre><h2><span class="section-num">02</span> 정규표현식</h2><table><tr><th>표현</th><th>의미</th></tr><tr><td>^ / $</td><td>시작 / 끝</td></tr><tr><td>. / *</td><td>임의 한 문자 / 앞 패턴 0회 이상</td></tr><tr><td>+ / ?</td><td>앞 패턴 1회 이상 / 0~1회</td></tr><tr><td>[0-9]{3}</td><td>숫자 정확히 3개</td></tr></table><p>REGEXP_LIKE는 일치 조건, REGEXP_REPLACE는 치환, REGEXP_SUBSTR은 추출, REGEXP_COUNT는 일치 횟수.</p><div class="tip"><b>예시</b>^[0-9]{3}$는 문자열 전체가 숫자 3자리일 때만 일치.</div>`)
+]});
+// CHAPTER 5 — 관리 구문
+chapters.push({title:"관리 구문",subject:2,pages:[
+T("DML · 데이터 조작어","테이블 데이터에 값을 넣고 수정하기.",`<table><tr><th>구문</th><th>역할</th></tr><tr><td>INSERT</td><td>새 행 추가</td></tr><tr><td>UPDATE</td><td>기존 행 수정</td></tr><tr><td>DELETE</td><td>행 삭제</td></tr><tr><td>MERGE</td><td>조건에 따라 UPDATE/INSERT 등</td></tr></table><pre>INSERT INTO member(id,name) VALUES(1,'서현');
+UPDATE member SET name='손서현' WHERE id=1;
+DELETE FROM member WHERE id=1;</pre><p class="important">UPDATE/DELETE에 WHERE가 없으면 모든 대상 행에 적용된다.</p><pre>MERGE INTO target t USING source s
+ON (t.id=s.id)
+WHEN MATCHED THEN UPDATE SET t.val=s.val
+WHEN NOT MATCHED THEN INSERT(id,val)
+ VALUES(s.id,s.val);</pre><div class="tip"><b>구분</b>SELECT는 조회문이며 DML에 포함하거나 DQL로 별도 분류하기도 한다.</div>`),
+T("TCL · 트랜잭션","업무 단위를 확정하거나 되돌린다.",`<h2>ACID</h2><table><tr><th>성질</th><th>뜻</th></tr><tr><td>원자성</td><td>전체 성공 또는 전체 실패</td></tr><tr><td>일관성</td><td>일관된 규칙과 상태 유지</td></tr><tr><td>격리성</td><td>동시 트랜잭션 사이 간섭 제어</td></tr><tr><td>지속성</td><td>확정 변경은 장애 후에도 유지</td></tr></table><pre>UPDATE accounts SET balance=balance-100 WHERE id=1;
+SAVEPOINT s1;
+UPDATE accounts SET balance=balance+100 WHERE id=2;
+ROLLBACK TO s1;
+COMMIT;</pre><p>COMMIT은 확정, ROLLBACK은 미확정 변경 취소, SAVEPOINT는 부분 롤백 지점. 예시에서 두 번째 변경만 취소되고 첫 변경 확정.</p><div class="tip"><b>주의</b>Oracle의 일반 DDL은 암묵적 COMMIT을 유발한다. DBMS마다 처리 방식이 다를 수 있다.</div>`),
+T("DDL · 테이블과 제약조건","데이터 구조를 생성·변경·삭제.",`<pre>CREATE TABLE member(
+ id NUMBER PRIMARY KEY,
+ email VARCHAR2(100) UNIQUE,
+ name VARCHAR2(50) NOT NULL,
+ age NUMBER CHECK(age &gt;=0),
+ dept_id NUMBER REFERENCES dept(id)
+);</pre><table><tr><th>구문</th><th>역할</th></tr><tr><td>CREATE</td><td>객체 생성</td></tr><tr><td>ALTER</td><td>구조 변경</td></tr><tr><td>DROP</td><td>객체 제거</td></tr><tr><td>TRUNCATE</td><td>행 전체 제거, 구조 유지</td></tr><tr><td>RENAME</td><td>이름 변경(DBMS별 문법 차이)</td></tr></table><p>CHECK는 조건 위반을 막지만 UNKNOWN은 허용될 수 있다. NULL 금지는 NOT NULL을 별도 사용.</p><div class="tip"><b>구분</b>DELETE는 조건 행 삭제, TRUNCATE는 WHERE 불가, DROP은 객체 자체 제거. Oracle TRUNCATE는 일반 ROLLBACK 불가.</div>`),
+T("DCL · 권한 제어","누가 데이터를 읽고 바꿀 수 있는지 정의.",`<pre>GRANT SELECT, INSERT ON orders TO app_user;
+REVOKE INSERT ON orders FROM app_user;</pre><p>GRANT는 권한 부여, REVOKE는 권한 회수. 객체 권한은 특정 객체 조작, 시스템 권한은 DB 수준 작업 수행 권한.</p><h2>ROLE</h2><p>여러 권한을 역할로 묶어 사용자에게 부여한다. 업무에 필요한 최소 권한만 부여하는 것이 안전하다.</p><h2>최종 구문 분류</h2><table><tr><th>범주</th><th>대표 구문</th></tr><tr><td>DML</td><td>INSERT, UPDATE, DELETE, MERGE</td></tr><tr><td>TCL</td><td>COMMIT, ROLLBACK, SAVEPOINT</td></tr><tr><td>DDL</td><td>CREATE, ALTER, DROP, TRUNCATE</td></tr><tr><td>DCL</td><td>GRANT, REVOKE</td></tr></table><div class="tip"><b>마무리</b>문법뿐 아니라 결과 행 수, NULL, 동점, 조인 조건, 트랜잭션 범위를 읽는 것이 중요하다.</div>`)
+]});
+// 직접 작성한 출제 유형 연습 문제. 원문 기출이 아님.
+const parseQ=(s,c,p)=>{
+ const lines=s.trim().split("\n");let seed=Array.from(p).reduce((n,ch)=>(Math.imul(n,31)+ch.charCodeAt(0))>>>0,29173);
+ const rnd=()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return (seed>>>0)/4294967296};
+ const shuffle=a=>{for(let j=a.length-1;j>0;j--){let k=Math.floor(rnd()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a};
+ const positions=shuffle(lines.map((_,i)=>i%4));
+ return lines.map((line,i)=>{
+ const [question,...rest]=line.split("|");if(rest.length!==5)throw Error("문항 형식: "+p+i+" "+line);
+ const id=p+(i+1), correct=rest[0], explanation=rest[4];
+ const a=shuffle(rest.slice(1,4));a.splice(positions[i],0,correct);
+ return {id,c,question:question.replaceAll("↵","\n"),options:a.map(x=>x.replaceAll("↵","\n")),correct:a.indexOf(correct),explanation:explanation.replaceAll("↵","\n")};
+})};
+const banks=[
+parseQ(`
+데이터 모델링의 특징으로 적절하지 않은 것은?|복잡화|추상화|단순화|명확화|모델링은 현실의 핵심을 추상화하고 단순·명확하게 표현한다.
+업무의 주요 엔터티와 관계를 높은 추상화 수준에서 표현하는 단계는?|개념적 모델링|물리적 모델링|인덱스 설계|쿼리 실행계획 수립|개념적 모델링은 업무 중심의 큰 그림을 정리한다.
+정규화와 상세 식별자 정의가 주로 이루어지는 단계는?|논리적 모델링|개념적 모델링|물리적 실행|트랜잭션 종료|논리 모델은 DBMS 독립적으로 구조와 규칙을 상세화한다.
+물리적 모델링에 해당하는 작업은?|DBMS 자료형과 인덱스 설계|고객의 핵심 업무 요구 파악|개념 엔터티 도출|업무 관계 이름 정리|실제 구현에 맞는 자료형·저장 구조·인덱스를 결정한다.
+회원 엔터티의 인스턴스에 해당하는 것은?|회원번호 101인 김회원|회원이라는 대상 집합|가입일이라는 속성|회원번호 도메인|인스턴스는 엔터티의 개별 사례다.
+속성의 도메인은 무엇을 나타내는가?|속성이 가질 수 있는 값의 범위|테이블의 행 개수|조인의 실행 순서|엔터티의 이름|도메인은 값의 자료형·범위·허용값 등을 정의한다.
+주문 수량×단가로 계산한 주문합계는?|파생속성|기본속성|물리 엔터티|외래키|다른 데이터로부터 계산되는 속성을 파생속성이라고 한다.
+업무 수행 중 자연스럽게 얻는 고객 이름은?|기본속성|파생속성|조인조건|인조식별자|이름은 업무 데이터에서 직접 획득하는 기본속성이다.
+다대다 관계인 주문과 상품을 관계형 모델로 전환할 때 적절한 것은?|주문상세 엔터티를 만들어 두 개의 1:N 관계로 변환|두 테이블의 PK를 모두 제거|모든 상품을 쉼표로 주문번호에 기록|주문을 반드시 상품당 1건으로 제한|교차 엔터티를 이용해 N:M 관계를 해소한다.
+한 고객은 주문이 없어도 존재할 수 있다. 주문에 대한 고객의 관계 참여는?|선택적|반드시 필수|반드시 1:1|무관계|최소 참여가 0이면 선택 관계다.
+주식별자의 최소성을 설명한 것은?|유일성을 만족하는 데 불필요한 속성을 포함하지 않는다|모든 열을 키에 포함한다|NULL을 허용한다|값이 자주 바뀐다|최소성은 식별에 필요 없는 열을 제거한 성질이다.
+기본키에 대한 설명으로 옳은 것은?|중복과 NULL이 허용되지 않는다|NULL이 반드시 하나 존재해야 한다|중복을 제한하지 않는다|외래키와 항상 동일하다|PK는 엔터티 무결성을 보장한다.
+후보키의 조건은?|유일성 및 최소성|유일성만|최소성만|NULL 허용 및 중복 허용|후보키는 두 조건 모두 충족한다.
+후보키 중 기본키로 선택되지 않은 키는?|대체키|외래키|슈퍼키만|파생키|대체키는 대표 PK 외 나머지 후보키다.
+슈퍼키의 설명 중 옳은 것은?|유일성은 필요하지만 최소성은 필수가 아니다|최소성만 필요하다|반드시 NULL을 포함한다|반드시 기본키보다 열 개수가 작다|후보키에 불필요한 속성을 붙여도 유일하면 슈퍼키가 될 수 있다.
+한 부서에 여러 직원이 있고 직원은 한 부서 소속이다. 부서:직원 관계 차수는?|1:N|N:M|1:1만 가능|0:0|부서 한 건에 여러 직원이 연결되는 1:N이다.
+부모 PK가 자식 복합 PK의 일부로 사용되는 관계는?|식별 관계|비식별 관계|교차 없는 1:1만|파생속성 관계|식별 관계에서 부모 키가 자식 식별자 구성에 참여한다.
+부모 PK를 자식의 일반 FK로만 참조하는 관계는?|비식별 관계|식별 관계|다대다 관계만|독립 관계만|부모 키가 자식 PK 일부가 아니면 비식별 관계다.
+외래키에 대한 설명으로 옳은 것은?|참조 무결성을 보장하며 제약에 따라 NULL·중복이 가능하다|항상 테이블의 기본키다|항상 모든 값이 유일하다|반드시 다른 DB에 존재한다|FK는 참조키를 가리키며 자체 PK가 아닐 수 있다.
+회원이 주문을 생성하는 업무 행위로 맺어지는 관계는?|행위 관계|도메인|인덱스|물리 자료형|업무 행위를 통해 주문과 회원의 관련성이 생긴다.
+`,0,"C1-"),
+parseQ(`
+상품명이 여러 행에 중복되어 일부만 수정된 경우 발생하는 이상현상은?|갱신 이상|삽입 이상|삭제 이상|정렬 이상|중복 값의 일부만 바뀌면 데이터 불일치가 발생한다.
+한 주문의 마지막 행을 삭제하자 상품 정보 자체가 사라지는 현상은?|삭제 이상|갱신 이상|삽입 이상|인덱스 이상|유지해야 할 데이터가 함께 삭제되는 현상이다.
+부서 정보만 등록하려 해도 직원 번호를 반드시 입력해야 하는 문제는?|삽입 이상|삭제 이상|갱신 이상|외래키 조회|불필요한 정보를 함께 입력해야 하는 문제다.
+한 열에 '010-1,010-2'처럼 전화번호 여러 개를 저장할 때 위배되는 것은?|제1정규형|제2정규형만|BCNF만|참조무결성만|1NF는 속성 값의 원자성을 요구한다.
+복합키 (주문번호,상품번호)에서 상품명이 상품번호만으로 결정된다. 제거 대상은?|부분 함수 종속|이행 함수 종속|원자값|정렬 조건|복합 후보키 일부에 비주요 속성이 종속되어 2NF 문제다.
+사원번호→부서번호→부서명인 경우 비주요 속성의 어떤 관계를 제거하는가?|이행 함수 종속|부분 함수 종속|다치 원자값|카디널리티|중간 속성을 거쳐 결정되는 이행 종속을 제거하는 것이 3NF의 핵심이다.
+BCNF의 핵심 조건은?|모든 비자명 함수 종속의 결정자가 슈퍼키|모든 열이 외래키|모든 테이블이 한 열|조인이 없어야 함|BCNF에서 모든 결정자는 슈퍼키여야 한다.
+정규화의 목적에 가장 가까운 것은?|중복과 이상현상을 줄이고 일관성을 유지|무조건 모든 조회 속도를 향상|모든 열을 하나의 테이블에 통합|인덱스를 반드시 제거|정규화는 무결성·일관성 관점의 설계다.
+정규화된 모델의 조회 성능에 관한 옳은 설명은?|상황에 따라 조인이 증가할 수 있으므로 실행 특성을 고려해야 한다|조인은 언제나 성능이 나쁘다|정규화하면 언제나 모든 SQL이 빨라진다|항상 테이블 수가 줄어든다|정규화의 성능 효과는 접근 패턴과 데이터에 따라 달라진다.
+회원 3명 중 회원 A가 주문 3건, B가 1건, C가 0건이다. 회원 INNER JOIN 주문의 행 수는?|4|3|5|0|일치하는 주문 4건이 반환되고 C는 제외된다.
+위와 동일한 회원·주문 관계에서 회원 LEFT JOIN 주문의 행 수는? A 3건, B 1건, C 0건.|5|4|3|6|매칭 주문 4건에 미매칭 C의 NULL 확장 행 1건이 추가된다.
+다음 중 NULL의 의미로 적절한 것은?|값이 없거나 알 수 없음|숫자 0과 완전히 같음|항상 빈 문자와 같음|FALSE와 완전히 같음|NULL 자체는 값의 부재를 뜻한다.
+SQL에서 NULL 여부를 확인하는 조건은?|col IS NULL|col = NULL|col <> NULL|col IN (NULL)|NULL 비교에는 IS NULL이 필요하다.
+NULL + 100의 결과는?|NULL|100|0|오류가 항상 발생|NULL이 포함된 일반 산술 결과는 NULL이다.
+값이 NULL, 10, 20인 세 행에서 COUNT(col)은?|2|3|1|30|COUNT(열)은 NULL을 제외하고 개수를 센다.
+일련번호 주문ID처럼 설계자가 부여하는 식별자는?|인조식별자|본질식별자|파생속성만|도메인|업무 자연키가 아닌 인위적 식별자다.
+본질식별자의 예시로 가장 적절한 것은?|업무에서 이미 고유하게 관리하는 상품코드|자동 증가 임의 번호|랜덤 생성 기술 UUID|정렬 순번|본질식별자는 업무 맥락에서 자연히 결정되는 키다.
+인조식별자를 기본키로 사용할 때 업무상 고유해야 하는 이메일 관리 방법은?|이메일에 별도 UNIQUE 제약을 검토한다|인조키만 있으면 이메일 중복도 자동 차단된다|모든 이메일을 삭제한다|FK만 만들면 무조건 중복이 제거된다|인조키와 업무상 유일성은 별도로 관리한다.
+주문 생성과 재고 차감을 하나의 작업 단위로 묶는 것은 어떤 개념인가?|트랜잭션|도메인|카디널리티|PIVOT|연관 업무 변경을 완전하게 처리하는 논리적 단위다.
+Oracle의 빈 문자열에 대한 설명으로 옳은 것은?|NULL로 취급한다|항상 0으로 변환한다|항상 'NULL' 문자로 저장한다|모든 DBMS에서 동일하게 동작한다|Oracle의 빈 문자열 처리는 다른 DBMS와 다를 수 있다.
+`,1,"C2-"),
+parseQ(`
+SELECT 문의 논리적 처리 순서 중 가장 먼저인 것은?|FROM|SELECT|HAVING|ORDER BY|FROM으로 원천을 결정한 뒤 WHERE, GROUP BY, HAVING, SELECT, ORDER BY를 처리한다.
+SELECT DISTINCT a,b FROM T의 중복 제거 기준은?|a와 b의 값 조합|a만|b만|모든 원본 열|DISTINCT는 선택한 전체 열 조합의 중복을 제거한다.
+Oracle SUBSTR('SQLD',2,2)의 결과는?|QL|SQ|LD|SQL|두 번째 문자부터 2글자를 추출한다.
+ROUND(15.67,1)의 결과는?|15.7|15.6|16|15|소수 첫째 자리까지 반올림한다.
+Oracle TRUNC(15.67,1)의 결과는?|15.6|15.7|16|15.67|소수 둘째 자리 이후를 절사한다.
+FLOOR(-2.3)의 결과는?|-3|-2|2|3|FLOOR는 주어진 수 이하의 가장 큰 정수다.
+Oracle에서 문자열 '2027-05-29'를 날짜로 변환하는 함수는?|TO_DATE('2027-05-29','YYYY-MM-DD')|TO_CHAR('2027-05-29')|ROUND('2027-05-29')|LENGTH('2027-05-29')|TO_DATE는 지정 형식의 문자열을 날짜 자료형으로 변환한다.
+BETWEEN 10 AND 20 조건에 포함되는 값은?|10과 20 모두|10만|20만|10과 20 모두 제외|BETWEEN은 양 끝을 포함한다.
+LIKE 'A_'를 만족하는 값은?|AB|A|ABC|BA|_는 정확히 한 문자를 의미한다.
+WHERE col <> 5에서 col이 NULL인 행은?|반환되지 않는다|반환된다|5로 바뀐다|오류가 항상 발생한다|NULL 비교의 UNKNOWN은 WHERE가 통과시키지 않는다.
+COALESCE(NULL,0,5)의 결과는?|0|5|NULL|오류|첫 번째 NULL이 아닌 값은 0이다.
+NULLIF(7,7)의 결과는?|NULL|7|0|14|두 값이 같으면 NULL을 반환한다.
+CASE WHEN score>=60 THEN '합격' END에서 score=40인 결과는?|NULL|합격|불합격|0|조건이 거짓이고 ELSE가 없어 NULL 반환.
+값이 10, NULL, 20, 20인 네 행에서 AVG(col)은?|50/3|50/4|20|NULL|AVG는 NULL 제외 3개의 합 50을 3으로 나눈다.
+같은 데이터 10, NULL, 20, 20에서 COUNT(DISTINCT col)은?|2|3|4|1|NULL 제외 서로 다른 값은 10과 20이다.
+부서별 총 급여가 1000 이상인 그룹을 필터링하려면?|HAVING SUM(salary)>=1000|WHERE SUM(salary)>=1000|ORDER BY SUM(salary)>=1000|GROUP BY SUM(salary)>=1000|HAVING은 그룹 집계 후 필터링한다.
+ORDER BY price DESC, id ASC의 정렬 의미는?|가격 내림차순, 동점이면 id 오름차순|모두 내림차순|모두 오름차순|id가 항상 우선|첫 정렬 기준이 price이며 동점 행에 id를 적용한다.
+테이블 A 4행, B 5행 CROSS JOIN 결과는?|20행|9행|4행|5행|모든 행 조합이므로 4×5=20행.
+LEFT JOIN에서 오른쪽 열에 대한 조건을 WHERE로 옮기면 어떤 일이 생길 수 있는가?|오른쪽 미매칭으로 NULL 확장된 행이 제외될 수 있다|왼쪽 모든 행이 무조건 유지된다|항상 CROSS JOIN으로 바뀐다|항상 결과가 두 배가 된다|WHERE에서 오른쪽 조건의 UNKNOWN이 제거될 수 있다.
+공통 이름 컬럼을 자동으로 등가 조인 조건으로 사용하는 구문은?|NATURAL JOIN|CROSS JOIN|ORDER BY|UNION ALL|NATURAL JOIN은 같은 이름 열을 자동 조인 기준으로 삼는다.
+`,2,"C3-"),
+parseQ(`
+FROM 절에 위치하는 서브쿼리의 명칭은?|인라인 뷰|스칼라 서브쿼리|그룹 함수|외래키|FROM에 쿼리 결과를 테이블처럼 사용하는 인라인 뷰다.
+Oracle 스칼라 서브쿼리가 두 행을 반환하면?|오류|첫 행 반환|NULL 반환|두 행이 자동으로 합산|스칼라 서브쿼리는 최대 하나의 행과 열 반환을 요구한다.
+EXISTS가 TRUE가 되는 조건은?|서브쿼리 결과 행이 1건 이상|서브쿼리 SELECT 값이 항상 1|결과가 정확히 1건|결과가 NULL을 포함하지 않음|EXISTS는 행의 존재만 검사한다.
+IN(10,20)과 같은 의미의 연산은?|= ANY(10,20)|> ALL(10,20)|< ANY(10,20)|= ALL(10,20)|여러 값 중 하나와 같으면 된다.
+A={1,2,2}, B={2,3}의 UNION ALL 결과 행 수는?|5|3|4|2|UNION ALL은 중복을 제거하지 않고 두 결과를 연결한다.
+두 쿼리 결과의 공통 행만 반환하는 연산은?|INTERSECT|UNION ALL|MINUS|CROSS JOIN|INTERSECT는 중복 없는 교집합을 반환한다.
+집합 연산자의 조건으로 필요한 것은?|SELECT 열 수 동일, 대응 열 자료형 호환|열 이름이 모두 동일|항상 PK를 포함|항상 동일한 테이블|열 개수와 자료형 호환성이 핵심이다.
+ROLLUP(a,b)에서 생성되지 않는 그룹 조합은?|(b)|(a,b)|(a)|()|ROLLUP은 뒤에서부터 제거하며 (a,b),(a),()를 만든다.
+CUBE(a,b,c)의 그룹핑 조합 개수는?|8|3|6|9|열 3개는 2의 3제곱=8개의 그룹핑 조합을 만든다.
+GROUPING(a)=1이면 무엇을 의미하는가?|집계 결과에서 a가 소계·총계를 위해 NULL 처리됨|실제 데이터가 NULL인 행임|a에 1이라는 값이 있음|그룹에 1행만 존재|집계용 NULL과 실제 NULL을 구분하는 표시다.
+점수 100,90,90,80의 RANK() 내림차순 결과는?|1,2,2,4|1,2,2,3|1,2,3,4|1,1,2,3|RANK는 동점 이후 순위를 건너뛴다.
+점수 100,90,90,80의 DENSE_RANK() 내림차순 결과는?|1,2,2,3|1,2,2,4|1,2,3,4|1,1,2,3|DENSE_RANK는 동점 뒤의 순위를 건너뛰지 않는다.
+PARTITION BY dept의 역할은?|부서별로 윈도우 계산을 분리한다|결과 행을 부서 수로 줄인다|최종 정렬을 반드시 보장한다|WHERE 조건을 자동 생성|각 파티션에서 별도로 계산하되 행 수를 유지한다.
+이전 행의 값을 참조하는 윈도우 함수는?|LAG|LEAD|RANK|NTILE|LAG는 이전 행, LEAD는 이후 행 값을 조회한다.
+ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW의 의미는?|파티션 시작부터 현재 행까지|현재 행부터 마지막 행|직전 행만|현재 행 제외 모든 행|누적 합계 등에서 파티션 첫 행부터 현재 행까지 계산한다.
+Oracle에서 전체 매출 상위 3건을 정확히 구하는 방법은?|매출 내림차순 인라인 뷰에 ROWNUM<=3|ROWNUM<=3으로 먼저 제한한 뒤 매출 정렬|ROWNUM=3만 조회|WHERE RANK()<=3을 직접 사용|전체 정렬 후 바깥 쿼리에서 행 제한을 적용한다.
+직원 테이블의 manager_id로 동일 테이블 직원 이름을 조회할 때 적합한 조인은?|SELF JOIN|CROSS JOIN만|FULL OUTER만|집합 차집합|동일 테이블을 다른 별칭으로 조인한다.
+Oracle 계층형 질의에서 루트의 LEVEL 값은?|1|0|NULL|-1|LEVEL은 루트에서 1로 시작한다.
+여러 월 데이터 행을 jan, feb 열로 집계 변환하는 구문은?|PIVOT|UNPIVOT|ROLLBACK|TRUNCATE|PIVOT은 행을 열로 펼치며 집계한다.
+정규표현식 ^[0-9]{3}$와 일치하는 문자열은?|123|1234|A123|12|시작과 끝 앵커가 있어 정확히 3자리 숫자만 허용한다.
+`,3,"C4-"),
+parseQ(`
+기존 행의 컬럼 값을 변경하는 SQL은?|UPDATE|INSERT|CREATE|GRANT|UPDATE는 기존 행을 수정한다.
+새로운 행을 추가하는 구문은?|INSERT|ALTER|DROP|REVOKE|INSERT를 사용하여 새 레코드를 추가한다.
+DELETE FROM T를 실행하면?(다른 제약·트리거 무시)|T의 모든 행이 삭제된다|T의 테이블 구조가 삭제된다|오류가 반드시 발생한다|첫 행만 삭제된다|WHERE가 없으면 대상 테이블의 모든 행이 삭제 대상이다.
+조건을 만족하면 수정, 만족하지 않으면 삽입하도록 구성할 수 있는 구문은?|MERGE|TRUNCATE|COMMIT|GRANT|MERGE는 매칭 여부 기반 데이터 변경을 지원한다.
+트랜잭션의 모든 작업이 전부 성공하거나 전부 실패해야 하는 성질은?|원자성|지속성|격리성|유일성|원자성은 작업 단위의 all-or-nothing 성질이다.
+확정된 트랜잭션의 결과가 장애 후에도 유지되어야 하는 성질은?|지속성|원자성|최소성|선택성|지속성은 커밋 결과가 보존되는 속성이다.
+동시 트랜잭션들이 서로 부적절하게 간섭하지 않도록 하는 성질은?|격리성|명확화|유일성|점진성|격리성은 동시 실행 간 간섭을 제어한다.
+현재 트랜잭션의 변경을 확정하는 구문은?|COMMIT|SAVEPOINT|ROLLBACK|REVOKE|COMMIT은 트랜잭션을 확정한다.
+확정하지 않은 변경을 취소하는 구문은?|ROLLBACK|INSERT|GRANT|SELECT|ROLLBACK은 미확정 변경을 취소한다.
+부분 롤백을 위한 지점을 설정하는 구문은?|SAVEPOINT|DROP|COMMIT|MERGE|SAVEPOINT를 이용해 지점 이후의 변경을 롤백할 수 있다.
+INSERT A → SAVEPOINT S → INSERT B → ROLLBACK TO S → COMMIT 후 남는 데이터는?|A만|B만|A와 B|둘 다 없음|S 이후 B만 취소되고 A가 커밋된다.
+테이블 컬럼을 추가할 때 사용하는 대표 구문은?|ALTER TABLE|UPDATE TABLE|INSERT TABLE|GRANT TABLE|ALTER는 구조를 변경한다.
+테이블 자체를 제거하는 구문은?|DROP TABLE|DELETE FROM|UPDATE|TRUNCATE TABLE|DROP은 테이블 객체를 삭제한다.
+테이블 구조는 유지하며 전체 행을 제거하고 WHERE를 쓰지 않는 구문은?|TRUNCATE TABLE|DROP TABLE|MERGE|ALTER TABLE|TRUNCATE는 테이블 내 모든 행을 제거한다.
+Oracle에서 TRUNCATE 직후 일반 ROLLBACK으로 행을 복구할 수 있는가?|불가능하다|언제나 복구된다|SAVEPOINT 없이만 가능하다|SELECT를 실행하면 가능하다|Oracle TRUNCATE는 DDL로 암묵적 커밋과 관련되며 일반 롤백 불가.
+PRIMARY KEY 제약의 요구사항은?|유일성 및 NOT NULL|중복 허용|NULL 필수|모든 열의 참조 허용|PK는 중복과 NULL을 허용하지 않는다.
+CHECK(age>=0)만 지정하면 age=NULL인 행에 대한 설명으로 옳은 것은?|NULL을 별도로 막으려면 NOT NULL이 필요하다|항상 NULL이 거부된다|NULL은 0으로 강제 저장된다|CHECK는 모든 데이터에 무효다|CHECK는 UNKNOWN 결과를 허용할 수 있다.
+테이블 조회 권한을 사용자에게 부여하는 구문은?|GRANT SELECT ON T TO U|REVOKE SELECT ON T FROM U|ALTER T TO U|COMMIT SELECT U|GRANT로 객체 권한을 부여한다.
+기존 권한을 회수할 때 사용하는 구문은?|REVOKE|GRANT|INSERT|ROLLBACK|REVOKE는 부여한 권한을 회수한다.
+여러 권한을 묶어서 사용자에게 부여하고 관리하는 것은?|ROLE|SAVEPOINT|INDEX|NULLIF|역할을 이용해 다양한 권한을 묶어 관리한다.
+`,4,"C5-")
+];
+// 독립 실전 모의고사 50문항(1과목 10, 2과목 40)
+const mock=[
+...parseQ(`
+요구사항 분석에서 현실 세계를 제한된 기호와 표현 방법으로 나타내는 모델링 특성은?|단순화|지속성|무결성|격리성|복잡한 현실을 쉽게 이해할 수 있도록 표현하는 것이 단순화다.
+상품, 주문, 회원 중 '주문번호 20270529'의 가장 정확한 분류는?|주문 엔터티의 인스턴스를 식별하는 값|주문 엔터티 전체|도메인 전체|상품의 파생속성|주문번호는 개별 주문 인스턴스를 식별하는 속성 값이다.
+회원의 고유 회원번호와 이메일 둘 다 후보키라면, 회원번호를 PK로 선정할 때 이메일은?|대체키|외래키|관계차수|파생속성|기본키로 선정되지 않은 후보키다.
+소속부서가 필수인 직원과 직원이 없는 부서가 존재하는 경우 올바른 설명은?|직원은 부서 한 건에 필수 참여, 부서는 직원 0건 이상 가능|부서에 최소 직원 1명 필수|관계는 항상 N:M|모든 직원의 부서가 NULL|관계 선택성은 엔터티 방향별로 다를 수 있다.
+조인 테이블의 복합 PK (수강번호,학생번호)에서 학생번호가 학생 테이블 PK를 참조하고 PK 일부이면?|식별 관계|비식별 관계|조인 불가|도메인 제약만|부모 식별자가 자식 PK에 포함된다.
+`,0,"M1-"),
+...parseQ(`
+2NF를 만족하는 테이블에서 고객ID→등급ID→등급명이 성립한다. 등급명 분리가 주로 해결하는 것은?|제3정규형 위반|원자값 위반|부분 함수 종속만|참조 무결성만|등급ID를 경유하는 이행적 함수 종속 문제다.
+아래 중 제1정규형에서 문제가 되는 설계는?|한 전화번호 열에 여러 전화번호 목록 저장|한 명의 고객마다 고객번호 1개|상품가격을 숫자 하나로 저장|주문일을 날짜 하나로 저장|하나의 속성에는 원자값을 저장해야 한다.
+고객 A, B가 각각 상품을 2개, 0개 구매했다. 고객 LEFT JOIN 구매 결과에서 COUNT(구매ID)은? 구매ID는 PK.|2|3|0|1|NULL 확장 행의 구매ID는 NULL이라 COUNT(구매ID)에서 제외된다.
+다른 제약이 없을 때 인조키로 주문ID를 부여해도 주문 업무 고유 조건이 자동 보장되지 않는 이유는?|인조키는 업무 자연키의 유일성을 별도로 보장하지 않기 때문|인조키는 언제나 NULL이기 때문|PK는 중복을 허용하기 때문|인조키는 조인을 금지하기 때문|업무상 고유 조건에는 별도 제약 설계가 필요하다.
+NULL 값에 숫자 0을 더했을 때 결과는?|NULL|0|FALSE|빈 문자열|일반 산술 연산에서 NULL은 미확정인 상태로 전파된다.
+`,1,"M2-"),
+...parseQ(`
+조회 쿼리에서 HAVING 절의 논리적 처리보다 먼저 적용되는 절은?|GROUP BY|ORDER BY|SELECT|FETCH FIRST|GROUP BY 이후 HAVING으로 그룹 조건을 적용한다.
+T의 (a,b) 행이 (1,2),(1,2),(1,3),(2,2)일 때 SELECT DISTINCT a,b 결과 건수는?|3|2|4|1|중복된 (1,2) 한 행만 제거된다.
+Oracle SUBSTR('DATA',-2,2)의 결과는?|TA|DA|AT|DATA|음수 시작 위치는 문자열 뒤에서 세며 끝 두 문자는 TA다.
+Oracle CEIL(-4.7)의 결과는?|-4|-5|5|4|CEIL은 입력 이상인 가장 작은 정수다.
+MOD(17,5)의 계산 결과는?|2|3|5|0|17을 5로 나눈 나머지는 2다.
+WHERE status='A' OR status='B' AND amount>100의 일반적인 논리 우선순위는?|status='A' OR (status='B' AND amount>100)|(status='A' OR status='B') AND amount>100|status='B'만 반환|모든 행 조회|AND가 OR보다 우선한다.
+col에 값 1,2,NULL이 있다. col NOT IN (1,NULL)이 TRUE인 행 수는?|0|1|2|3|1은 FALSE, 2 및 NULL 비교는 UNKNOWN이라 통과하지 않는다.
+값 1, 2, NULL, 2에 대해 COUNT(*)와 COUNT(col)의 결과는?|4,3|3,4|2,2|4,4|COUNT(*)는 모든 행, COUNT(col)은 NULL 제외.
+입력 행이 없고 GROUP BY가 없다. SELECT SUM(col), COUNT(*)의 출력은?|NULL,0|0,0|행 자체가 없음|NULL,NULL|빈 집합에 대한 SUM은 NULL, COUNT는 0이다.
+CASE WHEN x>=10 THEN 'A' WHEN x>=20 THEN 'B' ELSE 'C' END에서 x=25 결과는?|A|B|C|NULL|위에서 먼저 일치한 조건이 반환된다.
+Oracle에서 NULL을 포함한 ORDER BY col ASC의 기본 NULL 배치는?|마지막|처음|반드시 가운데|항상 제외|Oracle ASC는 기본 NULLS LAST다.
+A에 id=1,2가 있고 B에 id=1,1,3이 있다. A와 B를 id로 INNER JOIN한 행 수는?|2|1|3|5|A의 1 한 건과 B의 1 두 건이 매칭된다.
+A의 id=1,2, B의 id=2,3을 id로 FULL OUTER JOIN하면 행 수는?|3|2|4|1|매칭 2와 미매칭 1,3을 모두 반환한다.
+주문 테이블의 amount가 10,20,30, NULL일 때 SUM(amount)/COUNT(amount)는?|20|15|60|NULL|분모는 NULL 제외 3, 합계는 60으로 평균 20.
+JOIN ... USING(id)에 관한 설명은?|양쪽에 동일 이름의 id가 있어야 한다|id가 한쪽에 없어도 된다|두 쿼리를 합집합한다|WHERE를 사용하지 못하게 한다|USING은 양쪽에 공통 이름 열이 있어야 한다.
+`,2,"M3-"),
+...parseQ(`
+스칼라 서브쿼리의 결과 행이 0건이라면 값은?|NULL|0|오류|빈 문자열 항상|스칼라 서브쿼리는 반환할 행이 없으면 NULL이다.
+외부 쿼리의 고객ID를 서브쿼리 조건에서 참조하는 구조는?|연관 서브쿼리|독립 상수|집합 차집합|CROSS JOIN|서브쿼리가 외부 쿼리의 열을 참조한다.
+값이 (10,30,50)인 서브쿼리에 대해 30 > ANY의 결과는?|TRUE|FALSE|UNKNOWN|오류|10보다 크므로 적어도 하나의 비교가 참이다.
+값이 (10,30,50)인 서브쿼리에 대해 30 > ALL의 결과는?|FALSE|TRUE|UNKNOWN|오류|30 및 50보다 크지 않으므로 모든 조건을 만족하지 못한다.
+A={1,2,3}, B={2,3,4}에서 A MINUS B(Oracle) 결과는?|1|4|2,3|1,4|왼쪽에서 오른쪽을 제외하므로 1만 남는다.
+UNION과 UNION ALL의 가장 큰 차이는?|UNION은 중복 제거, UNION ALL은 중복 유지|UNION만 열 개수 동일 필요|UNION ALL은 교집합|UNION은 항상 왼쪽 결과만 반환|중복 제거 여부가 차이다.
+GROUP BY GROUPING SETS((dept),(job),()) 결과에 포함되지 않는 것은?|부서+직무 결합 그룹|(dept) 그룹|(job) 그룹|전체 총계|명시된 세 조합만 생성한다.
+ROLLUP(a,b,c)에서 총 그룹핑 조합 개수는?|4|8|3|6|(a,b,c),(a,b),(a),() 네 조합이 생성된다.
+급여 500,500,400의 RANK() 내림차순에서 마지막 직원 순위는?|3|2|1|4|동점 1위 두 명 이후 순위는 3위다.
+부서별 급여 순위가 필요할 때 알맞은 표현은?|RANK() OVER(PARTITION BY dept ORDER BY salary DESC)|RANK() OVER(ORDER BY dept)|COUNT(*) GROUP BY salary|SUM(salary) OVER()|부서 파티션별로 급여를 순위화한다.
+순서가 정해진 값 5,10,20에 대해 LAG(val,1,0)의 결과는?|0,5,10|10,20,0|5,10,20|NULL,5,10|이전 행이 없는 첫 행은 기본값 0 반환.
+값 3,7,10을 지정 순서대로 ROWS 누적 SUM하면 두 번째 행 결과는?|10|7|20|3|첫 행부터 현재 행까지 3+7=10.
+윈도우 프레임 끝을 반환하는 함수는?|LAST_VALUE|FIRST_VALUE|LAG|ROW_NUMBER|LAST_VALUE는 프레임의 마지막 값을 반환한다.
+상위 3명의 점수(동점 포함)를 순위 기준으로 찾을 때 적합한 외부 조건은?|RANK() 결과 rk<=3|ROW_NUMBER() 결과 rn=3|COUNT(*)=3|SUM(score)<=3|RANK 순위 3 이내는 동점 행 모두 포함할 수 있다.
+Oracle에서 계층형 질의 중 말단 노드인지 확인하는 열은?|CONNECT_BY_ISLEAF|ROWNUM|CONNECT_BY_ROOT|SYSDATE|말단이면 1, 아니면 0을 반환한다.
+jan,feb라는 두 월 열을 여러 월 행으로 변환하는 구문은?|UNPIVOT|PIVOT|UNION ALL만 가능|CUBE|UNPIVOT은 열을 행으로 변환한다.
+정규표현식 ^A[0-9]+$를 만족하는 것은?|A123|A|BA12|A12B|A로 시작해 숫자 한 개 이상으로 끝나야 한다.
+`,3,"M4-"),
+...parseQ(`
+WHERE 없는 UPDATE T SET status='Y'의 결과는? (제약·트리거 무시)|T의 모든 행 status가 Y로 수정|첫 행만 수정|새 행 추가|구조 삭제|WHERE가 없으므로 기존 모든 행이 대상이다.
+UPDATE A → SAVEPOINT S → DELETE B → ROLLBACK TO S 뒤에 COMMIT을 실행했다. 확정되는 것은?|UPDATE A만|DELETE B만|둘 모두|둘 다 취소|S 이전 변경은 유지되고 S 이후 DELETE는 취소된다.
+다음 중 DDL로 분류되는 것은?|ALTER TABLE t ADD c NUMBER|UPDATE t SET c=1|GRANT SELECT ON t TO u|ROLLBACK|ALTER는 객체 구조 변경용 DDL이다.
+Oracle에서 이미 커밋한 INSERT를 ROLLBACK만으로 되돌릴 수 있는가?|아니오|항상 가능|SAVEPOINT가 없어도 항상 가능|SELECT 후 가능|커밋한 트랜잭션의 변경은 일반 ROLLBACK으로 취소되지 않는다.
+외래키로 참조하는 부모 행에 대해 참조 무결성을 유지하려면?|부모 삭제 시 참조 제약 및 삭제 정책을 고려한다|항상 자식의 PK도 삭제된다|FK 값은 언제나 유일하다|부모 테이블에 NULL PK가 필요하다|FK는 존재하는 참조 대상과의 무결성을 위해 삭제 정책을 제어할 수 있다.
+NOT NULL 제약의 역할은?|해당 열이 NULL인 값 저장 방지|중복 모든 경우 방지|자동으로 FK 설정|자동으로 정렬|NULL을 허용하지 않도록 하는 열 제약이다.
+사용자에게 부여한 INSERT 권한만 회수하는 Oracle 구문은?|REVOKE INSERT ON T FROM U|GRANT INSERT ON T TO U|DELETE INSERT FROM U|ROLLBACK INSERT ON T|REVOKE는 특정 권한을 회수한다.
+트랜잭션이 정해진 제약과 업무 규칙을 위반하지 않는 상태로 전환되도록 하는 ACID 성질은?|일관성|지속성|격리성|명확화|일관성은 데이터와 제약이 유효한 상태로 유지됨을 의미한다.
+`,4,"M5-")
+];
+const allQs=[...banks.flat(),...mock];const qById=Object.fromEntries(allQs.map(q=>[q.id,q]));
+// 실습 데이터: 회원·주문 예제. 사용자가 입력한 SELECT를 로컬에서 제한된 SQL 문법으로 계산.
+const labTables={
+ members:{cols:["member_id","name","region"],rows:[[1,"서현","서울"],[2,"진혁","경기"],[3,"민지","서울"],[4,"지수","부산"],[5,"하늘","경기"],[6,"유나","제주"]]},
+ orders:{cols:["order_id","member_id","amount","status"],rows:[[101,1,25000,"PAID"],[102,2,12000,"PAID"],[103,1,40000,"PAID"],[104,3,25000,"PAID"],[105,4,null,"PENDING"],[106,2,8000,"CANCELED"],[107,5,60000,"PAID"],[108,1,15000,"PAID"],[109,3,12000,"PAID"]]}
+};
+const L=(title,task,sql,hint,why,ordered=false)=>({title,task,sql,hint,why,ordered});
+const labsBasic=[
+ L("필요한 열만 조회","members에서 member_id와 name만 조회하세요. 회원번호 오름차순으로 정렬하세요.","SELECT member_id, name FROM members ORDER BY member_id","SELECT에 열 이름을 쉼표로 나열하고 ORDER BY를 사용하세요.","SELECT는 출력 열을, ORDER BY는 결과 순서를 결정합니다.",true),
+ L("서울 회원 찾기","서울에 사는 회원의 name, region을 조회하세요.","SELECT name, region FROM members WHERE region = '서울'","문자열 상수는 작은따옴표로 묶어요.","WHERE로 행을 필터링합니다."),
+ L("결제 주문만 추출","결제완료(PAID)이며 amount가 20000 이상인 주문의 order_id, amount를 조회하세요.","SELECT order_id, amount FROM orders WHERE status = 'PAID' AND amount >= 20000","두 조건을 동시에 충족해야 합니다.","AND의 양쪽 조건이 모두 TRUE여야 반환됩니다."),
+ L("금액 범위 검색","amount가 12000 이상 25000 이하인 주문의 order_id, amount를 조회하세요. 상태는 상관없어요.","SELECT order_id, amount FROM orders WHERE amount BETWEEN 12000 AND 25000","BETWEEN은 양끝을 포함해요.","WHERE 조건 결과가 TRUE인 행만 나옵니다."),
+ L("여러 상태 필터","PAID 또는 PENDING 주문의 order_id, status를 조회하세요.","SELECT order_id, status FROM orders WHERE status IN ('PAID','PENDING')","IN에 상태 값을 나열해 보세요.","IN은 여러 값과의 일치 여부를 확인합니다."),
+ L("지역 목록 중복 제거","가입 회원의 지역 종류(region)만 중복 없이 조회하세요. 지역명 오름차순으로 정렬하세요.","SELECT DISTINCT region FROM members ORDER BY region","DISTINCT는 결과 열 조합의 중복을 제거해요.","SELECT DISTINCT region으로 각 지역이 한 번만 나옵니다.",true),
+ L("결제금액 순위 정렬","PAID 주문의 order_id, amount를 조회하고 amount 내림차순, 동점이면 order_id 오름차순으로 정렬하세요.","SELECT order_id, amount FROM orders WHERE status='PAID' ORDER BY amount DESC, order_id ASC","정렬 조건은 쉼표로 연결하세요.","여러 ORDER BY 조건은 앞에서부터 우선 적용됩니다.",true),
+ L("금액이 없는 주문","amount가 아직 없는 주문의 order_id, status를 조회하세요.","SELECT order_id, status FROM orders WHERE amount IS NULL","= NULL이 아니라 IS NULL이에요.","NULL의 비교 결과는 UNKNOWN이므로 IS NULL을 사용합니다."),
+ L("주문 총건수","PAID 주문 건수 1개 값을 조회하세요.","SELECT COUNT(*) FROM orders WHERE status = 'PAID'","COUNT(*)는 모든 조건 만족 행을 셉니다.","WHERE로 결제 주문을 걸러 낸 후 COUNT(*)가 행 수를 계산합니다."),
+ L("상태별 주문 건수","주문 상태(status)와 상태별 주문 건수를 조회하세요. status 오름차순으로 정렬하세요.","SELECT status, COUNT(*) AS order_count FROM orders GROUP BY status ORDER BY status","GROUP BY로 상태별 그룹을 만들고 COUNT(*)를 사용하세요.","GROUP BY는 같은 상태를 한 그룹으로 묶고 집계값을 반환합니다.",true)
+];
+const labsAdvanced=[
+ L("회원명과 구매금액 연결","PAID 주문의 order_id, 회원 이름(name), amount를 조회하세요.","SELECT o.order_id, m.name, o.amount FROM orders o INNER JOIN members m ON o.member_id = m.member_id WHERE o.status = 'PAID'","JOIN의 ON에서 공통 member_id를 연결하세요.","orders와 members를 조인하면 주문별 구매자 정보를 가져올 수 있습니다."),
+ L("구매하지 않은 회원까지 집계","모든 회원의 member_id와 PAID 주문 건수를 조회하세요. 구매가 없으면 0이어야 하고 member_id 오름차순입니다.","SELECT m.member_id, COUNT(o.order_id) AS paid_count FROM members m LEFT JOIN orders o ON m.member_id=o.member_id AND o.status='PAID' GROUP BY m.member_id ORDER BY m.member_id","LEFT JOIN + ON의 상태 조건 + COUNT(오른쪽 키)를 활용하세요.","ON에서 오른쪽 주문을 필터링하면 왼쪽 회원이 보존되고 COUNT(order_id)는 NULL 확장 행을 세지 않습니다.",true),
+ L("VIP 구매 고객 추출","PAID만 대상으로 member_id별 총 결제금액이 40000 이상인 회원번호와 합계를 조회하세요.","SELECT member_id, SUM(amount) AS total FROM orders WHERE status='PAID' GROUP BY member_id HAVING SUM(amount)>=40000","WHERE는 결제상태, HAVING은 집계한 총액을 검사합니다.","그룹 기준 조건은 HAVING에서 평가합니다."),
+ L("상태마다 실제 고객 수","status별 중복 없는 member_id 수를 조회하세요. status도 함께 출력하세요.","SELECT status, COUNT(DISTINCT member_id) AS users FROM orders GROUP BY status","COUNT(DISTINCT member_id)를 써 보세요.","주문건수와 고유 고객 수는 다르며 DISTINCT로 중복 고객을 제거합니다."),
+ L("평균 결제금액 초과 주문","PAID 주문 중 PAID 전체 평균 금액보다 높은 주문의 order_id와 amount를 조회하세요.","SELECT order_id, amount FROM orders WHERE status='PAID' AND amount>(SELECT AVG(amount) FROM orders WHERE status='PAID')","평균은 스칼라 서브쿼리로 계산해 비교합니다.","AVG는 NULL 제외 평균을 계산하고, 단일 값 서브쿼리를 비교 조건에 쓸 수 있습니다."),
+ L("구매 경험이 있는 회원","PAID 주문을 하나라도 한 회원의 member_id, name을 조회하세요. 회원 중복은 없이 반환합니다.","SELECT member_id,name FROM members WHERE member_id IN (SELECT member_id FROM orders WHERE status='PAID')","IN 서브쿼리 또는 EXISTS로 존재 여부를 확인할 수 있어요.","IN이 선택된 회원번호 집합에 속하는지 판단하므로 한 회원이 여러 번 결제해도 회원 행은 중복되지 않습니다."),
+ L("조건부 집계","회원별로 전체 주문 행을 그룹화한 뒤 PAID 주문 건수를 계산하세요. orders에 있는 모든 회원의 member_id와 건수를 반환하세요.","SELECT member_id, SUM(CASE WHEN status='PAID' THEN 1 ELSE 0 END) AS paid_count FROM orders GROUP BY member_id","CASE의 PAID인 행은 1, 아닌 행은 0을 합산하세요.","SUM(CASE WHEN … THEN 1 ELSE 0 END)는 그룹별 조건부 건수를 구합니다."),
+ L("결제금액 순위 RANK","PAID 주문의 order_id, amount, 금액 내림차순 RANK 순위를 조회하세요. 동점은 같은 순위, 다음 순위는 건너뜁니다. 출력은 순위, order_id 오름차순입니다.","SELECT order_id,amount,RANK() OVER(ORDER BY amount DESC) AS rk FROM orders WHERE status='PAID' ORDER BY rk,order_id","RANK() OVER(ORDER BY amount DESC)를 사용하세요.","RANK는 동점 뒤 순위에 간격이 생깁니다. 최종 ORDER BY는 출력 행의 순서를 보장합니다.",true),
+ L("회원별 구매 순위 DENSE_RANK","각 회원의 PAID 주문에서 member_id, order_id, amount, 금액 내림차순 DENSE_RANK를 조회하세요. member_id, 순위, order_id 오름차순으로 출력하세요.","SELECT member_id,order_id,amount,DENSE_RANK() OVER(PARTITION BY member_id ORDER BY amount DESC) AS rk FROM orders WHERE status='PAID' ORDER BY member_id,rk,order_id","OVER 내부에 PARTITION BY member_id와 ORDER BY를 함께 작성하세요.","파티션마다 순위가 재시작하며 DENSE_RANK는 동점 다음 순위를 건너뛰지 않습니다.",true),
+ L("기획자용 구매자 리포트","PAID 고객의 member_id, 총구매액, 구매건수를 출력하세요. 두 번 이상 결제한 회원만 남기고 총구매액 내림차순으로 정렬하세요.","SELECT member_id,SUM(amount) AS total,COUNT(*) AS cnt FROM orders WHERE status='PAID' GROUP BY member_id HAVING COUNT(*)>=2 ORDER BY total DESC","행 필터 → 회원별 그룹 → 그룹 필터 → 별칭 정렬 순서입니다.","WHERE, GROUP BY, HAVING, ORDER BY를 결합해 구매빈도와 매출을 분석할 수 있습니다.",true)
+];
+const advancedPages=[
+T("조인 결과를 예측하는 훈련","기획 데이터 분석에서 특히 자주 발생하는 실수.",`<h2><span class="section-num">01</span> 1:N 조인의 행 수</h2><p>회원 A가 주문 3건을 하면 LEFT JOIN의 회원 A는 3행이다. 회원 수를 계산하려면 COUNT(DISTINCT m.member_id)를 검토한다.</p><h2><span class="section-num">02</span> 조건 위치의 차이</h2><pre>FROM members m LEFT JOIN orders o
+ ON m.member_id=o.member_id
+ AND o.status='PAID'</pre><p>ON은 오른쪽 매칭 대상을 제한한다. <b class="important">WHERE o.status='PAID'는 구매가 없는 회원까지 제거할 수 있다.</b></p><div class="tip"><b>실무 포인트</b>전체 회원 대비 구매율은 분모에 미구매 회원을 보존하고, 분자는 중복 없는 구매자 수로 계산해야 한다.</div>`),
+T("NULL과 집계의 함정","NULL이 포함된 테이블의 계산 결과.",`<h2>데이터: 10,20,NULL,20</h2><table><tr><th>식</th><th>결과</th></tr><tr><td>COUNT(*)</td><td>4</td></tr><tr><td>COUNT(col)</td><td>3</td></tr><tr><td>COUNT(DISTINCT col)</td><td>2</td></tr><tr><td>AVG(col)</td><td>50÷3</td></tr><tr><td>AVG(COALESCE(col,0))</td><td>12.5</td></tr></table><h2>NOT IN의 함정</h2><p>NULL을 포함한 NOT IN과 비교하면 UNKNOWN이 될 수 있다. 부재를 확인할 때 NOT EXISTS가 적절한지 검토한다.</p><div class="tip"><b>시험 포인트</b>NULL을 0으로 대체하고 집계하는 것과 NULL 제외 집계는 계산 목적이 다르다.</div>`),
+T("집계 · 조건부 집계","데이터를 서비스 지표로 변환하는 패턴.",`<pre>SELECT member_id,
+ SUM(CASE WHEN status='PAID' THEN 1 ELSE 0 END) AS paid_cnt
+FROM orders
+GROUP BY member_id;</pre><p>CASE는 조건별 수치를 만든다. 그 값을 SUM하면 회원별 결제건수가 된다. 조건을 WHERE에 두면 PAID가 아닌 주문만 있는 회원은 사라진다.</p><h2>GROUP BY vs 윈도우</h2><p>GROUP BY는 그룹당 한 행을 반환하지만 윈도우 함수는 원래 행 수를 유지한다.</p><div class="formula">행 단위 필터 WHERE → 그룹 생성 GROUP BY → 그룹 필터 HAVING → 결과 출력 SELECT → 출력 정렬 ORDER BY</div><div class="tip"><b>활용</b>구매 건수가 2건 이상인 회원은 HAVING COUNT(*) &gt;= 2로 추출.</div>`),
+T("순위와 서브쿼리","동점 순위와 데이터 집합의 차이를 파악한다.",`<h2>동점 순위 예시</h2><table><tr><th>점수</th><th>ROW_NUMBER</th><th>RANK</th><th>DENSE_RANK</th></tr><tr><td>100</td><td>1</td><td>1</td><td>1</td></tr><tr><td>90</td><td>2</td><td>2</td><td>2</td></tr><tr><td>90</td><td>3</td><td>2</td><td>2</td></tr><tr><td>70</td><td>4</td><td>4</td><td>3</td></tr></table><pre>SELECT member_id, amount,
+ RANK() OVER(PARTITION BY member_id
+             ORDER BY amount DESC) AS rk
+FROM orders;</pre><p>PARTITION BY는 회원별로 순위를 초기화한다. 스칼라 서브쿼리는 하나의 값을 반환하며 IN은 다중 행 결과를 활용할 수 있다.</p><div class="tip"><b>시험 포인트</b>윈도우 계산값을 필터링하려면 보통 인라인 뷰나 CTE로 계산 후 바깥 쿼리에서 조건 적용.</div>`)
+];
+// Small SELECT interpreter — no eval, browser-only, explicit supported subset.
+function sqlTokens(input){
+ let out=[],i=0;
+ while(i<input.length){
+  const s=input.slice(i);let m;
+  if((m=s.match(/^\s+/))||(m=s.match(/^--[^\n]*/))||(m=s.match(/^\/\*[\s\S]*?\*\//))){i+=m[0].length;continue;}
+  if((m=s.match(/^'(?:''|[^'])*'/))){out.push({k:"str",v:m[0].slice(1,-1).replaceAll("''","'")});i+=m[0].length;continue;}
+  if((m=s.match(/^\d+(?:\.\d+)?/))){out.push({k:"num",v:Number(m[0])});i+=m[0].length;continue;}
+  if((m=s.match(/^[a-zA-Z_][a-zA-Z0-9_$]*/))){out.push({k:"id",v:m[0].toLowerCase()});i+=m[0].length;continue;}
+  if((m=s.match(/^(?:<=|>=|<>|!=|[(),.*+\-\/%=<>;])/))){out.push({k:"sym",v:m[0]});i+=m[0].length;continue;}
+  throw Error("지원하지 않는 문자: "+s[0]+" (문자열은 작은따옴표로 작성하세요.)");
+ }
+ return out;
+}
+const sqlReserved=new Set("select distinct from as inner left right full outer cross join on where group by having order asc desc limit fetch first rows only null is not and or in between like when then else end over partition".split(" "));
+class LabParser{
+ constructor(input){this.ts=sqlTokens(input);this.i=0;}
+ p(){return this.ts[this.i]}
+ seen(v){return this.p()?.k!=="str"&&this.p()?.v===v}
+ eat(v){if(this.seen(v)){this.i++;return true}return false}
+ need(v){if(!this.eat(v))throw Error(v.toUpperCase()+" 구문이 필요합니다. (현재: "+(this.p()?.v??"문장 끝")+")");}
+ id(){const t=this.p();if(!t||t.k!=="id")throw Error("열 또는 테이블 이름이 필요합니다.");this.i++;return t.v}
+ alias(){if(this.eat("as"))return this.id();if(this.p()?.k==="id"&&!sqlReserved.has(this.p().v))return this.id();return null}
+ list(f){let a=[f()];while(this.eat(","))a.push(f());return a}
+ order(){return this.list(()=>{let e=this.expr(),desc=this.eat("desc");if(!desc)this.eat("asc");return {e,desc}})}
+ table(){let name=this.id(),alias=this.alias()||name;return {name,alias}}
+ select(){
+  this.need("select");let distinct=this.eat("distinct");
+  let fields=this.list(()=>{let e=this.expr(),alias=this.alias();return {e,alias}});
+  this.need("from");let from=this.table(),joins=[];
+  while(["join","inner","left","cross"].some(x=>this.seen(x))){
+   let type="inner";if(this.eat("left")){type="left";this.eat("outer")}else if(this.eat("cross"))type="cross";else this.eat("inner");
+   this.need("join");let tab=this.table(),on=null;if(type!=="cross"){this.need("on");on=this.expr()}joins.push({type,tab,on});
+  }
+  let where=this.eat("where")?this.expr():null,group=[],having=null,order=[],limit=null;
+  if(this.eat("group")){this.need("by");group=this.list(()=>this.expr())}
+  if(this.eat("having"))having=this.expr();
+  if(this.eat("order")){this.need("by");order=this.order()}
+  if(this.eat("limit")){let t=this.p();if(t?.k!=="num"||!Number.isInteger(t.v)||t.v<0)throw Error("LIMIT 뒤에는 0 이상의 정수를 입력하세요.");limit=t.v;this.i++;}
+  return {distinct,fields,from,joins,where,group,having,order,limit};
+ }
+ expr(){return this.or()}
+ or(){let a=this.and();while(this.eat("or"))a={t:"bin",op:"or",a,b:this.and()};return a}
+ and(){let a=this.not();while(this.eat("and"))a={t:"bin",op:"and",a,b:this.not()};return a}
+ not(){if(this.eat("not"))return {t:"un",op:"not",a:this.not()};return this.compare()}
+ compare(){
+  let a=this.add();
+  if(this.eat("is")){let neg=this.eat("not");this.need("null");return {t:"isnull",a,neg}}
+  let neg=false;if(this.seen("not")&&["in","between","like"].includes(this.ts[this.i+1]?.v)){this.i++;neg=true;}
+  if(this.eat("between")){let lo=this.add();this.need("and");return {t:"between",a,lo,hi:this.add(),neg}}
+  if(this.eat("in")){this.need("(");let query=this.seen("select")?this.select():null,values=query?[]:this.list(()=>this.expr());this.need(")");return {t:"in",a,query,values,neg}}
+  if(this.eat("like"))return {t:"like",a,b:this.add(),neg};
+  if(neg)throw Error("NOT 뒤의 비교식이 올바르지 않습니다.");
+  let op=this.p()?.v;if(["=","<>","!=","<",">","<=",">="].includes(op)){this.i++;return {t:"bin",op,a,b:this.add()}}
+  return a;
+ }
+ add(){let a=this.mul();while(this.seen("+")||this.seen("-")){let op=this.ts[this.i++].v;a={t:"bin",op,a,b:this.mul()}}return a}
+ mul(){let a=this.unary();while(this.seen("*")||this.seen("/")||this.seen("%")){let op=this.ts[this.i++].v;a={t:"bin",op,a,b:this.unary()}}return a}
+ unary(){if(this.eat("-"))return {t:"un",op:"-",a:this.unary()};if(this.eat("+"))return this.unary();return this.primary()}
+ primary(){
+  let z=this.p();if(!z)throw Error("식이 비어 있습니다.");
+  if(this.eat("(")){let e=this.seen("select")?{t:"sub",query:this.select()}:this.expr();this.need(")");return e}
+  if(this.eat("exists")){this.need("(");let q=this.select();this.need(")");return {t:"exists",query:q}}
+  if(this.eat("case")){
+   let base=this.seen("when")?null:this.expr(),branches=[];
+   while(this.eat("when")){let test=this.expr();this.need("then");branches.push({test,yes:this.expr()})}
+   let other=this.eat("else")?this.expr():{t:"lit",v:null};this.need("end");return {t:"case",base,branches,other}
+  }
+  if(z.k==="num"||z.k==="str"){this.i++;return {t:"lit",v:z.v}}
+  if(this.eat("null"))return {t:"lit",v:null};
+  if(this.eat("*"))return {t:"star"};
+  let name=this.id();
+  if(this.eat("(")){
+   let distinct=this.eat("distinct"),args=this.eat(")")?[]:this.list(()=>this.expr());if(this.ts[this.i-1]?.v!==")"||args.length)this.need(")");
+   let win=null;if(this.eat("over")){this.need("(");let part=[],order=[];if(this.eat("partition")){this.need("by");part=this.list(()=>this.expr())}if(this.eat("order")){this.need("by");order=this.order()}this.need(")");win={part,order};}
+   return {t:"func",name,args,distinct,win}
+  }
+  if(this.eat(".")){if(this.eat("*"))return {t:"star",alias:name};return {t:"col",name:this.id(),alias:name}}
+  return {t:"col",name};
+ }
+ parse(){let q=this.select();this.eat(";");if(this.p())throw Error("이 실습에서 지원하지 않거나 남은 구문: "+this.p().v);return q;}
+}
+const aggNames=new Set(["count","sum","avg","min","max"]);
+const nullish=v=>v===null||v===undefined;
+const truth=v=>nullish(v)?null:Boolean(v);
+function sqlBool(op,a,b){a=truth(a);b=truth(b);return op==="and"?(a===false||b===false?false:a===null||b===null?null:true):(a===true||b===true?true:a===null||b===null?null:false);}
+function cmpSql(op,a,b){
+ if(nullish(a)||nullish(b))return null;
+ if(op==="=")return a===b;if(op==="!="||op==="<>")return a!==b;
+ if(op===">")return a>b;if(op==="<")return a<b;if(op===">=")return a>=b;if(op==="<=")return a<=b;
+}
+function sqlColumn(row,name,alias){
+ if(!row)throw Error("열을 찾을 수 없습니다: "+name);
+ let scope=row.scope||{};
+ if(alias){if(Object.hasOwn(scope,alias)){if(!Object.hasOwn(scope[alias],name))throw Error("알 수 없는 열: "+alias+"."+name);return scope[alias][name]}}
+ else{let hits=Object.values(scope).filter(x=>Object.hasOwn(x,name));if(hits.length>1)throw Error("열 이름이 모호합니다: "+name+". 테이블 별칭을 붙여 주세요.");if(hits.length===1)return hits[0][name]}
+ if(row.outer)return sqlColumn(row.outer,name,alias);throw Error("알 수 없는 열: "+(alias?alias+".":"")+name);
+}
+function isAgg(e){if(!e||typeof e!=="object")return false;if(e.t==="func")return !e.win&&(aggNames.has(e.name)||e.args.some(isAgg));if(e.t==="sub"||e.t==="exists")return false;return Object.entries(e).filter(([k])=>k!=="query").some(([k,v])=>Array.isArray(v)?v.some(isAgg):isAgg(v));}
+function valueOrder(a,b,desc=false){if(a===b)return 0;if(nullish(a))return desc?1:-1;if(nullish(b))return desc?-1:1;return (a<b?-1:a>b?1:0)*(desc?-1:1)}
+function orderCtx(a,b,ord){for(const item of ord){let d=valueOrder(evalSql(item.e,a),evalSql(item.e,b),item.desc);if(d)return d}return 0}
+function aggValue(name,args,rows,distinct=false){
+ if(!args.length)throw Error(name.toUpperCase()+" 함수 인자가 필요합니다.");
+ if(args[0].t==="star"){if(name!=="count")throw Error("COUNT만 * 인자를 지원합니다.");return rows.length;}
+ let vals=rows.map(x=>evalSql(args[0],x)).filter(x=>!nullish(x));if(distinct)vals=[...new Set(vals)];
+ if(name==="count")return vals.length;if(!vals.length)return null;
+ if(name==="sum"||name==="avg"){let n=vals.reduce((a,b)=>a+Number(b),0);return name==="avg"?n/vals.length:n;}
+ return vals.reduce((a,b)=>name==="min"?(a<b?a:b):(a>b?a:b));
+}
+function evalSql(e,c){
+ if(!e)return null;switch(e.t){
+ case "lit":return e.v;
+ case "col":if(!e.alias&&c.output&&Object.hasOwn(c.output,e.name))return c.output[e.name];return sqlColumn(c.row,e.name,e.alias);
+ case "un":{let a=evalSql(e.a,c);return e.op==="not"?(nullish(a)?null:!truth(a)):nullish(a)?null:-a}
+ case "bin":{let a=evalSql(e.a,c),b=evalSql(e.b,c);if(["and","or"].includes(e.op))return sqlBool(e.op,a,b);if(["=","!=","<>",">","<",">=","<="].includes(e.op))return cmpSql(e.op,a,b);if(nullish(a)||nullish(b))return null;if(e.op==="+")return Number(a)+Number(b);if(e.op==="-")return a-b;if(e.op==="*")return a*b;if(e.op==="/")return b===0?null:a/b;return b===0?null:a%b;}
+ case "isnull":return e.neg?!nullish(evalSql(e.a,c)):nullish(evalSql(e.a,c));
+ case "between":{let a=evalSql(e.a,c),v=sqlBool("and",cmpSql(">=",a,evalSql(e.lo,c)),cmpSql("<=",a,evalSql(e.hi,c)));return e.neg?(v===null?null:!v):v}
+ case "like":{let a=evalSql(e.a,c),b=evalSql(e.b,c);if(nullish(a)||nullish(b))return null;
+  let pattern=Array.from(String(b)).map(x=>x==="%"?".*":x==="_"?".":"\\^$.*+?()[]{}|".includes(x)?"\\"+x:x).join("");let v=new RegExp("^"+pattern+"$","s").test(String(a));return e.neg?!v:v;}
+ case "in":{let a=evalSql(e.a,c),vals=e.query?executeLab(e.query,c.row).rows.map(r=>r[0]):e.values.map(v=>evalSql(v,c)),hit=false,unknown=false;for(const v of vals){let x=cmpSql("=",a,v);if(x===true){hit=true;break}if(x===null)unknown=true;}let v=hit?true:unknown?null:false;return e.neg?(v===null?null:!v):v;}
+ case "sub":{let r=executeLab(e.query,c.row);if(r.headers.length!==1||r.rows.length>1)throw Error("스칼라 서브쿼리는 최대 1행 1열을 반환해야 해요.");return r.rows[0]?.[0]??null;}
+ case "exists":return executeLab(e.query,c.row).rows.length>0;
+ case "case":{let base=e.base?evalSql(e.base,c):null;for(const branch of e.branches)if(e.base?cmpSql("=",base,evalSql(branch.test,c))===true:truth(evalSql(branch.test,c))===true)return evalSql(branch.yes,c);return evalSql(e.other,c);}
+ case "func":{
+  if(e.win){
+   let rows=c.windows||[c],key=JSON.stringify(e.win.part.map(x=>evalSql(x,c)));let pool=rows.filter(r=>JSON.stringify(e.win.part.map(x=>evalSql(x,r)))===key);let sorted=pool.slice().sort((a,b)=>orderCtx(a,b,e.win.order)),i=sorted.indexOf(c);
+   if(e.name==="row_number")return i+1;
+   if(e.name==="rank"){let j=i;while(j>0&&orderCtx(sorted[j-1],c,e.win.order)===0)j--;return j+1}
+   if(e.name==="dense_rank"){let rank=1;for(let j=1;j<=i;j++)if(orderCtx(sorted[j-1],sorted[j],e.win.order)!==0)rank++;return rank}
+   if(aggNames.has(e.name)&&!e.win.order.length)return aggValue(e.name,e.args,pool,e.distinct);
+   throw Error("이 실습은 ROW_NUMBER/RANK/DENSE_RANK와 정렬 없는 파티션 집계를 지원합니다.");
+  }
+  if(aggNames.has(e.name))return aggValue(e.name,e.args,(c.group||[c.row]).map(row=>({row})),e.distinct);
+  let a=e.args.map(x=>evalSql(x,c)),v=a[0];
+  if(e.name==="coalesce"||e.name==="nvl")return a.find(x=>!nullish(x))??null;if(e.name==="nullif")return cmpSql("=",v,a[1])===true?null:v;
+  if(nullish(v))return null;
+  if(e.name==="upper")return String(v).toUpperCase();if(e.name==="lower")return String(v).toLowerCase();if(e.name==="length")return Array.from(String(v)).length;if(e.name==="abs")return Math.abs(v);
+  if(e.name==="round"){let p=10**Number(a[1]??0);return Math.round(v*p)/p;}if(e.name==="floor")return Math.floor(v);if(e.name==="ceil")return Math.ceil(v);
+  throw Error("이 실습에서 지원하지 않는 함수: "+e.name.toUpperCase());
+ }
+ default:throw Error("지원하지 않는 표현식입니다.");
+ }}
+function tableRows(t){
+ let data=labTables[t.name];if(!data)throw Error("테이블을 찾을 수 없어요: "+t.name+". members 또는 orders를 사용하세요.");
+ return data.rows.map(r=>Object.fromEntries(data.cols.map((k,i)=>[k,r[i]])));
+}
+function executeLab(q,outer=null){
+ let rows=tableRows(q.from).map(x=>({scope:{[q.from.alias]:x},outer}));
+ for(const j of q.joins){
+  if(j.tab.alias===q.from.alias||q.joins.filter(x=>x.tab.alias===j.tab.alias).length>1)throw Error("테이블 별칭을 서로 다르게 지정하세요.");
+  let right=tableRows(j.tab),empty=Object.fromEntries(labTables[j.tab.name].cols.map(x=>[x,null])),next=[];
+  for(const a of rows){let hit=false;for(const b of right){let row={scope:{...a.scope,[j.tab.alias]:b},outer};if(!j.on||truth(evalSql(j.on,{row}))===true){hit=true;next.push(row)}}
+   if(!hit&&j.type==="left")next.push({scope:{...a.scope,[j.tab.alias]:empty},outer});}
+  rows=next;if(rows.length>5000)throw Error("결과가 너무 많습니다.");
+ }
+ if(q.where)rows=rows.filter(row=>truth(evalSql(q.where,{row}))===true);
+ let grouped=q.group.length>0||q.fields.some(f=>isAgg(f.e))||isAgg(q.having),contexts=[];
+ if(grouped){let map=new Map();if(!q.group.length)map.set("[]",rows);else for(const row of rows){let k=JSON.stringify(q.group.map(e=>evalSql(e,{row})));if(!map.has(k))map.set(k,[]);map.get(k).push(row)}
+  for(const group of map.values()){let row=group[0]||{scope:Object.fromEntries([q.from,...q.joins.map(j=>j.tab)].map(t=>[t.alias,Object.fromEntries(labTables[t.name].cols.map(x=>[x,null]))])),outer};let c={row,group};if(!q.having||truth(evalSql(q.having,c))===true)contexts.push(c)}
+ }else contexts=rows.map(row=>({row}));
+ contexts.forEach(c=>c.windows=contexts);
+ let fields=q.fields.flatMap(f=>{
+  if(f.e.t!=="star")return [f];
+  return [q.from,...q.joins.map(j=>j.tab)].filter(t=>!f.e.alias||t.alias===f.e.alias).flatMap(t=>labTables[t.name].cols.map(name=>({e:{t:"col",name,alias:t.alias},alias:name})));
+ });
+ let headers=fields.map(f=>f.alias||f.e.name||f.e.op||"value");
+ let result=contexts.map(c=>{const vals=fields.map(f=>evalSql(f.e,c));c.output=Object.fromEntries(headers.map((h,i)=>[h,vals[i]]));return {c,vals}});
+ if(q.distinct){let seen=new Set();result=result.filter(r=>{let k=JSON.stringify(r.vals);if(seen.has(k))return false;seen.add(k);return true})}
+ if(q.order.length)result.sort((a,b)=>{for(const item of q.order){let fn=r=>item.e.t==="lit"&&Number.isInteger(item.e.v)&&item.e.v>=1&&item.e.v<=fields.length?r.vals[item.e.v-1]:evalSql(item.e,r.c),d=valueOrder(fn(a),fn(b),item.desc);if(d)return d}return 0});
+ if(q.limit!==null)result=result.slice(0,q.limit);
+ return {headers,rows:result.map(r=>r.vals)};
+}
+function runLabSql(text){if(text.length>6000)throw Error("쿼리 길이가 너무 길어요.");return executeLab(new LabParser(text).parse());}
+function compareLab(actual,expected,ordered){
+ if(actual.headers.length!==expected.headers.length||actual.rows.length!==expected.rows.length)return false;
+ let norm=rows=>rows.map(r=>JSON.stringify(r.map(v=>typeof v==="number"?Math.round(v*1e8)/1e8:v)));
+ let a=norm(actual.rows),b=norm(expected.rows);if(!ordered){a.sort();b.sort()}return a.every((x,i)=>x===b[i]);
+}
+const examDates=[
+ {round:64,regStart:"2027-02-01",regEnd:"2027-02-05",ticket:"2027-02-19",exam:"2027-03-13",result:"2027-04-09"},
+ {round:65,regStart:"2027-04-26",regEnd:"2027-04-30",ticket:"2027-05-14",exam:"2027-05-29",result:"2027-06-25"},
+ {round:66,regStart:"2027-07-26",regEnd:"2027-07-30",ticket:"2027-08-13",exam:"2027-08-28",result:"2027-09-24"},
+ {round:67,regStart:"2027-10-12",regEnd:"2027-10-18",ticket:"2027-10-29",exam:"2027-11-14",result:"2027-12-10"}
+];
+// APP: 로컬 저장, 양면 책 탐색, 필기, 문제 풀이와 실제 시험 형식 채점.
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const key="sqld-studybook-2027-v1";
+const fresh=()=>({seen:{},answers:{},graded:{},marks:{},notes:{},bookmarks:{},resolved:{},highlightVisibility:{red:true,yellow:true,sky:true},labDrafts:{},labAttempts:{},labDone:{},advancedSeen:{},targetRound:65,view:{mode:"theory",c:0,p:0},exam:null,history:[]});
+let persistence=true, state;
+try{state=Object.assign(fresh(),JSON.parse(localStorage.getItem(key)||"null")||{});}catch(e){state=fresh();try{localStorage.setItem(key,JSON.stringify(state))}catch(e){persistence=false;}}
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(state));}catch(e){persistence=false;}};
+let view=state.view||{mode:"theory",c:0,p:0},noteKey="",selectedRange=null,toastTimer,dragSelecting=false,selectionTimer;
+const totalPages=chapters.reduce((n,c)=>n+c.pages.length,0);
+const steps=chapters.flatMap((c,i)=>[...Array.from({length:c.pages.length/2},(_,p)=>({mode:"theory",c:i,p})),...Array.from({length:10},(_,p)=>({mode:"quiz",c:i,p}))]);
+const pageNo=(c,j)=>chapters.slice(0,c).reduce((n,z)=>n+z.pages.length+20,0)+j+1;
+const activeExam=()=>state.exam&&!state.exam.submitted;
+const correctCount=(qs,answers)=>qs.filter(q=>answers[q.id]===q.correct).length;
+const countAnswered=(qs,answers)=>qs.filter(q=>Number.isInteger(answers[q.id])).length;
+const stepIndex=()=>steps.findIndex(s=>s.mode===view.mode&&s.c===view.c&&s.p===view.p);
+const selectedCount=c=>countAnswered(banks[c],state.answers);
+const readCount=c=>chapters[c].pages.filter((_,i)=>state.seen[c+"-"+i]).length;
+const chapterDone=c=>readCount(c)===chapters[c].pages.length&&state.graded[c];
+const scoreFor=c=>correctCount(banks[c],state.answers);
+const noteId=()=>view.mode+":"+view.c+":"+view.p;
+function toast(msg){$("toast").textContent=msg;$("toast").classList.remove("hidden");clearTimeout(toastTimer);toastTimer=setTimeout(()=>$("toast").classList.add("hidden"),2400);}
+function setView(v,{force=false}={}){
+ if(activeExam()&&!force&&v.mode!=="exam"){toast("모의고사 진행 중입니다. 시험을 제출한 후 이동할 수 있어요.");return;}
+ if(["theory","quiz","practiceResult"].includes(v.mode)&&v.c!==view.c || (["theory","quiz"].includes(v.mode)&&view.mode!==v.mode))navFold[v.c]=true;view=v;state.view=v;dismissPalette();window.getSelection()?.removeAllRanges();if(v.mode==="theory"){state.seen[v.c+"-"+(v.p*2)]=true;state.seen[v.c+"-"+(v.p*2+1)]=true;}if(v.mode==="advancedTheory"){state.advancedSeen[v.p*2]=true;state.advancedSeen[v.p*2+1]=true;}
+ if(["theory","quiz"].includes(v.mode))state.lastBook={mode:v.mode,c:v.c,p:v.p};save();$("shell").classList.remove("mobile-menu");render();
+}
+function go(c,mode,p=0){setView({mode,c,p})}
+function goSpecial(mode){setView({mode,c:0,p:0})}
+function toggleSide(){if(innerWidth<=760){$("shell").classList.remove("collapsed");$("shell").classList.toggle("mobile-menu")}else{$("shell").classList.toggle("collapsed")}}
+function fullscreen(){if(document.fullscreenElement){document.exitFullscreen?.()}else{document.documentElement.requestFullscreen?.().catch(()=>toast("브라우저의 F11 키로 전체화면을 열 수 있어요."));}}
+const symbols={
+ book:'M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14',
+ panel:'M4 4h16a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1M9 4v16',
+ save:'M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z',
+ wide:'M3.5 9V4h5M15.5 4h5v5M3.5 15v5h5m7 0h5v-5',
+ cal:'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2M8 3v4m8-4v4M3 10h18M7 14h2m3 0h1m3 0h1M7 17h2m3 0h1',
+ edit:'M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6M9 15l1-4L18 3a2.12 2.12 0 0 1 3 3l-8 8-4 1Zm8-11 3 3',
+ quiz:'M9 5H6a2 2 0 0 0-2 2v13a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V7a2 2 0 0 0-2-2h-3M9 3h6v4H9zM8.5 14l2.5 2.5 5-5',
+ code:'m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16',
+ layers:'m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5',
+ chart:'M4 19v-6m8 6V5m8 14V9',
+ down:'m6 9 6 6 6-6',right:'m9 6 6 6-6 6',left:'m15 6-6 6 6 6',
+ lamp:'M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zm1 4h4m-2-4v-5m-2-2 2 2 2-2',
+ check:'m5 12 4 4L19 6',pen:'m4 15 5 5 12-12-5-5L4 15zm2 2-3 4 4-1M9 10l5 5',
+ note:'M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10l-6 6H6a2 2 0 0 1-2-2V5zm10 16v-6h6M8 8h8m-8 4h4',
+ timer:'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0Z',
+ list:'M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1',
+};
+function ic(k,n=18){return '<svg class="ico" aria-hidden="true" width="'+n+'" height="'+n+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+symbols[k]+'"/></svg>'}
+const navFold={}, two=n=>String(n).padStart(2,"0");
+function navTab(m){
+ if(m==="learn"){if(["theory","quiz","practiceResult"].includes(view.mode))return;let v=state.lastBook;v?go(v.c,v.mode,v.p):go(0,"theory");}
+ else if(m==="lab"){goSpecial("labBasic")}else goSpecial(m);
+}
+function chapterToggle(c){navFold[c]=!navFold[c];setSidebar()}
+function setSidebar(){
+ const m=view.mode,bk=["theory","quiz","practiceResult"].includes(m),lab=["labBasic","labAdvanced","advancedTheory"].includes(m);
+ if(bk&&m!=="practiceResult")state.lastBook={mode:m,c:view.c,p:view.p};
+ const active=bk?"learn":lab?"lab":m.startsWith("exam")?"exam":m;
+ $("mainTabs").innerHTML=[["learn","학습하기"],["lab","SQL 실습"],["exam","실전 모의고사"],["wrong","오답노트"]].map(([k,t])=>'<button class="'+(k===active?'here':'')+'" onclick="navTab(\''+k+'\')">'+t+'</button>').join("");
+ const n=Object.values(state.seen).filter(Boolean).length,done=Object.values(state.graded).filter(Boolean).length,pct=Math.round((n+done*20)/(totalPages+100)*100),target=selectedExam();
+ let html='<button class="goal" onclick="goSpecial(\'schedule\')" title="시험 및 접수 일정 보기"><span class="goal-head">제'+target.round+'회 SQLD 시험 '+ic("right",14)+'</span><strong>'+dayLabel(target.exam)+'</strong><small>'+formatDate(target.exam)+' ('+(target.round===67?"일":"토")+')</small><span class="art" aria-hidden="true"><i class="volume bottom-book"></i><i class="volume mid-book"></i><i class="volume top-book"></i><i class="pencil"></i><i class="spark"></i></span></button>';
+ html+='<button class="progressBlock" onclick="goSpecial(\'home\')" title="학습 현황 보기"><span>교재 진도 <b>'+pct+'%</b></span><span class="meter"><i style="width:'+pct+'%"></i></span></button>';
+ function link(mode,label,count,icon,c=0){
+ const isOn=(m===mode||mode==="quiz"&&m==="practiceResult")&&(!["theory","quiz"].includes(mode)||c===view.c);
+ return '<button class="nav '+(isOn?'active':'')+'" onclick="go('+c+',\''+mode+'\')">'+ic(icon,17)+'<span>'+label+'</span><small>'+count+'</small></button>';
+ }
+ chapters.forEach((c,i)=>{
+ if(i===0||i===2)html+='<div class="subject"><span>'+c.subject+'과목</span>'+(i===0?"데이터 모델링의 이해":"SQL 기본 및 활용")+'</div>';
+ if(navFold[i]===undefined)navFold[i]=bk&&view.c===i;
+ html+='<div class="unit '+(bk&&view.c===i?'selected-unit':'')+'"><button class="unitTitle" aria-expanded="'+!!navFold[i]+'" onclick="chapterToggle('+i+')"><span>'+two(i+1)+'</span>'+esc(c.title)+ic('down',16)+'</button>';
+ if(navFold[i])html+='<div class="subnav">'+link("theory","이론 학습",readCount(i)+" / "+c.pages.length+"쪽","book",i)+link("quiz","유형 연습",state.graded[i]?scoreFor(i)+" / 20 정답":selectedCount(i)+" / 20문항","quiz",i)+'</div>';
+ html+='</div>';
+ });
+ html+='<div class="subject">실습과 심화</div>'+link("labBasic","기본 SQL 실습",labCompleted("basic")+" / 10","code")+link("advancedTheory","심화 이론",Object.values(state.advancedSeen).filter(Boolean).length+" / 4쪽","layers")+link("labAdvanced","심화 SQL 실습",labCompleted("advanced")+" / 10","code");
+ html+='<div class="special">'+link("exam","실전 모의고사",activeExam()?"진행 중":state.exam?.submitted?"결과":"50문항","timer")+link("wrong","오답노트",wrongQuestions().length+"개","note")+link("home","학습 현황","","chart")+link("schedule","시험 일정","2027","cal")+'</div>';
+ html+='<div class="side-foot">SQLD 합격노트 · 2027<br>자체 제작 유형 문제 수록</div>';
+ let top=$("sidebar").scrollTop;$("sidebar").innerHTML=html;$("sidebar").scrollTop=top;
+ updateBookmarkCount();updateExamGoal();
+}
+function tb(crumb,actions=""){
+ const isText=["theory","advancedTheory"].includes(view.mode);
+ if(isText){
+ const c=chapters[view.c];
+ crumb=(view.mode==="theory"?'<span>제'+c.subject+'과목</span>'+ic("right",14)+'<strong>'+esc(c.title)+'</strong>':'<strong>SQL 심화 과정</strong>');
+ actions='<span class="markerLabel" title="본문을 드래그해 색상을 선택하세요">'+ic("pen",17)+'형광펜</span>'+visibilityButtons()+'<button class="memoButton" onclick="openNote()">'+ic("edit",17)+'메모'+(state.notes[noteId()]?" •":"")+'</button>';
+ }
+ $("tools").innerHTML='<div class="crumb">'+crumb+'</div><div class="annotate">'+actions+'</div>';
+}
+function page(body,head,foot,keyId=null,side="left"){
+ const label=keyId?(keyId.startsWith("a-")?"심화 이론":"핵심 이론"):"유형 연습";
+ const section=keyId?Number(keyId.split("-")[1])+1:null;
+ let bookmarkBtn=keyId?'<button class="ribbon '+(state.bookmarks[keyId]?"saved":"")+'" aria-pressed="'+!!state.bookmarks[keyId]+'" title="이 페이지 책갈피" onclick="bookmark(\''+keyId+'\',this)">'+ic("save",23)+'</button>':"";
+ return '<section class="page '+side+'"><div class="page-head"><span>'+label+(section?' '+two(section):'')+'</span>'+bookmarkBtn+'</div><div class="page-body" '+(keyId?'data-page="'+keyId+'"':"")+'>'+body+'</div><div class="page-foot"><span>'+esc(head)+'</span><b>'+foot+'</b></div></section>';
+}
+function bookBottom(){
+ const idx=stepIndex(),quiz=view.mode==="quiz",last=quiz&&view.p===9;
+ const next=last&&!state.graded[view.c]?"채점하기":last&&view.c===4?"실전 시험":!quiz&&view.p===chapters[view.c].pages.length/2-1?"문제 풀기":"다음 장";
+ const slider='<b>'+two(idx+1)+'</b><input type="range" min="0" max="'+(steps.length-1)+'" style="--percent:'+idx/(steps.length-1)*100+'%" value="'+idx+'" aria-label="교재 펼침면 이동" onchange="jumpStep(+this.value)"><span>'+steps.length+'</span>';
+ bottom('<button class="arrow" onclick="move(-1)" '+(idx===0?"disabled":"")+'>'+ic("left",16)+'이전 장</button>',slider,'<button class="primary arrow" onclick="move(1)">'+next+ic("right",16)+'</button>');
+}
+function bookmark(id,el){
+ if(state.bookmarks[id])delete state.bookmarks[id];else state.bookmarks[id]=true;
+ save();el.classList.toggle("saved",!!state.bookmarks[id]);el.setAttribute?.("aria-pressed",String(!!state.bookmarks[id]));updateBookmarkCount();toast(state.bookmarks[id]?"책갈피에 저장했어요.":"책갈피에서 삭제했어요.");
+}
+function renderHome(){
+ const seen=Object.values(state.seen).filter(Boolean).length,graded=Object.values(state.graded).filter(Boolean).length,ans=countAnswered(banks.flat(),state.answers),target=selectedExam();
+ tb('<strong>학습 현황</strong>','<button onclick="exportBackup()">기록 백업</button><button onclick="document.getElementById(\'importFile\').click()">기록 복원</button><input type="file" id="importFile" accept=".json" hidden onchange="importBackup(event)">');
+ $("work").innerHTML='<div class="wide"><h1>나의 학습 현황</h1><p>제'+target.round+'회 · 원서접수 '+formatDate(target.regStart)+' ~ '+formatDate(target.regEnd).slice(5)+' · 시험 '+formatDate(target.exam)+' ('+dayLabel(target.exam)+')</p><div class="dashboard-grid">'+metric("열어 본 이론",seen+" / "+totalPages+"쪽")+metric("유형 연습",ans+" / 100","채점한 챕터 "+graded+" / 5")+metric("모의고사 최고점",state.history.length?Math.max(...state.history.map(x=>x.score))+"점":"—",state.history.length+"회 응시")+'</div><div class="actions"><button class="primary" onclick="continueStudy()">이어서 학습</button><button onclick="goSpecial(\'schedule\')">시험 일정</button><button onclick="goSpecial(\'wrong\')">오답노트</button></div><h2>챕터별 학습</h2>'+chapters.map((c,i)=>row(two(i+1)+"   "+c.title,"이론 "+readCount(i)+"/"+c.pages.length+"쪽 · "+(state.graded[i]?"정답 "+scoreFor(i)+"/20":selectedCount(i)+"/20문항 응답"),"학습하기","go("+i+",'theory')")).join("")+'<h2>실습과 심화</h2>'+row("기본 SQL 실습",labCompleted("basic")+"/10문항 완료","실습하기","goSpecial('labBasic')")+row("심화 이론",Object.values(state.advancedSeen).filter(Boolean).length+"/4쪽","학습하기","goSpecial('advancedTheory')")+row("심화 SQL 실습",labCompleted("advanced")+"/10문항 완료","실습하기","goSpecial('labAdvanced')")+'<h2>모의고사 기록</h2>'+(state.history.length?state.history.slice().reverse().map(x=>row(x.date+" · "+x.score+"점",(x.pass?"합격 기준 충족":"합격 기준 미충족")+" · 1과목 "+x.a+"/10 · 2과목 "+x.b+"/40","최근 결과","goSpecial('examResult')")).join(""):'<p>응시한 모의고사가 없어요.</p>')+'<p class="legend">학습 기록은 현재 브라우저에 저장돼요. 파일을 옮기거나 업데이트하기 전에 기록을 백업하세요. '+(!persistence?"현재 브라우저에서 저장이 차단됐어요.":"")+'</p></div>';
+ bottom('<button onclick="go(0,\'theory\')">처음부터</button>','','<button class="primary" onclick="continueStudy()">이어서 학습 →</button>');
+}
+
+function updateExamGoal(){}
+const bindingMarkup='<div class="binding" aria-hidden="true">'+'<i></i>'.repeat(12)+'</div>';
+
+function updateBookmarkCount(){$("bookmarkCount").textContent=Object.values(state.bookmarks).filter(Boolean).length;}
+const markerColors=[["red","빨강"],["yellow","노랑"],["sky","하늘"]];
+function colorVisible(color){return state.highlightVisibility?.[color]!==false;}
+function visibilityButtons(){return '<div class="marker-visibility" role="group" aria-label="형광펜 색상별 표시">'
+ +markerColors.map(([color,label])=>'<button id="visibility-'+color+'" class="visibility-toggle '+(colorVisible(color)?'':'off')+'" aria-label="'+label+' 형광펜 표시" aria-pressed="'+colorVisible(color)+'" onclick="toggleHighlight(\''+color+'\')"><i class="swatch '+color+'"></i>'+label+' <span class="toggle-state" id="visibility-state-'+color+'">'+(colorVisible(color)?"ON":"OFF")+'</span></button>').join("")+'</div>';}
+function updateVisibility(){
+ for(const [color] of markerColors){
+  const isOn=colorVisible(color),button=$("visibility-"+color);
+  $("shell").classList.toggle("hide-"+color,!isOn);
+  if(button){button.classList.toggle("off",!isOn);button.setAttribute?.("aria-pressed",String(isOn));$("visibility-state-"+color).textContent=isOn?"ON":"OFF";}
+ }
+}
+function toggleHighlight(color){
+ if(!markerColors.some(([c])=>c===color))return;
+ state.highlightVisibility={...state.highlightVisibility,[color]:!colorVisible(color)};
+ save();updateVisibility();
+}
+function bottom(left,center,right){$("bottom").innerHTML=left+'<div class="center">'+center+'</div>'+right}
+function renderTheory(){
+ const c=chapters[view.c], start=view.p*2;
+ tb('CH '+(view.c+1)+' <strong>'+esc(c.title)+'</strong> · 이론',
+ ''+visibilityButtons()+'<button onclick="openNote()">메모'+(state.notes[noteId()]?" ●":"")+'</button>');
+ $("work").innerHTML='<div class="book flip">'+bindingMarkup+[0,1].map((off)=>{
+  let i=start+off,p=c.pages[i],id=view.c+"-"+i;
+  return page(state.marks[id]||'<span class="tag">핵심 이론 '+String(i+1).padStart(2,"0")+'</span><h1>'+esc(p.title)+'</h1><p class="lead">'+esc(p.lead)+'</p>'+p.body,'CHAPTER '+(view.c+1)+' · '+esc(c.title),String(pageNo(view.c,i)).padStart(3,"0"),id,off?"right":"left")
+ }).join("")+'</div>';
+ updateVisibility();bookBottom();
+}
+function renderAdvancedTheory(){
+ const start=view.p*2;
+ tb('<strong>심화 이론</strong> · 조인, 집계, 순위',
+ ''+visibilityButtons()+'<button onclick="openNote()">메모'+(state.notes[noteId()]?" ●":"")+'</button>');
+ $("work").innerHTML='<div class="book flip">'+bindingMarkup+[0,1].map(off=>{
+  const i=start+off,p=advancedPages[i],id="a-"+i;
+  return page(state.marks[id]||'<span class="tag">심화 이론 '+String(i+1).padStart(2,"0")+'</span><h1>'+esc(p.title)+'</h1><p class="lead">'+esc(p.lead)+'</p>'+p.body,"SQL 심화 과정","A-"+String(i+1).padStart(2,"0"),id,off?"right":"left")
+ }).join("")+'</div>';
+ updateVisibility();
+ bottom('<button class="arrow" onclick="go(0,\'advancedTheory\','+(view.p-1)+')" '+(view.p===0?"disabled":"")+'>← 이전 장</button>','심화 이론 '+(view.p+1)+' / 2 양면','<button class="primary arrow" onclick="'+(view.p===1?"goSpecial('labAdvanced')":"go(0,'advancedTheory',1)")+'">'+(view.p===1?"심화 실습 →":"다음 장 →")+'</button>');
+}
+function labList(level){return level==="advanced"?labsAdvanced:labsBasic}
+function labKey(level,i){return level+"-"+i}
+function labCompleted(level){return labList(level).filter((_,i)=>state.labDone[labKey(level,i)]).length}
+function labTable(h,rows){
+ return '<div class="lab-table-wrap"><table class="lab-table"><thead><tr>'+h.map(x=>'<th>'+esc(x)+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td '+(nullish(x)?'class="null"':'')+'>'+esc(nullish(x)?"NULL":x)+'</td>').join("")+'</tr>').join("")+'</tbody></table>'+(rows.length?'':'<p class="legend">결과 행 없음 (0행)</p>')+'</div>';
+}
+function labDraft(level,i,v){state.labDrafts[labKey(level,i)]=v;save()}
+function labRun(level,i){
+ let id=labKey(level,i),sql=$("labEditor").value.trim();
+ if(!sql){toast("SQL을 먼저 입력하세요.");return;}
+ state.labDrafts[id]=sql;
+ try{let actual=runLabSql(sql),expected=runLabSql(labList(level)[i].sql),passed=compareLab(actual,expected,labList(level)[i].ordered);
+  state.labAttempts[id]={sql,passed,error:""};if(passed)state.labDone[id]=true;
+ }catch(e){state.labAttempts[id]={sql,passed:false,error:e.message||"SQL을 확인해 주세요."}}
+ save();render();
+}
+function labReset(level,i){let id=labKey(level,i);if(confirm("현재 문제의 작성한 SQL과 채점 결과를 지울까요?")){delete state.labDrafts[id];delete state.labAttempts[id];delete state.labDone[id];save();render();}}
+function labJump(level,i){go(0,level==="advanced"?"labAdvanced":"labBasic",Math.max(0,Math.min(labList(level).length-1,i)))}
+function renderLab(level){
+ const items=labList(level),i=view.p,q=items[i],id=labKey(level,i),label=level==="advanced"?"심화":"기본",attempt=state.labAttempts[id],draft=state.labDrafts[id]||"",expected=runLabSql(q.sql);
+ let resultMarkup='<div class="lab-status">실행 전 · SQL을 작성해 직접 결과를 확인하세요.</div>';
+ if(attempt){
+  try{if(attempt.error)throw Error(attempt.error);const result=runLabSql(attempt.sql);
+   resultMarkup='<div class="lab-status '+(attempt.passed?"pass":"fail")+'">'+(attempt.passed?"✓ 정답! 기대 결과와 일치합니다.":"기대 결과와 달라요. 열 개수, 행 값, 정렬 조건을 비교하세요.")+'</div><div class="legend">실행 결과 · '+result.rows.length+'행</div>'+labTable(result.headers,result.rows);
+  }catch(e){resultMarkup='<div class="lab-status fail">문법 또는 실행 오류</div><p style="font-size:13px">'+esc(e.message)+'</p>';}
+  if(attempt.sql.trim()!==draft.trim())resultMarkup='<div class="legend">이전 실행 결과 · 편집 후에는 다시 실행하세요.</div>'+resultMarkup;
+ }
+ tb('<strong>'+label+' SQL 실습</strong> · '+(i+1)+' / '+items.length,'<button onclick="labReset(\''+level+'\','+i+')">문제 초기화</button><button class="primary" onclick="labRun(\''+level+'\','+i+')">▶ 실행 및 채점</button>');
+ $("work").innerHTML='<div class="wide lab-wide"><span class="tag">'+label+' 과정 · SQL 직접 입력</span><h1>'+esc(q.title)+'</h1><div class="lab-progress">'+items.map((l,j)=>'<button class="'+(state.labDone[labKey(level,j)]?"passed ":"")+(j===i?"current":"")+'" onclick="labJump(\''+level+'\','+j+')">'+(j+1)+'</button>').join("")+'<span>'+labCompleted(level)+'/'+items.length+' 완료</span></div><div class="lab-grid"><section class="lab-card"><h2>문제 '+(i+1)+'</h2><div class="lab-task">'+esc(q.task)+'</div><details><summary>힌트 보기</summary><div>'+esc(q.hint)+'</div></details><h2>연습용 데이터</h2><p class="legend">members · 회원 '+labTables.members.rows.length+'명</p>'+labTable(labTables.members.cols,labTables.members.rows)+'<p class="legend">orders · 주문 '+labTables.orders.rows.length+'건</p>'+labTable(labTables.orders.cols,labTables.orders.rows)+'</section><section class="lab-card"><h2>SQL 에디터</h2><textarea id="labEditor" class="lab-editor" aria-label="SQL 입력" spellcheck="false" placeholder="-- 이곳에 SELECT 쿼리를 작성하세요.\nSELECT ..." oninput="labDraft(\''+level+'\','+i+',this.value)" onkeydown="if((event.ctrlKey||event.metaKey)&&event.key===\'Enter\'){event.preventDefault();labRun(\''+level+'\','+i+')}">'+esc(draft)+'</textarea><div class="actions" style="margin:10px 0"><button class="primary" onclick="labRun(\''+level+'\','+i+')">▶ 실행 및 채점</button><span class="legend" style="align-self:center">Ctrl+Enter</span></div><div class="lab-result">'+resultMarkup+'</div><details><summary>기대 결과 ('+expected.rows.length+'행)</summary><div>'+labTable(expected.headers,expected.rows)+'</div></details><details><summary>정답 SQL 및 해설</summary><div><pre>'+esc(q.sql)+'</pre>'+esc(q.why)+'</div></details><p class="legend">연습용 SELECT 실행기입니다. 제시된 데이터의 결과 값과 열 개수'+(q.ordered?", 정렬 순서":"(순서 무관)")+'를 비교해 채점합니다. Oracle/SQL Server 전체 문법이 아닌 이 실습의 제한된 문법을 지원합니다.</p></section></div></div>';
+ bottom('<button class="arrow" onclick="labJump(\''+level+'\','+(i-1)+')" '+(i===0?"disabled":"")+'>← 이전 실습</button>',label+' SQL 실습 '+(i+1)+' / '+items.length,'<button class="primary arrow" onclick="'+(i===items.length-1?(level==="basic"?"goSpecial('advancedTheory')":"goSpecial('exam')"):"labJump('"+level+"',"+(i+1)+")")+'">'+(i===items.length-1?(level==="basic"?"심화 이론 →":"모의고사 →"):"다음 실습 →")+'</button>');
+}
+function selectedExam(){return examDates.find(x=>x.round===state.targetRound)||examDates[1]}
+function kstDays(date){let a=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()),v=Object.fromEntries(a.map(x=>[x.type,x.value]));return Math.round((Date.parse(date+"T00:00:00Z")-Date.parse(v.year+"-"+v.month+"-"+v.day+"T00:00:00Z"))/86400000);}
+function dayLabel(date){let d=kstDays(date);return d===0?"D-DAY":d>0?"D-"+d:"D+"+(-d)}
+function formatDate(date){return date.replaceAll("-",".")}
+function chooseExam(round){state.targetRound=round;save();render();toast("제"+round+"회를 목표 시험으로 설정했어요.")}
+function renderSchedule(){
+ let target=selectedExam();tb('<strong>2027년 SQLD 시험 일정</strong>','<a href="https://www.dataq.or.kr/" target="_blank" rel="noopener" class="tag">공식 접수 홈페이지 ↗</a>');
+ $("work").innerHTML='<div class="wide"><span class="tag">나의 목표 · 제'+target.round+'회</span><h1 style="margin-top:14px">2027 SQLD 시험 일정</h1><p>목표 회차를 선택하면 상단 시험일과 D-day가 바뀝니다.</p><div class="dashboard-grid">'+metric("원서접수 시작",dayLabel(target.regStart),formatDate(target.regStart)+" 10:00")+metric("시험일까지",dayLabel(target.exam),formatDate(target.exam))+metric("합격 발표",formatDate(target.result),"목표 회차 제"+target.round+"회")+'</div><div class="schedule-grid">'+examDates.map(x=>'<div class="schedule-card '+(x.round===target.round?"chosen":"")+'">'+(x.round===target.round?'<span class="tag">목표 시험</span>':'')+'<h2>제'+x.round+'회</h2><div class="exam-day">'+formatDate(x.exam)+' <small style="font-size:14px">'+(x.round===67?"일":"토")+'</small></div><dl><dt>원서접수</dt><dd>'+formatDate(x.regStart)+' ~ '+formatDate(x.regEnd).slice(5)+'</dd><dt>수험표 발급</dt><dd>'+formatDate(x.ticket)+'</dd><dt>시험일</dt><dd>'+formatDate(x.exam)+'</dd><dt>합격 발표</dt><dd>'+formatDate(x.result)+'</dd></dl><button class="'+(x.round===target.round?"primary":"")+'" '+(x.round===target.round?'disabled':'onclick="chooseExam('+x.round+')"')+'>'+(x.round===target.round?"목표로 설정됨":"이 회차를 목표로 설정")+'</button></div>').join("")+'</div><p class="legend">접수시간 안내: 시작일 오전 10시부터 마감일 오후 6시까지. 2027 일정은 해커스자격증·와우패스의 게시 내용이 일치하는 날짜를 수록했습니다. 공식 공고 원문은 직접 확인하지 못했으므로 실제 신청 전 데이터자격검정에서 재확인하세요.</p><div class="actions"><a href="https://pass.hackers.com/certification?g_id=60" target="_blank" rel="noopener">해커스 시험 일정</a><a href="https://www.wowpass.com/ExamInfo/235474" target="_blank" rel="noopener">와우패스 시험 일정</a></div></div>';
+ bottom('<button onclick="goSpecial(\'home\')">← 학습 현황</button>','제'+target.round+'회 · '+dayLabel(target.exam),'<button class="primary" onclick="continueStudy()">학습 이어가기 →</button>');
+}
+function jumpStep(i){if(steps[i])setView({...steps[i]})}
+function move(d){
+ let idx=stepIndex();
+ if(d>0&&view.mode==="quiz"&&view.p===9&&!state.graded[view.c]){gradePractice(view.c);return;}
+ if(idx+d>=steps.length){goSpecial("exam");return;}
+ if(idx+d>=0)jumpStep(idx+d);
+}
+function optionHtml(q,answers,graded,mode){
+ const chosen=answers[q.id];
+ return '<div class="options">'+q.options.map((o,i)=>{
+  let classes="option"+(chosen===i?" selected":"")+(graded&&i===q.correct?" correct":"")+(graded&&chosen===i&&i!==q.correct?" wrong":"");
+  return '<button class="'+classes+'" '+(graded?"disabled":"onclick=\"answer('"+q.id+"',"+i+",'"+mode+"')\"")+' aria-pressed="'+(chosen===i)+'"><span class="letter">'+(i+1)+'</span><span>'+esc(o)+'</span></button>'
+ }).join("")+'</div>';
+}
+function questionHtml(q,num,answers,graded,mode){
+ const chosen=answers[q.id];
+ return '<div class="qmeta"><span class="tag">문제 '+String(num).padStart(2,"0")+'</span><span>'+(graded?(chosen===q.correct?"✓ 정답":chosen==null?"미응답":"✕ 오답"):chosen==null?"미응답":"선택 완료")+'</span></div><div class="qtitle">'+esc(q.question)+'</div>'+optionHtml(q,answers,graded,mode)+
+ (graded?'<div class="answer-box '+(chosen===q.correct?"":"fail")+'"><b>정답 '+(q.correct+1)+'번 · 해설</b>\n'+esc(q.explanation)+'</div>':'');
+}
+function renderQuiz(){
+ let c=view.c,n=selectedCount(c),graded=state.graded[c];
+ tb('CH '+(c+1)+' <strong>'+esc(chapters[c].title)+'</strong> · 유형 연습 <span>('+n+'/20)</span>',
+ '<label class="legend">문항 이동 <select aria-label="문항 이동" onchange="go('+c+',\'quiz\',+this.value)" style="padding:6px;border:1px solid #dce3d8;border-radius:6px;background:white">'+Array.from({length:10},(_,i)=>'<option value="'+i+'" '+(view.p===i?"selected":"")+'>'+(i*2+1)+'~'+(i*2+2)+'</option>').join("")+'</select></label><button onclick="openNote()">메모'+(state.notes[noteId()]?" ●":"")+'</button>'+(graded?'<button onclick="retryPractice('+c+')">다시 풀기</button><button class="primary" onclick="practiceResult('+c+')">채점 결과 '+scoreFor(c)+'/20</button>':'<button class="primary" onclick="gradePractice('+c+')">채점하기</button>'));
+ $("work").innerHTML='<div class="book flip">'+bindingMarkup+[0,1].map(off=>{
+  let i=view.p*2+off,q=banks[c][i];
+  return page(questionHtml(q,i+1,state.answers,graded,"practice"),'CHAPTER '+(c+1)+' · 유형 연습',String(pageNo(c,chapters[c].pages.length+i)).padStart(3,"0"),null,off?"right":"left")
+ }).join("")+'</div>';
+ bookBottom();
+}
+function answer(id,i,mode){
+ if(mode==="practice"){
+  if(state.graded[qById[id].c])return;
+  state.answers[id]=i;
+ }else{
+  if(!activeExam())return;
+  if(Date.now()>=state.exam.end){submitExam(true);return;}
+  state.exam.answers[id]=i;
+ }
+ save();render();
+}
+function gradePractice(c){
+ let n=selectedCount(c);
+ if(n<20&&!confirm("미응답 "+(20-n)+"개가 있습니다. 미응답을 오답 처리하고 채점할까요?"))return;
+ state.graded[c]=true;banks[c].forEach(q=>delete state.resolved[q.id]);save();practiceResult(c);
+}
+function retryPractice(c){
+ if(!confirm("이 챕터의 답안과 채점 결과를 초기화하고 다시 풀까요?"))return;
+ delete state.graded[c];banks[c].forEach(q=>{delete state.answers[q.id];delete state.resolved[q.id]});save();go(c,"quiz");
+}
+function practiceResult(c){setView({mode:"practiceResult",c,p:0})}
+function metric(label,value,sub=""){return '<div class="metric"><label>'+esc(label)+'</label><strong>'+esc(value)+'</strong><small>'+esc(sub)+'</small></div>'}
+function row(title,sub,button,onclick){return '<div class="row"><div><b>'+esc(title)+'</b><small>'+esc(sub)+'</small></div><button onclick="'+onclick+'">'+esc(button)+'</button></div>'}
+function renderPracticeResult(){
+ const c=view.c,qs=banks[c],score=scoreFor(c);
+ tb('CH '+(c+1)+' <strong>'+esc(chapters[c].title)+'</strong> · 채점 결과');
+ $("work").innerHTML='<div class="wide"><h1>챕터 '+(c+1)+' 학습 결과</h1><p>정답과 해설을 확인하고 다음 이론으로 넘어가세요.</p><div class="dashboard-grid">'+metric("정답",score+"/20",score*5+"점 / 100점")+metric("오답 및 미응답",(20-score)+"개")+metric("정답률",score*5+"%")+'</div><div class="actions"><button class="primary" onclick="go('+c+',\'quiz\')">전체 해설 보기</button><button onclick="retryPractice('+c+')">다시 풀기</button><button onclick="'+(c===4?"goSpecial('exam')":"go("+(c+1)+",'theory')")+'">다음 학습 →</button></div><h2>문항별 결과</h2>'+qs.map((q,i)=>row((i+1)+". "+q.question,state.answers[q.id]===q.correct?"✓ 정답":state.answers[q.id]==null?"미응답 · 정답 "+(q.correct+1)+"번":"오답 · 정답 "+(q.correct+1)+"번","해설", "go("+c+",'quiz',"+Math.floor(i/2)+")")).join("")+'</div>';
+ bottom('<button onclick="go('+c+',\'quiz\',9)">← 문제로 돌아가기</button>',"채점 완료",'<button class="primary" onclick="'+(c===4?"goSpecial('exam')":"go("+(c+1)+",'theory')")+'">다음 학습 →</button>');
+}
+// 필기: 드래그 종료 시 선택 영역에 붙는 팔레트. 데이터와 표시 설정은 별개로 저장한다.
+function selectionPage(node){return (node?.nodeType===1?node:node?.parentElement)?.closest?.("[data-page]")||null;}
+function dismissPalette(clear=true){
+ $("annotationPalette").classList.add("hidden");
+ if(clear){selectedRange=null;clearTimeout(selectionTimer);}
+}
+function placePalette(){
+ const r=selectedRange,palette=$("annotationPalette");
+ if(!r||r.collapsed||!selectionPage(r.startContainer)?.isConnected){dismissPalette();return;}
+ const rects=Array.from(r.getClientRects()).filter(x=>x.width>0&&x.height>0),rect=rects[rects.length-1]||r.getBoundingClientRect();
+ if(!rect.width||rect.bottom<0||rect.top>innerHeight){dismissPalette(false);return;}
+ palette.classList.remove("hidden");
+ const w=palette.offsetWidth,h=palette.offsetHeight,pad=8;
+ const left=Math.max(pad,Math.min(innerWidth-w-pad,rect.right-w/2));
+ const top=rect.bottom+h+pad*2<=innerHeight?rect.bottom+pad:Math.max(pad,rect.top-h-pad);
+ palette.style.left=left+"px";palette.style.top=top+"px";
+}
+function captureSelection(){
+ if(dragSelecting){dismissPalette(false);return;}
+ const s=window.getSelection();
+ if(!["theory","advancedTheory"].includes(view.mode)||!s||!s.rangeCount||s.isCollapsed||!s.toString().trim()){dismissPalette();return;}
+ const r=s.getRangeAt(0),a=selectionPage(r.startContainer),b=selectionPage(r.endContainer);
+ if(!a||a!==b){dismissPalette();return;}
+ selectedRange=r.cloneRange();placePalette();
+}
+function queueSelection(){clearTimeout(selectionTimer);selectionTimer=setTimeout(captureSelection,0);}
+document.addEventListener("selectionchange",queueSelection);
+document.addEventListener("pointerdown",e=>{
+ if(e.target.closest?.("#annotationPalette")){e.preventDefault();return;}
+ dragSelecting=!!selectionPage(e.target);dismissPalette();
+});
+document.addEventListener("pointerup",e=>{
+ if(e.target.closest?.("#annotationPalette"))return;
+ dragSelecting=false;queueSelection();
+});
+document.addEventListener("pointercancel",()=>{dragSelecting=false;dismissPalette()});
+document.addEventListener("scroll",()=>{if(selectedRange)placePalette()},true);
+window.addEventListener?.("resize",()=>{if(selectedRange)placePalette()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&selectedRange){dismissPalette();window.getSelection()?.removeAllRanges();}});
+function selectedNodes(){
+ let r=selectedRange;if(!r||r.collapsed){toast("한 페이지에서 표시할 텍스트를 드래그해 선택하세요.");return null;}
+ let root=selectionPage(r.startContainer);if(!root||!root.isConnected||!root.contains(r.endContainer)){toast("한 페이지 안에서 텍스트를 선택하세요.");return null;}
+ let walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[],n;
+ while(n=walker.nextNode()){if(r.intersectsNode(n)&&n.length){let s=n===r.startContainer?r.startOffset:0,e=n===r.endContainer?r.endOffset:n.length;if(e>s)nodes.push({n,s,e});}}
+ return {root,nodes};
+}
+const colorMarks=["mark-red","mark-yellow","mark-sky","mark-green"],allMarkers=[...colorMarks,"mark-line"];
+function alterMarkers(cls){
+ let target=selectedNodes();if(!target)return;
+ // 선택 부분만 분리하고 기존 색상 중첩을 제거한다. 선택 밖과 밑줄은 필요한 경우 유지.
+ for(let {n,s,e} of target.nodes.reverse()){
+  if(e<n.length)n.splitText(e);let mid=s>0?n.splitText(s):n;
+  let parent=mid.parentElement,previous=new Set();
+  while(parent&&parent!==target.root&&parent.tagName==="SPAN"&&allMarkers.some(k=>parent.classList.contains(k))){
+   allMarkers.forEach(k=>{if(parent.classList.contains(k))previous.add(k)});
+   const a=parent.cloneNode(false),b=parent.cloneNode(false),host=parent.parentNode;
+   while(parent.firstChild&&parent.firstChild!==mid)a.appendChild(parent.firstChild);
+   while(mid.nextSibling)b.appendChild(mid.nextSibling);
+   if(a.childNodes.length)host.insertBefore(a,parent);
+   host.insertBefore(mid,parent);
+   if(b.childNodes.length)host.insertBefore(b,parent);
+   parent.remove();parent=mid.parentElement;
+  }
+  let next=[];
+  if(cls==="mark-line")next=[...colorMarks.filter(k=>previous.has(k)).slice(0,1),"mark-line"];
+  else if(colorMarks.includes(cls))next=[cls,...(previous.has("mark-line")?["mark-line"]:[])];
+  if(next.length){const span=document.createElement("span");span.className=next.join(" ");mid.parentNode.insertBefore(span,mid);span.appendChild(mid);}
+ }
+ if(cls&&colorMarks.includes(cls)){
+  const color=cls==="mark-green"?"sky":cls.slice(5);
+  if(!colorVisible(color)){state.highlightVisibility={...state.highlightVisibility,[color]:true};updateVisibility();}
+ }
+ finishMark(target.root,cls?"표시를 저장했어요.":"선택한 표시를 지웠어요.");
+}
+function annotate(cls){if(allMarkers.includes(cls))alterMarkers(cls);}
+function eraseMarks(){alterMarkers(null);}
+function finishMark(root,msg){state.marks[root.dataset.page]=root.innerHTML;save();dismissPalette();window.getSelection()?.removeAllRanges();toast(persistence?msg:"브라우저에 저장할 수 없어요. 학습 현황에서 백업하세요.");}
+function openNote(){noteKey=noteId();$("memo").value=state.notes[noteKey]||"";$("overlay").classList.remove("hidden");$("memo").focus()}
+function closeNote(){$("overlay").classList.add("hidden")}
+function saveNote(){let val=$("memo").value.trim();if(val)state.notes[noteKey]=val;else delete state.notes[noteKey];save();closeNote();render();toast("메모를 저장했어요.")}
+// 실전 모의고사: 종료시각 기반 타이머(새로고침 후에도 유지), 50문항×2점, 과락 반영.
+function startExam(){
+ if(state.exam?.submitted&&!confirm("새 모의고사를 시작하면 마지막 답안은 교체됩니다. 결과 기록은 유지됩니다. 시작할까요?"))return;
+ if(activeExam()){goSpecial("exam");return;}
+ state.exam={start:Date.now(),end:Date.now()+90*60*1000,answers:{},flags:{},index:0,submitted:false};
+ mock.forEach(q=>delete state.resolved[q.id]);save();setView({mode:"exam",c:0,p:0},{force:true});
+}
+function examJump(i){if(!state.exam)return;state.exam.index=Math.max(0,Math.min(49,i));save();render();}
+function flagExam(){let e=state.exam;if(!activeExam())return;let id=mock[e.index].id;if(e.flags[id])delete e.flags[id];else e.flags[id]=true;save();render();}
+function examStats(e){
+ const a=correctCount(mock.slice(0,10),e.answers),b=correctCount(mock.slice(10),e.answers),score=2*(a+b);
+ return {a,b,score,pass:score>=60&&a>=4&&b>=16};
+}
+function submitExam(auto=false){
+ if(!activeExam())return;let e=state.exam,n=countAnswered(mock,e.answers);
+ if(!auto&&!confirm("응답 "+n+"/50개 · 미응답 "+(50-n)+"개. 시험을 제출할까요? 제출하면 답안 수정이 불가능합니다."))return;
+ e.submitted=true;e.finished=Math.min(Date.now(),e.end);e.index=0;let s=examStats(e);state.history.push({date:new Date(e.finished).toLocaleDateString("ko-KR"),score:s.score,pass:s.pass,a:s.a,b:s.b});save();setView({mode:"examResult",c:0,p:0},{force:true});if(auto)toast("시험시간이 종료되어 자동 제출되었어요.");
+}
+function formatTime(ms){let n=Math.max(0,Math.ceil(ms/1000));return String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0")}
+function tick(){
+ if(!activeExam())return;let ms=state.exam.end-Date.now();if(ms<=0){submitExam(true);return;}let el=$("timer");if(el){el.textContent=formatTime(ms);el.classList.toggle("urgent",ms<=5*60*1000);}
+}
+setInterval(tick,1000);
+function renderExam(){
+ let e=state.exam;
+ if(!e){renderExamIntro();return}
+ if(e.submitted){renderExamIntro(true);return}
+ let q=mock[e.index],n=countAnswered(mock,e.answers);
+ tb('<strong>실전 모의고사</strong> · 90분 · 50문항','<button onclick="flagExam()" title="나중에 다시 확인할 문제 표시">'+(e.flags[q.id]?"★ 확인 표시 해제":"☆ 확인 표시")+'</button><button class="primary" onclick="submitExam()">시험 제출</button>');
+ $("work").innerHTML='<div class="exam-wrap"><section class="exam-main"><div class="page-body"><span class="tag">'+(e.index<10?"1과목 · 데이터 모델링의 이해":"2과목 · SQL 기본 및 활용")+'</span>'+questionHtml(q,e.index+1,e.answers,false,"exam")+'</div></section><section class="exam-side"><div class="legend">남은 시험시간</div><div id="timer" class="timer">'+formatTime(e.end-Date.now())+'</div><div class="side-head"><b>답안 현황</b><b>'+n+'/50</b></div><div class="meter"><i style="width:'+(n*2)+'%"></i></div><p class="legend">1과목 (1~10)</p><div class="qgrid">'+gridButtons(e,0,10,false)+'</div><p class="legend">2과목 (11~50)</p><div class="qgrid">'+gridButtons(e,10,50,false)+'</div><p class="legend">초록 = 답안 선택 · 노란 점 = 확인 표시<br>시간 종료 시 자동 제출됩니다.</p><button class="primary" style="width:100%" onclick="submitExam()">시험 제출</button></section></div>';
+ bottom('<button class="arrow" onclick="examJump('+(e.index-1)+')" '+(e.index===0?"disabled":"")+'>← 이전 문제</button>','문제 '+(e.index+1)+' / 50','<button class="primary arrow" onclick="'+(e.index===49?"submitExam()":"examJump("+(e.index+1)+")")+'">'+(e.index===49?"시험 제출":"다음 문제 →")+'</button>');
+}
+function gridButtons(e,start,end,review){
+ return mock.slice(start,end).map((q,j)=>{let i=start+j,chosen=e.answers[q.id];let cls=(review?(chosen===q.correct?"right-answer":"incorrect"):Number.isInteger(chosen)?"answered":"")+(i===e.index?" current":"")+(e.flags[q.id]?" flagged":"");return '<button class="'+cls+'" onclick="'+(review?"reviewExam("+i+")":"examJump("+i+")")+'">'+(i+1)+'</button>'}).join("");
+}
+function renderExamIntro(hasResult=false){
+ tb('<strong>실전 모의고사</strong>');
+ $("work").innerHTML='<div class="wide"><div class="exam-start"><span class="tag">실제 시험 조건</span><h1 style="margin-top:13px">준비되었다면, 실전처럼.</h1><p>챕터 연습문제와 다른 50문항. 시험 중에는 이론 및 해설을 볼 수 없으며, 답안은 언제든 변경할 수 있어요.</p><div class="dashboard-grid">'+metric("시간","90분","시간 종료 시 자동 제출")+metric("문항","50문제","1과목 10문항 · 2과목 40문항")+metric("합격기준","60점","과목별 정답률 40% 이상")+'</div><h2>응시 방법</h2><p>각 2점 · 4지선다형. 미응답도 오답으로 계산합니다. 1과목 4개 이상, 2과목 16개 이상 정답이 필요하고 총 30개 이상 정답이어야 합니다. 새로고침하더라도 타이머는 계속 흐릅니다.</p><div class="actions"><button class="primary" onclick="startExam()">'+(hasResult?"새 모의고사 시작":"90분 모의고사 시작")+'</button>'+(hasResult?'<button onclick="goSpecial(\'examResult\')">마지막 시험 결과</button>':'')+'</div><p style="font-size:12px">자체 제작 기출 유형 모의고사이며 실제 회차의 기출 문제 원문이 아닙니다. 시험 정보는 학습용이며 2027년 공식 안내에 변화가 없는지 접수 전 확인하세요.</p></div></div>';
+ bottom('<button onclick="goSpecial(\'home\')">← 학습 현황</button>','시험 응시 전 안내','<button class="primary" onclick="startExam()">시험 시작 →</button>');
+}
+function renderExamResult(){
+ let e=state.exam;if(!e?.submitted){goSpecial("exam");return}
+ let s=examStats(e),wrong=50-s.a-s.b;
+ tb('<strong>실전 모의고사</strong> · 채점 결과');
+ $("work").innerHTML='<div class="wide"><span class="tag">'+(s.pass?"합격 기준 충족":"합격 기준 미충족")+'</span><h1 style="margin-top:14px">총점 '+s.score+'점 · '+(s.pass?"합격":"불합격")+'</h1><p>'+(s.score<60?"총점 60점 미만. ":"")+(s.a<4?"1과목 과락. ":"")+(s.b<16?"2과목 과락. ":"")+'소요 시간 '+formatTime(e.finished-e.start)+' / 90:00 · 오답/미응답 '+wrong+'개</p><div class="dashboard-grid">'+metric("1과목",s.a+"/10","점수 "+(s.a*2)+"/20 · "+(s.a>=4?"과락 통과":"과락"))+metric("2과목",s.b+"/40","점수 "+(s.b*2)+"/80 · "+(s.b>=16?"과락 통과":"과락"))+metric("정답 수",(s.a+s.b)+"/50")+'</div><div class="actions"><button class="primary" onclick="reviewExam(0)">전체 해설 보기</button><button onclick="goSpecial(\'wrong\')">오답노트</button><button onclick="startExam()">다시 응시</button></div><h2>문제 번호로 해설 확인</h2><div class="qgrid" style="grid-template-columns:repeat(auto-fit,minmax(44px,1fr));max-width:800px">'+gridButtons(e,0,50,true)+'</div><p class="legend">초록 : 정답 · 빨강 : 오답/미응답</p></div>';
+ bottom('<button onclick="goSpecial(\'home\')">← 학습 현황</button>','채점 완료','<button class="primary" onclick="reviewExam(0)">해설 보기 →</button>');
+}
+function reviewExam(i){if(!state.exam?.submitted)return;state.exam.index=i;setView({mode:"examReview",c:0,p:i})}
+function renderExamReview(){
+ let e=state.exam;if(!e?.submitted){goSpecial("exam");return}
+ let i=view.p,q=mock[i];e.index=i;
+ tb('<strong>실전 모의고사</strong> · 해설','<button onclick="goSpecial(\'examResult\')">채점 결과</button>');
+ $("work").innerHTML='<div class="exam-wrap"><section class="exam-main"><div class="page-body"><span class="tag">'+(i<10?"1과목":"2과목")+'</span>'+questionHtml(q,i+1,e.answers,true,"exam")+'</div></section><section class="exam-side"><b>문항별 결과</b><div class="qgrid">'+gridButtons(e,0,50,true)+'</div><p class="legend">초록 정답 / 빨강 오답·미응답</p></section></div>';
+ bottom('<button onclick="reviewExam('+(i-1)+')" '+(i===0?"disabled":"")+'>← 이전 해설</button>','해설 '+(i+1)+' / 50','<button class="primary" onclick="'+(i===49?"goSpecial('examResult')":"reviewExam("+(i+1)+")")+'">'+(i===49?"결과":"다음 해설 →")+'</button>');
+}
+function wrongQuestions(){
+ return allQs.filter(q=>{
+  if(state.resolved[q.id])return false;
+  if(q.id.startsWith("M"))return state.exam?.submitted&&state.exam.answers[q.id]!==q.correct;
+  return state.graded[q.c]&&state.answers[q.id]!==q.correct;
+ });
+}
+function reviewWrong(id){
+ let q=qById[id];if(!q)return;if(id.startsWith("M"))reviewExam(mock.indexOf(q));else go(q.c,"quiz",Math.floor(banks[q.c].indexOf(q)/2));
+}
+function resolveWrong(id){state.resolved[id]=true;save();render();toast("복습 완료로 표시했어요.")}
+function restoreWrong(){state.resolved={};save();render();}
+function renderWrong(){
+ let qs=wrongQuestions();tb('<strong>오답노트</strong>','<button onclick="restoreWrong()">복습 완료한 문제 다시 표시</button>');
+ $("work").innerHTML='<div class="wide"><h1>오답노트</h1><p>채점 중 틀렸거나 미응답한 문제만 모았어요. 해설을 확인한 뒤 복습 완료를 누르세요.</p><h2>복습할 문제 '+qs.length+'개</h2>'+(qs.length?qs.map(q=>'<div class="row"><div><b>'+esc(q.question)+'</b><small>'+(q.id.startsWith("M")?"실전 모의고사":"챕터 "+(q.c+1))+' · '+esc(chapters[q.c].title)+'</small></div><div class="actions" style="margin:0"><button onclick="reviewWrong(\''+q.id+'\')">해설 보기</button><button onclick="resolveWrong(\''+q.id+'\')">복습 완료</button></div></div>').join(""):'<div class="empty">채점한 오답이 없어요. 문제를 풀고 채점해 보세요.</div>')+'</div>';
+ bottom('<button onclick="goSpecial(\'home\')">← 학습 현황</button>','복습 대기 '+qs.length+'개','<button onclick="continueStudy()">이어서 학습 →</button>');
+}
+function continueStudy(){
+ if(activeExam()){goSpecial("exam");return;}
+ for(let i=0;i<chapters.length;i++){
+  let p=chapters[i].pages.findIndex((_,j)=>!state.seen[i+"-"+j]);if(p>=0){go(i,"theory",Math.floor(p/2));return;}
+  if(!state.graded[i]){let j=banks[i].findIndex(q=>!Number.isInteger(state.answers[q.id]));go(i,"quiz",Math.floor(Math.max(0,j)/2));return;}
+ }
+ let n=labsBasic.findIndex((_,j)=>!state.labDone[labKey("basic",j)]);if(n>=0){go(0,"labBasic",n);return;}
+ let a=advancedPages.findIndex((_,j)=>!state.advancedSeen[j]);if(a>=0){go(0,"advancedTheory",Math.floor(a/2));return;}
+ n=labsAdvanced.findIndex((_,j)=>!state.labDone[labKey("advanced",j)]);if(n>=0){go(0,"labAdvanced",n);return;}
+ goSpecial("exam");
+}
+function renderSaved(){
+ tb('<strong>책갈피 · 학습 메모</strong>');
+ let bm=Object.keys(state.bookmarks).filter(k=>state.bookmarks[k]),notes=Object.entries(state.notes);
+ $("work").innerHTML='<div class="wide"><h1>책갈피와 학습 메모</h1><h2>책갈피 '+bm.length+'개</h2>'+(bm.length?bm.map(k=>{let [c,j]=k.split("-");j=Number(j);if(c==="a"&&advancedPages[j])return row(advancedPages[j].title,"심화 이론 · A-"+(j+1),"페이지 열기","go(0,'advancedTheory',"+Math.floor(j/2)+")");c=Number(c);return chapters[c]?.pages[j]?row(chapters[c].pages[j].title,"CH "+(c+1)+" · "+pageNo(c,j)+"p","페이지 열기","go("+c+",'theory',"+Math.floor(j/2)+")"):""}).join(""):'<p>이론 페이지 오른쪽 위의 책갈피 아이콘을 눌러 저장할 수 있어요.</p>')+'<h2>학습 메모 '+notes.length+'개</h2>'+(notes.length?notes.map(([k,val])=>{let [m,c,p]=k.split(":");if(!["theory","quiz","advancedTheory"].includes(m))return "";return row(val,(m==="advancedTheory"?"심화 이론":"CH "+(+c+1)+" · "+(m==="theory"?"이론":"문제"))+" / 양면 "+(+p+1),"열기","go("+(+c)+",'"+m+"',"+(+p)+")")}).join(""):'<p>이론과 문제 페이지 상단 메모 버튼을 이용해 보세요.</p>')+'</div>';
+ bottom('<button onclick="goSpecial(\'home\')">← 학습 현황</button>','','<button class="primary" onclick="continueStudy()">이어서 학습 →</button>');
+}
+function exportBackup(){const blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="SQLD_학습기록.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);toast("학습 기록 백업 파일을 저장했어요.")}
+async function importBackup(e){
+ let f=e.target.files[0];if(!f)return;
+ try{let data=JSON.parse(await f.text());if(!data||typeof data!=="object"||!data.seen||!data.answers||!data.marks||!Array.isArray(data.history))throw Error("형식");if(!confirm("현재 학습 기록을 백업 파일의 기록으로 교체할까요?"))return;
+  // 사용자 기록 HTML의 허용 태그 및 속성만 보존
+  for(let k of Object.keys(data.marks)){let d=document.createElement("template");d.innerHTML=String(data.marks[k]);for(let el of d.content.querySelectorAll("*")){if(!["SPAN","H1","H2","H3","P","B","STRONG","DIV","TABLE","TBODY","TR","TH","TD","UL","LI","PRE","CODE","BR"].includes(el.tagName)){el.remove();continue;}for(let at of Array.from(el.attributes))if(at.name!=="class")el.removeAttribute(at.name);}data.marks[k]=d.innerHTML}
+  state=Object.assign(fresh(),data);save();setView(activeExam()?{mode:"exam",c:0,p:0}:{mode:"home",c:0,p:0},{force:true});toast("백업 기록을 복원했어요.");
+ }catch(err){toast("학습 기록 JSON 파일을 확인해 주세요.");}
+}
+function render(){
+ setSidebar();const m=view.mode;
+ if(m==="theory")renderTheory();else if(m==="advancedTheory")renderAdvancedTheory();else if(m==="labBasic")renderLab("basic");else if(m==="labAdvanced")renderLab("advanced");else if(m==="schedule")renderSchedule();else if(m==="quiz")renderQuiz();else if(m==="practiceResult")renderPracticeResult();else if(m==="home")renderHome();else if(m==="exam")renderExam();else if(m==="examResult")renderExamResult();else if(m==="examReview")renderExamReview();else if(m==="wrong")renderWrong();else if(m==="saved")renderSaved();else{view={mode:"theory",c:0,p:0};renderTheory()}
+}
+document.addEventListener("click",e=>{if(innerWidth<=760&&e.target.closest?.("main")&&$("shell").classList.contains("mobile-menu"))$("shell").classList.remove("mobile-menu");});
+document.addEventListener("keydown",e=>{
+ if(["TEXTAREA","INPUT","BUTTON"].includes(e.target.tagName)||!$("overlay").classList.contains("hidden"))return;
+ if(window.getSelection()?.toString())return;
+ if(["theory","quiz"].includes(view.mode)){if(e.key==="ArrowLeft"){e.preventDefault();move(-1)}if(e.key==="ArrowRight"){e.preventDefault();move(1)}}
+ if(view.mode==="advancedTheory"){if(e.key==="ArrowLeft"&&view.p>0){e.preventDefault();go(0,"advancedTheory",view.p-1)}if(e.key==="ArrowRight"){e.preventDefault();if(view.p<1)go(0,"advancedTheory",1);else goSpecial("labAdvanced")}}
+ if(view.mode==="exam"&&activeExam()){if(e.key==="ArrowLeft")examJump(state.exam.index-1);if(e.key==="ArrowRight")examJump(state.exam.index+1);if(/^[1-4]$/.test(e.key))answer(mock[state.exam.index].id,+e.key-1,"exam")}
+ if(e.key==="Escape")closeNote();
+});
+if(activeExam()){view={mode:"exam",c:0,p:0};if(Date.now()>=state.exam.end)submitExam(true);else setView(view,{force:true});}
+else{if(!["theory","quiz","home","exam","examReview","examResult","practiceResult","wrong","saved","advancedTheory","labBasic","labAdvanced","schedule"].includes(view.mode))view={mode:"theory",c:0,p:0};setView(view,{force:true});}
+</script></body>
+<!-- Pretendard Variable
+Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard),
+with Reserved Font Name Pretendard.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
+</html>
